@@ -1,6 +1,6 @@
 # Chapter 20: To Meet Again
 
-\[Y/n\] woke with a groan.
+Jake woke with a groan.
 
 The first thing he became aware of was pain.
 
@@ -8,51 +8,51 @@ Specifically, the sharp protest coming from his neck.
 
 "Ow..."
 
-His voice came out rough from sleep as he rubbed at the offending muscles. Apparently, spending the night asleep while sitting upright wasn't something the human body particularly appreciated. He squeezed his eyes shut and slowly stretched before blinking awake properly. For several seconds, he simply sat there, trying to remember where exactly he was. Then his surroundings finally registered. Not his room. The realisation made him pause. He turned his head slightly and immediately remembered the previous night; the conversation, the teasing, the reassurances, the exhaustion. At some point, both of them must have simply run out of energy. Looking behind him, \[Y/n\] found the bed and the person occupying it.
+His voice came out rough from sleep as he rubbed at the offending muscles. Apparently, spending the night asleep while sitting upright wasn't something the human body particularly appreciated. He squeezed his eyes shut and slowly stretched before blinking awake properly. For several seconds, he simply sat there, trying to remember where exactly he was. Then his surroundings finally registered. Not his room. The realisation made him pause. He turned his head slightly and immediately remembered the previous night; the conversation, the teasing, the reassurances, the exhaustion. At some point, both of them must have simply run out of energy. Looking behind him, Jake found the bed and the person occupying it.
 
 Zuko was still asleep.
 
-The Fire Lord had somehow ended up lying across the mattress while \[Y/n\] remained propped against the side of it on the floor. A faint snore escaped the Fire Lord every few breaths. Nothing dramatic. Just enough to prove he was actually asleep for once. His loose hair was spread across the pillow, and his expression was completely relaxed, free of the tension that usually seemed permanently lodged somewhere behind his eyes. No worries about ministers. No worries about treaties. No worries about assassins or conspiracies or the weight of an entire nation resting on his shoulders. Just sleep. *Much needed* sleep. \[Y/n\] found himself watching for a moment longer than necessary. Then a small smile tugged at the corner of his mouth. After everything that had happened, it was nice to see.
+The Fire Lord had somehow ended up lying across the mattress while Jake remained propped against the side of it on the floor. A faint snore escaped the Fire Lord every few breaths. Nothing dramatic. Just enough to prove he was actually asleep for once. His loose hair was spread across the pillow, and his expression was completely relaxed, free of the tension that usually seemed permanently lodged somewhere behind his eyes. No worries about ministers. No worries about treaties. No worries about assassins or conspiracies or the weight of an entire nation resting on his shoulders. Just sleep. *Much needed* sleep. Jake found himself watching for a moment longer than necessary. Then a small smile tugged at the corner of his mouth. After everything that had happened, it was nice to see.
 
 The memories of the night before were still fresh in his mind: the talking, the promising, the closeness, the honesty, the vulnerability. All of it. And, no matter how hard he tried, he couldn't stop that familiarly uncomfortable warm feeling from spreading through his chest at the thought of it.
 
 He shook his head before he could acknowledge it.
 
-Carefully, and with significantly more creaking than he would've preferred, \[Y/n\] pushed himself to his feet. He moved quietly through the room, collecting the various pieces of clothing he'd discarded the previous night. Cloak. Satchel. Outer robes. The boots he'd kicked aside hours ago. Once everything was gathered, he made his way to the door and slipped outside.
+Carefully, and with significantly more creaking than he would've preferred, Jake pushed himself to his feet. He moved quietly through the room, collecting the various pieces of clothing he'd discarded the previous night. Cloak. Satchel. Outer robes. The boots he'd kicked aside hours ago. Once everything was gathered, he made his way to the door and slipped outside.
 
-The Water Tribe guard stationed there immediately blinked in confusion. The man looked from the door, to \[Y/n\], then back to the door again as though trying to determine whether he'd somehow missed \[Y/n\] entering the room in the first place. \[Y/n\] caught the look and immediately raised a hand.
+The Water Tribe guard stationed there immediately blinked in confusion. The man looked from the door, to Jake, then back to the door again as though trying to determine whether he'd somehow missed Jake entering the room in the first place. Jake caught the look and immediately raised a hand.
 
-"We were up all night reviewing reports." The explanation was delivered with a perfectly straight face. Whether the guard believed him was another matter entirely. Before any further questions could be asked, \[Y/n\] waved him off and started down the hallway toward his own room. Behind him, the guard remained standing there looking deeply unconvinced while \[Y/n\] walked away with his boots tucked under one arm and a very sore neck.
+"We were up all night reviewing reports." The explanation was delivered with a perfectly straight face. Whether the guard believed him was another matter entirely. Before any further questions could be asked, Jake waved him off and started down the hallway toward his own room. Behind him, the guard remained standing there looking deeply unconvinced while Jake walked away with his boots tucked under one arm and a very sore neck.
 
 **~\*~**
 
 By late morning, most of the tribe had settled into a much calmer rhythm.
 
-The chaos of the previous day had been replaced by the familiar bustle of people preparing for departure. Workers moved crates across the docks. Water Tribe sailors checked supplies and ropes. Several Kyoshi Warriors coordinated loading schedules while keeping an eye on security around the harbour. \[Y/n\] found himself helping Suki organise some of the supplies destined for the Fire Nation ship. The work was simple enough that neither of them needed to devote much attention to it, which naturally meant the conversation wandered all over the place. They discussed the interrogation, the summit, the surviving prisoners, and the increasingly frustrating mystery that was the Burning Eye. At one point, Suki casually remarked that she was beginning to understand why Sokka enjoyed investigations so much. \[Y/n\] replied that Sokka was a strange man who clearly needed hobbies that involved less attempted murder. Suki had laughed and agreed.
+The chaos of the previous day had been replaced by the familiar bustle of people preparing for departure. Workers moved crates across the docks. Water Tribe sailors checked supplies and ropes. Several Kyoshi Warriors coordinated loading schedules while keeping an eye on security around the harbour. Jake found himself helping Suki organise some of the supplies destined for the Fire Nation ship. The work was simple enough that neither of them needed to devote much attention to it, which naturally meant the conversation wandered all over the place. They discussed the interrogation, the summit, the surviving prisoners, and the increasingly frustrating mystery that was the Burning Eye. At one point, Suki casually remarked that she was beginning to understand why Sokka enjoyed investigations so much. Jake replied that Sokka was a strange man who clearly needed hobbies that involved less attempted murder. Suki had laughed and agreed.
 
-Suki had been helping secure one of the supply crates when she suddenly glanced over at him with a smile that immediately made \[Y/n\] suspicious. The kind of smile that usually meant trouble.
+Suki had been helping secure one of the supply crates when she suddenly glanced over at him with a smile that immediately made Jake suspicious. The kind of smile that usually meant trouble.
 
 "So..." She started casually.
 
-"What?" \[Y/n\] immediately narrowed his eyes. Suki's smile widened.
+"What?" Jake immediately narrowed his eyes. Suki's smile widened.
 
 "How was your walk of shame this morning?"
 
-For several seconds, \[Y/n\] simply stared at her. Completely blank. Utterly bewildered.
+For several seconds, Jake simply stared at her. Completely blank. Utterly bewildered.
 
 "My *what?*"
 
 "A little birdie told me they spotted a certain Fire Nation strategist leaving a certain Fire Lord's room this morning." Suki looked delighted. She paused dramatically. "Barefoot. Carrying his clothes."
 
-The words took a second to register. Then \[Y/n\]'s face went completely still. His eyes slowly closed. His shoulders sagged. A long, suffering groan escaped him as he buried his face in both hands, already feeling his cheeks start to heat up in embarrassment.
+The words took a second to register. Then Jake's face went completely still. His eyes slowly closed. His shoulders sagged. A long, suffering groan escaped him as he buried his face in both hands, already feeling his cheeks start to heat up in embarrassment.
 
 "Oh, for the love of-" The strategist physically turned away from her and stared out across the ocean as though searching for the strength to continue living. When he finally looked back, his expression was a mixture of embarrassment, disbelief, and the overwhelming realisation that he was never going to hear the end of this. He pointed at her with all the dignity he could muster. "Get your head out of the gutter."
 
-The accusation only made Suki grin wider. Which, unfortunately, confirmed that this conversation was about to become significantly worse. \[Y/n\] let out another long groan before deciding that, apparently, the only way to survive this conversation was to explain what had actually happened.
+The accusation only made Suki grin wider. Which, unfortunately, confirmed that this conversation was about to become significantly worse. Jake let out another long groan before deciding that, apparently, the only way to survive this conversation was to explain what had actually happened.
 
 "We talked." He explained, watching as Suki smiled slyly. The strategist pointed a warning finger at her. "We talked about the mountain collapsing." Her smile grew. "The Burning Eye." Wider. "The assassination attempt." Now she was actively trying not to laugh. "We were both exhausted. And then we fell asleep."
 
-Suki's expression became downright dangerous. \[Y/n\] realised why and immediately clarified.
+Suki's expression became downright dangerous. Jake realised why and immediately clarified.
 
 "I slept on the floor."
 
@@ -64,7 +64,7 @@ Suki's expression became downright dangerous. \[Y/n\] realised why and immediate
 
 "I woke up with a cramp in my neck."
 
-"Naturally." She nodded knowingly. The strategist stared at her. Suki stared back. Then, after a beat, she smiled sweetly. "So you were *just talking?*" The emphasis she placed on the words made \[Y/n\] immediately close his eyes in defeat. A strangled noise escaped him.
+"Naturally." She nodded knowingly. The strategist stared at her. Suki stared back. Then, after a beat, she smiled sweetly. "So you were *just talking?*" The emphasis she placed on the words made Jake immediately close his eyes in defeat. A strangled noise escaped him.
 
 "Suki."
 
@@ -72,35 +72,35 @@ Suki's expression became downright dangerous. \[Y/n\] realised why and immediate
 
 "Yes."
 
-"Interesting." The smile somehow widened even further. The strategist contemplated throwing himself into the ocean. \[Y/n\] groaned so loudly that two nearby sailors glanced over.
+"Interesting." The smile somehow widened even further. The strategist contemplated throwing himself into the ocean. Jake groaned so loudly that two nearby sailors glanced over.
 
 "I regret helping save all of you."
 
 "Sure you do." Suki laughed outright at that. The strategist rolled his eyes so hard it hurt. Unfortunately, judging by the look on Suki's face, he had the distinct feeling she was never going to let this go. Not now. Not next week. Possibly not ever. Which was a horrifying thought considering how close she was to both Sokka and Toph.
 
-Eventually, the conversation drifted away from Suki's relentless teasing and toward a far more terrifying topic. Paperwork. \[Y/n\] was the first to bring it up. The strategist was helping secure a crate when he suddenly paused and groaned.
+Eventually, the conversation drifted away from Suki's relentless teasing and toward a far more terrifying topic. Paperwork. Jake was the first to bring it up. The strategist was helping secure a crate when he suddenly paused and groaned.
 
-"What?" Suki glanced over. \[Y/n\] stared blankly into the distance.
+"What?" Suki glanced over. Jake stared blankly into the distance.
 
 "The Grand Chamberlain." He forced out, a headache alreay talking form. For a second, Suki looked confused. Then the realisation dawned. A moment later, she burst out laughing.
 
 "Oh, spirits."
 
-"Exactly." \[Y/n\] nodded solemnly. The strategist straightened up and pointed accusingly at absolutely nobody. "That man is going to read the report and immediately ascend into a higher state of panic."
+"Exactly." Jake nodded solemnly. The strategist straightened up and pointed accusingly at absolutely nobody. "That man is going to read the report and immediately ascend into a higher state of panic."
 
-"He can't be that bad." Suki nearly dropped the clipboard she was holding. \[Y/n\] slowly turned toward her.
+"He can't be that bad." Suki nearly dropped the clipboard she was holding. Jake slowly turned toward her.
 
-"Suki." The seriousness in his voice made her laugh harder. "We left for a diplomatic summit." He paused for effect. "Within two days, Zuko was buried beneath a mountain, attacked by multiple assassination teams, targeted by an international conspiracy, and nearly used as the centrepiece of a political execution." \[Y/n\] folded his arms. "The Grand Chamberlain is going to have a heart attack." Suki outright wheezed. \[Y/n\] continued anyway. "I genuinely believe he is going to assign himself to Zuko's shadow."
+"Suki." The seriousness in his voice made her laugh harder. "We left for a diplomatic summit." He paused for effect. "Within two days, Zuko was buried beneath a mountain, attacked by multiple assassination teams, targeted by an international conspiracy, and nearly used as the centrepiece of a political execution." Jake folded his arms. "The Grand Chamberlain is going to have a heart attack." Suki outright wheezed. Jake continued anyway. "I genuinely believe he is going to assign himself to Zuko's shadow."
 
 "His shadow?"
 
-"If Zuko moves three feet to the left, the Grand Chamberlain will move three feet to the left." \[Y/n\] nodded firmly. "If Zuko sneezes, he'll probably file a report about it." The image was ridiculous enough that even \[Y/n\] had to laugh. Suki leaned against a nearby crate, shaking her head.
+"If Zuko moves three feet to the left, the Grand Chamberlain will move three feet to the left." Jake nodded firmly. "If Zuko sneezes, he'll probably file a report about it." The image was ridiculous enough that even Jake had to laugh. Suki leaned against a nearby crate, shaking her head.
 
-"Honestly?" She sighed dramatically. "I can't even make fun of you for that." \[Y/n\] raised an eyebrow.
+"Honestly?" She sighed dramatically. "I can't even make fun of you for that." Jake raised an eyebrow.
 
 "Oh?"
 
-"Do you have any idea how much work I'm about to get handed when we get back?" The Kyoshi Warrior pointed at herself. \[Y/n\] immediately winced. Suki groaned. "The second the others hear what happened, every security protocol in the world is going to get reviewed." The strategist nodded sympathetically.
+"Do you have any idea how much work I'm about to get handed when we get back?" The Kyoshi Warrior pointed at herself. Jake immediately winced. Suki groaned. "The second the others hear what happened, every security protocol in the world is going to get reviewed." The strategist nodded sympathetically.
 
 "That's fair."
 
@@ -116,19 +116,19 @@ Eventually, the conversation drifted away from Suki's relentless teasing and tow
 
 "Mmhm."
 
-"You sound suspiciously unsurprised." Suki narrowed her eyes. \[Y/n\] let out a tired sigh.
+"You sound suspiciously unsurprised." Suki narrowed her eyes. Jake let out a tired sigh.
 
-"Because I'm about to suffer exactly the same fate." That immediately earned a laugh. \[Y/n\] rubbed at his temples. "I'm already preparing myself. General Mak probably has a mountain of military reports waiting for me."
+"Because I'm about to suffer exactly the same fate." That immediately earned a laugh. Jake rubbed at his temples. "I'm already preparing myself. General Mak probably has a mountain of military reports waiting for me."
 
 "A mountain?" Suki laughed.
 
-"Several mountains." \[Y/n\] didn't even hesitate. "The moment we get back, he's going to appear from nowhere." He mimed someone materialising out of thin air. "*'Chief Strategist, while you were away, there were forty-seven reports requiring authorisation.'*"
+"Several mountains." Jake didn't even hesitate. "The moment we get back, he's going to appear from nowhere." He mimed someone materialising out of thin air. "*'Chief Strategist, while you were away, there were forty-seven reports requiring authorisation.'*"
 
 "*'Also, while assassins were trying to kill you, could you sign these forms?'*" Suki snorted, joining in with an impression of her own.
 
 "Exactly." They both laughed. Because, unfortunately, they knew it was probably true. Somewhere in the Fire Nation, bureaucrats and military officers were continuing their jobs, completely unaware that their leaders had nearly died beneath a mountain. And the moment they returned home, all those responsibilities would still be waiting.
 
-Patiently. Like predators. Ready to pounce the second \[Y/n\] and Zuko stepped off the ship.
+Patiently. Like predators. Ready to pounce the second Jake and Zuko stepped off the ship.
 
 A few minutes later, the conversation was interrupted by the arrival of two familiar figures making their way across the docks. One of them looked normal. The other looked like he was arriving to announce a national tragedy.
 
@@ -152,7 +152,7 @@ His expression somehow became even more tragic. The Kyoshi Warrior shook her hea
 
 "You can never have too much Suki."
 
-That was difficult for her to argue with. Nearby, \[Y/n\] rolled his eyes so hard it was a wonder they stayed in his head. Then he turned toward the second arrival.
+That was difficult for her to argue with. Nearby, Jake rolled his eyes so hard it was a wonder they stayed in his head. Then he turned toward the second arrival.
 
 "Ready to deal with the Grand Chamberlain?"
 
@@ -164,15 +164,15 @@ That was difficult for her to argue with. Nearby, \[Y/n\] rolled his eyes so har
 
 "He might actually combust."
 
-"Shut up." The answer came so quickly that \[Y/n\] immediately started smiling because it confirmed exactly what he'd suspected; Zuko had clearly spent at least part of the morning reaching the exact same conclusion.
+"Shut up." The answer came so quickly that Jake immediately started smiling because it confirmed exactly what he'd suspected; Zuko had clearly spent at least part of the morning reaching the exact same conclusion.
 
-Suki waited until both men were close enough to hear her before the smile returned. A very specific smile. The kind that immediately made \[Y/n\] regret existing. She glanced toward Zuko and casually spoke up.
+Suki waited until both men were close enough to hear her before the smile returned. A very specific smile. The kind that immediately made Jake regret existing. She glanced toward Zuko and casually spoke up.
 
 "So, feeling refreshed after last night?" She asked slyly, looking between the two with a mischievous grin.
 
 "...What?" The Fire Lord blinked. His confusion was completely genuine. Which somehow made the situation worse.
 
-"Dear Agni, woman, can you *please* grow up?" Across from him, \[Y/n\] immediately groaned and rubbed a hand over his face and turning away to hide how red his ears were growing. Unfortunately, those comments immediately caught Sokka's attention. The warrior's eyes narrowed. Then widened. Then narrowed again.
+"Dear Agni, woman, can you *please* grow up?" Across from him, Jake immediately groaned and rubbed a hand over his face and turning away to hide how red his ears were growing. Unfortunately, those comments immediately caught Sokka's attention. The warrior's eyes narrowed. Then widened. Then narrowed again.
 
 "Wait." He pointed between them. "What are we talking about?"
 
@@ -180,15 +180,15 @@ Suki waited until both men were close enough to hear her before the smile return
 
 "There's something."
 
-"There isn't." \[Y/n\] snapped, turning away in embarrassment. Sokka turned toward Suki, now *very* interested. The Kyoshi Warrior looked delighted.
+"There isn't." Jake snapped, turning away in embarrassment. Sokka turned toward Suki, now *very* interested. The Kyoshi Warrior looked delighted.
 
-"A little birdie informed me that a certain Fire Nation strategist was spotted leaving a certain Fire Lord's room this morning." She repeated, sending \[Y/n\] a wink that made him want to electrocute her.
+"A little birdie informed me that a certain Fire Nation strategist was spotted leaving a certain Fire Lord's room this morning." She repeated, sending Jake a wink that made him want to electrocute her.
 
 "Oh?" The warrior immediately perked up, a smirk pulling its way dangerously to his lips.
 
 "Carrying his clothes and shoes."
 
-"OHHHH." The sound echoed across the dock. Several nearby sailors looked over. \[Y/n\] looked ready to walk directly into the sea.
+"OHHHH." The sound echoed across the dock. Several nearby sailors looked over. Jake looked ready to walk directly into the sea.
 
 "There is no *'oh.'*"
 
@@ -196,15 +196,15 @@ Suki waited until both men were close enough to hear her before the smile return
 
 "There isn't!"
 
-For a few seconds, Zuko simply stood there trying to process the conversation. His eyes moved between Suki's grin, Sokka's rapidly growing excitement, and \[Y/n\]'s expression of pure suffering. Then his brain finally caught up. The exact implication of *feeling refreshed after last night*, combined with *leaving his room barefoot and carrying his clothes*, slammed into him all at once. The Fire Lord froze. A faint red tint immediately appeared on his ears before rapidly spreading across his face. His eyes widened in horror as he realised what Suki was suggesting, what Sokka now thought she was suggesting, and most importantly, that everyone was looking directly at him, waiting for a reaction. Zuko immediately looked away and buried his face in one hand.
+For a few seconds, Zuko simply stood there trying to process the conversation. His eyes moved between Suki's grin, Sokka's rapidly growing excitement, and Jake's expression of pure suffering. Then his brain finally caught up. The exact implication of *feeling refreshed after last night*, combined with *leaving his room barefoot and carrying his clothes*, slammed into him all at once. The Fire Lord froze. A faint red tint immediately appeared on his ears before rapidly spreading across his face. His eyes widened in horror as he realised what Suki was suggesting, what Sokka now thought she was suggesting, and most importantly, that everyone was looking directly at him, waiting for a reaction. Zuko immediately looked away and buried his face in one hand.
 
-"*Oh*..." The word came out strangled. Then he groaned. "Oh, Agni..." The sound of Sokka's laughter getting louder only made the embarrassment worse. Meanwhile, \[Y/n\] looked ready to jump off the dock and let the ocean take him.
+"*Oh*..." The word came out strangled. Then he groaned. "Oh, Agni..." The sound of Sokka's laughter getting louder only made the embarrassment worse. Meanwhile, Jake looked ready to jump off the dock and let the ocean take him.
 
 "There it is." Sokka announced triumphantly. The Fire Lord buried his face in one hand. Sokka looked like he'd just been handed the greatest gift of his life. "You slept in Zuko's room?"
 
 "We fell asleep talking."
 
-"*'We fell asleep talking.'*" Suki immediately repeated the words in a tone that made them sound like the least believable excuse ever invented. \[Y/n\] made a strangled noise.
+"*'We fell asleep talking.'*" Suki immediately repeated the words in a tone that made them sound like the least believable excuse ever invented. Jake made a strangled noise.
 
 "That is exactly what happened."
 
@@ -222,7 +222,7 @@ For a few seconds, Zuko simply stood there trying to process the conversation. H
 
 "*Extremely* romantic."
 
-Zuko groaned loudly. Sokka looked seconds away from collapsing with laughter. And judging by the smug look on Suki's face, she was enjoying every second of it. Neither of them was ever going to let either of them live this down. \[Y/n\] immediately turned away before he did something that would create an international incident. Normally he could handle teasing. But Suki and Sokka together were apparently a force of nature.
+Zuko groaned loudly. Sokka looked seconds away from collapsing with laughter. And judging by the smug look on Suki's face, she was enjoying every second of it. Neither of them was ever going to let either of them live this down. Jake immediately turned away before he did something that would create an international incident. Normally he could handle teasing. But Suki and Sokka together were apparently a force of nature.
 
 And, for some reason... what they were teasing him about was making that extremely persistent warm feeling in his chest come back.
 
@@ -246,7 +246,7 @@ Eventually, Sokka's laughter died down enough for him to remain upright. Unfortu
 
 "ZUKO!" Sokka yelped, frantically batting at his arm while the Fire Lord stared straight ahead with the expression of a man contemplating murder. "I was only trying to help!" Another frantic slap. "I was going to give you tips!" More smoke appeared. "I always keep Suki happy!" He continued anyway, apparently deciding to die on this hill. "And she didn't end up sneaking out of my room the next morning-" The fire flared slightly larger. "AAGH!" Sokka finally managed to smother it before any real damage was done and immediately pointed at Zuko in outrage.
 
-Meanwhile, the Fire Lord had gone so red that his scar was basically bleeding into his face and looked moments away from setting the rest of him on fire too. Nearby, Suki had doubled over laughing, while \[Y/n\] was quietly considering whether helping Zuko hide the body would be morally acceptable.
+Meanwhile, the Fire Lord had gone so red that his scar was basically bleeding into his face and looked moments away from setting the rest of him on fire too. Nearby, Suki had doubled over laughing, while Jake was quietly considering whether helping Zuko hide the body would be morally acceptable.
 
 "Whatever you're implying..." The Fire Lord said through gritted teeth. "Absolutely did not happen." Sokka, still patting the dying flames, stared at the smoking sleeve.
 
@@ -264,7 +264,7 @@ After several frantic seconds of slapping at his sleeve, Sokka finally managed t
 
 "There is no relationship to offer advice on!" He yelled back, with a tone that was unfortunately far too panicked and shaky to be perceived as threatening. The response came so quickly that it was obvious he'd been waiting to say it. Unfortunately, that only gave Suki more ammunition. The Kyoshi Warrior's grin returned in full force. She looked between the two men.
 
-"Careful, Zuko." She tilted her head innocently. The Fire Lord immediately looked suspicious. Suki's smile widened. "You're going to hurt \[Y/n\]'s feelings if you talk like that." The silence that followed was immediate. Slowly, \[Y/n\] turned toward her. The strategist pointed directly at the ocean beside the docks.
+"Careful, Zuko." She tilted her head innocently. The Fire Lord immediately looked suspicious. Suki's smile widened. "You're going to hurt Jake's feelings if you talk like that." The silence that followed was immediate. Slowly, Jake turned toward her. The strategist pointed directly at the ocean beside the docks.
 
 "If you say one more word..." His voice was completely flat. "I am throwing you in there." Suki burst out laughing. So did Sokka. The warrior nearly doubled over.
 
@@ -274,17 +274,17 @@ After several frantic seconds of slapping at his sleeve, Sokka finally managed t
 
 "It was worth it."
 
-Meanwhile, both \[Y/n\] and Zuko stood there looking utterly defeated. Neither had a response. Neither had the energy. The pair exchanged a glance. A silent one. The kind that said *these people are impossible.* But unfortunately, and entirely thanks to the teasing, neother could look at eachother for more than a couple of seconds before looking away.
+Meanwhile, both Jake and Zuko stood there looking utterly defeated. Neither had a response. Neither had the energy. The pair exchanged a glance. A silent one. The kind that said *these people are impossible.* But unfortunately, and entirely thanks to the teasing, neother could look at eachother for more than a couple of seconds before looking away.
 
 Across from them, Suki and Sokka continued laughing uncontrollably. Which somehow made everything worse. Because the more embarrassed the two of them became, the funnier the entire situation apparently was.
 
-Eventually, Zuko pinched the bridge of his nose. \[Y/n\] stared out toward the ocean. And for one brief moment, both of them seriously considered whether it would be easier to fight another eleven assassins than to continue this conversation. Somehow, despite assassination attempts, conspiracies, and near-death experiences, this might have been the most exhausting part of the entire trip.
+Eventually, Zuko pinched the bridge of his nose. Jake stared out toward the ocean. And for one brief moment, both of them seriously considered whether it would be easier to fight another eleven assassins than to continue this conversation. Somehow, despite assassination attempts, conspiracies, and near-death experiences, this might have been the most exhausting part of the entire trip.
 
 **~\*~**
 
 A few hours later, the seven of them had once again claimed the back room of Sokka's workshop. The atmosphere couldn't have been more different from the previous day. No conspiracies. No interrogations. No assassins. Just seven exhausted people occupying every available surface while pretending they weren't all avoiding the fact that they'd be separating again in a few hours.
 
-Sokka had claimed his workbench chair and was currently leaning so far back in it that Katara looked moments away from bending water onto him out of principle. Suki sat on a nearby table sorting through a small pile of supplies she'd brought with her. Aang was sprawled on the floor with Momo asleep on his stomach. \[Y/n\] and Zuko occupied the wall beneath the workshop window, enjoying the rare luxury of having absolutely nothing urgent demanding their attention. The only person actually doing anything was Toph.
+Sokka had claimed his workbench chair and was currently leaning so far back in it that Katara looked moments away from bending water onto him out of principle. Suki sat on a nearby table sorting through a small pile of supplies she'd brought with her. Aang was sprawled on the floor with Momo asleep on his stomach. Jake and Zuko occupied the wall beneath the workshop window, enjoying the rare luxury of having absolutely nothing urgent demanding their attention. The only person actually doing anything was Toph.
 
 Which was enough to capture everyone's attention.
 
@@ -298,7 +298,7 @@ The Fire Lord's crown hovered in the air between Toph's hands.
 
 The previous day's events had left several tiny scratches across the gold surface, along with a slight bend on one side. Nothing serious. Nothing anyone else would've noticed. Unfortunately, the Grand Chamberlain would have noticed. Which meant the crown had to be fixed before he could see it and complain. And that's how it became Toph's latest project.
 
-Everyone watched as the metal slowly shifted. Tiny scratches vanished. Dents smoothed out. The slight bend straightened itself. The process looked almost effortless. A few small imperfections disappeared one after another as Toph manipulated the metal with microscopic precision. Honestly, it was impressive. Even \[Y/n\], who had spent years around Fire Nation metalworkers, couldn't help watching in awe.
+Everyone watched as the metal slowly shifted. Tiny scratches vanished. Dents smoothed out. The slight bend straightened itself. The process looked almost effortless. A few small imperfections disappeared one after another as Toph manipulated the metal with microscopic precision. Honestly, it was impressive. Even Jake, who had spent years around Fire Nation metalworkers, couldn't help watching in awe.
 
 "How are you doing that?"
 
@@ -314,7 +314,7 @@ Everyone watched as the metal slowly shifted. Tiny scratches vanished. Dents smo
 
 Toph continued working, completely ignoring everyone else. Slowly, the last visible imperfection disappeared from the crown. The gold gleamed beneath the workshop lights as though nothing had ever happened to it at all. For a moment, Toph simply ran her hands over it, inspecting her work through vibrations in the metal. Then she nodded once.
 
-"There." The crown floated across the room. Zuko caught it automatically. The Fire Lord turned it over in his hands and blinked. It looked brand new. Not repaired. Not fixed. New. The scratches were gone. The dents were gone. Even the slight bend \[Y/n\] had noticed the night before had vanished entirely. For a second, Zuko simply stared. Then a small smile appeared.
+"There." The crown floated across the room. Zuko caught it automatically. The Fire Lord turned it over in his hands and blinked. It looked brand new. Not repaired. Not fixed. New. The scratches were gone. The dents were gone. Even the slight bend Jake had noticed the night before had vanished entirely. For a second, Zuko simply stared. Then a small smile appeared.
 
 "Thanks."
 
@@ -326,7 +326,7 @@ And for a little while longer, they remained exactly where they were, lounging a
 
 For a few minutes, the workshop settled into a comfortable quiet. Sokka had returned to tinkering with some small mechanical device he'd apparently started building between conversations. The warrior sat hunched over the workbench, carefully adjusting a series of tiny springs and gears while everyone else relaxed nearby. Unfortunately, after a while, a familiar expression slowly began appearing on his face. The expression of a man remembering something he absolutely should not say.
 
-\[Y/n\] noticed it immediately. So did Suki. The Kyoshi Warrior immediately looked away. Which somehow made it worse. Sokka glanced toward Zuko. Then toward \[Y/n\]. Then back again. His grin started growing. Across the room, Sokka opened his mouth.
+Jake noticed it immediately. So did Suki. The Kyoshi Warrior immediately looked away. Which somehow made it worse. Sokka glanced toward Zuko. Then toward Jake. Then back again. His grin started growing. Across the room, Sokka opened his mouth.
 
 "So, about this morn-"
 
@@ -338,7 +338,7 @@ The gadget exploded directly in Sokka's hands. A small cloud of smoke filled the
 
 The room went completely silent.
 
-Slowly, *very* slowly, Sokka lowered what remained of the gadget. Then he stared directly at \[Y/n\]. \[Y/n\] stared right back. The strategist didn't even attempt to look innocent. A long moment passed. Then Sokka nodded once.
+Slowly, *very* slowly, Sokka lowered what remained of the gadget. Then he stared directly at Jake. Jake stared right back. The strategist didn't even attempt to look innocent. A long moment passed. Then Sokka nodded once.
 
 "Forget it. I'll tell you later." The threat hung heavily in the air. Across the room, Toph immediately sat upright.
 
@@ -352,7 +352,7 @@ Slowly, *very* slowly, Sokka lowered what remained of the gadget. Then he stared
 
 "What happened?"
 
-"Apparently, something very interesting." Sokka pointed vaguely toward \[Y/n\]. The strategist buried his face in one hand. Suki looked delighted. Zuko looked like he was considering setting a second person on fire. Toph leaned forward.
+"Apparently, something very interesting." Sokka pointed vaguely toward Jake. The strategist buried his face in one hand. Suki looked delighted. Zuko looked like he was considering setting a second person on fire. Toph leaned forward.
 
 "Well, now I need to know."
 
@@ -372,9 +372,9 @@ Before the argument could spiral completely out of control, Aang suddenly sat up
 
 "That's pretty normal for her." The conversation lurched violently onto a completely different track. Sokka blinked. Toph groaned. The Avatar smiled.
 
-Meanwhile, \[Y/n\] quietly mouthed *thank you* across the room. Aang gave the tiniest nod in return. The strategist immediately decided that, whatever Aang had done in a past life to become the Avatar, he had earned it. Katara smiled as the conversation finally settled into something normal again.
+Meanwhile, Jake quietly mouthed *thank you* across the room. Aang gave the tiniest nod in return. The strategist immediately decided that, whatever Aang had done in a past life to become the Avatar, he had earned it. Katara smiled as the conversation finally settled into something normal again.
 
-For a while, they simply talked. Just friends spending the last few hours they had together before everyone scattered back across the world again. Eventually, Katara let out a small sigh. The sound drew several glances. She looked between Zuko, Suki, and \[Y/n\].
+For a while, they simply talked. Just friends spending the last few hours they had together before everyone scattered back across the world again. Eventually, Katara let out a small sigh. The sound drew several glances. She looked between Zuko, Suki, and Jake.
 
 "I wish you could stay a little longer." The admission was quiet. Honest. The room softened slightly at the words. Because, despite everything that had happened, none of them were particularly eager to say goodbye already. Zuko smiled faintly.
 
@@ -382,15 +382,15 @@ For a while, they simply talked. Just friends spending the last few hours they h
 
 "Really?" Aang perked up hopefully.
 
-"We can't." He shut down the idea before Aang could latch onto it. The Avatar immediately deflated. Zuko laughed before he shook his head. "If \[Y/n\] and I stay away from the palace much longer..." He exchanged a look with the strategist. "...there might not be a palace left when we get back."
+"We can't." He shut down the idea before Aang could latch onto it. The Avatar immediately deflated. Zuko laughed before he shook his head. "If Jake and I stay away from the palace much longer..." He exchanged a look with the strategist. "...there might not be a palace left when we get back."
 
 "There's no way it's that bad." Toph barked out a laugh.
 
-"Oh, it's absolutely that bad." The room immediately turned toward \[Y/n\]. He didn't even hesitate. "At this point, the Grand Chamberlain is probably rocking back and forth in a corner somewhere." Sokka immediately snorted. \[Y/n\] continued completely seriously. "Stroking a portrait of Zuko." Zuko groaned. "And crying."
+"Oh, it's absolutely that bad." The room immediately turned toward Jake. He didn't even hesitate. "At this point, the Grand Chamberlain is probably rocking back and forth in a corner somewhere." Sokka immediately snorted. Jake continued completely seriously. "Stroking a portrait of Zuko." Zuko groaned. "And crying."
 
 The room erupted into laughter. The Fire Lord buried his face in one hand.
 
-"And it's only gonna get worse when he realises we were almost killed." He complained, and \[Y/n\] nodded, crossing his arms over his chest.
+"And it's only gonna get worse when he realises we were almost killed." He complained, and Jake nodded, crossing his arms over his chest.
 
 "Not to mention, I fully expect General Mak to hand me three stacks of reports and a resignation letter the moment I walk through the palace doors after trying to handle my workload these last few days."
 
@@ -398,7 +398,7 @@ The room erupted into laughter. The Fire Lord buried his face in one hand.
 
 "I'm right."
 
-Unfortunately, judging by the look on Zuko's face, the Fire Lord clearly suspected he might actually be right. Which only made everyone laugh harder. The laughter slowly died down after that, though occasional snickers still escaped whenever someone glanced at Zuko or \[Y/n\] and remembered the increasingly dramatic descriptions of the palace staff.
+Unfortunately, judging by the look on Zuko's face, the Fire Lord clearly suspected he might actually be right. Which only made everyone laugh harder. The laughter slowly died down after that, though occasional snickers still escaped whenever someone glanced at Zuko or Jake and remembered the increasingly dramatic descriptions of the palace staff.
 
 Eventually, Suki leaned back against the table she was sitting on and looked toward Toph.
 
@@ -480,25 +480,25 @@ The question immediately changed the mood. Not negatively. Just enough to make e
 
 Because none of them actually knew. Everyone's lives were busy. The world was large. Responsibilities had a habit of piling up. For a long moment, nobody answered.
 
-Then Zuko sighed. The sound carried all the enthusiasm of a man volunteering for his own execution. He glanced at \[Y/n\] from the corner of his eye, who immediately knew where this was going: toward the thing he and Zuko had been trying to avoid even thinking about for weeks.
+Then Zuko sighed. The sound carried all the enthusiasm of a man volunteering for his own execution. He glanced at Jake from the corner of his eye, who immediately knew where this was going: toward the thing he and Zuko had been trying to avoid even thinking about for weeks.
 
-"There is..." The Fire Lord visibly grimaced. "...a banquet in three months." \[Y/n\] immediately closed his eyes, a sudden uneasy feeling washing over him in an instant. He knew exactly which banquet Zuko was talking about. Across the room, Sokka perked up.
+"There is..." The Fire Lord visibly grimaced. "...a banquet in three months." Jake immediately closed his eyes, a sudden uneasy feeling washing over him in an instant. He knew exactly which banquet Zuko was talking about. Across the room, Sokka perked up.
 
 "A banquet?"
 
-"Don't get excited." \[Y/n\] sighed tiredly, fighting the urge to vomit at the thought of that damn banquet.
+"Don't get excited." Jake sighed tiredly, fighting the urge to vomit at the thought of that damn banquet.
 
 "Too late." The warrior pointed dramatically at himself. "Am I invited?" He asked excitedly. Zuko stared at him. Then sighed.
 
 "It's probably not the kind of banquet you're imagining." He stressed. That only made everyone more interested.
 
-"What does that mean?" Katara frowned. Before Zuko could answer, \[Y/n\] spoke. His voice was completely flat.
+"What does that mean?" Katara frowned. Before Zuko could answer, Jake spoke. His voice was completely flat.
 
 "The advisors are annoyed."
 
 "About?"
 
-"Everything." The strategist replied flatly. That earned a few nods of understanding from the others. "Specifically, they're annoyed that Zuko doesn't have a... child yet." The room went silent. Then Toph immediately burst out laughing. Loudly. Violently. She nearly fell out of her seat. "They've basically decided the solution is forcing him to host a party where every noble family in the Four Nations can parade their daughters in front of him." \[Y/n\] continued without paying her much mind. "Like prizes."
+"Everything." The strategist replied flatly. That earned a few nods of understanding from the others. "Specifically, they're annoyed that Zuko doesn't have a... child yet." The room went silent. Then Toph immediately burst out laughing. Loudly. Violently. She nearly fell out of her seat. "They've basically decided the solution is forcing him to host a party where every noble family in the Four Nations can parade their daughters in front of him." Jake continued without paying her much mind. "Like prizes."
 
 Toph completely lost it. Aang looked horrified. Katara looked deeply uncomfortable. Sokka looked fascinated. Meanwhile, Zuko looked like he wanted the floor to open and swallow him whole.
 
@@ -524,11 +524,11 @@ Meanwhile, Aang looked between them before desperately trying to change topics.
 
 "Absolutely." Zuko replied instantly, though he shot Suki and Sokka a look that read *'not you two, though.'*
 
-"You weren't originally on the guest list, but I'll get it updated." \[Y/n\] offered, causing  Sokka to immediately look offended.
+"You weren't originally on the guest list, but I'll get it updated." Jake offered, causing  Sokka to immediately look offended.
 
 "What?"
 
-"Apparently." \[Y/n\] adopted a pompous voice. "*'The Avatar and his associates would distract the Fire Lord from his duties.'*" The room immediately knew who had said that.
+"Apparently." Jake adopted a pompous voice. "*'The Avatar and his associates would distract the Fire Lord from his duties.'*" The room immediately knew who had said that.
 
 "The Grand Chamberlain?"
 
@@ -536,19 +536,19 @@ Meanwhile, Aang looked between them before desperately trying to change topics.
 
 "I'll have him know I am perfectly capable of being distracting *and* diplomatic." Sokka looked personally insulted.
 
-"No one doubts the first part." \[Y/n\] laughed tiredly before nodding. "I'll add all of you." \[Y/n\] announced, returning to the topic before Sokka could complain again. "And when the Chamberlain gets angry, I'll let him blame me."
+"No one doubts the first part." Jake laughed tiredly before nodding. "I'll add all of you." Jake announced, returning to the topic before Sokka could complain again. "And when the Chamberlain gets angry, I'll let him blame me."
 
 "Can you do that?" Aang frowned. The strategist and Fire Lord exchanged a look. Then both laughed. Which wasn't particularly reassuring. Zuko leaned back against the wall.
 
-"The Chamberlain already kind of dislikes \[Y/n\]."
+"The Chamberlain already kind of dislikes Jake."
 
 "Kind of?"
 
-"Fine." The Fire Lord sighed. "He definitely dislikes \[Y/n\]."
+"Fine." The Fire Lord sighed. "He definitely dislikes Jake."
 
 "I prefer *'professionally wishes Suki and Ty Lee never found me.'*"
 
-"He doesn't seem to appreciate that \[Y/n\] *'distracts'* me by letting me have normal, non-political conversations with him and talks to me like an actual human being and not a walking crown." Zuko explained while Toph gasped dramatically.
+"He doesn't seem to appreciate that Jake *'distracts'* me by letting me have normal, non-political conversations with him and talks to me like an actual human being and not a walking crown." Zuko explained while Toph gasped dramatically.
 
 "Oh, the horror!" The room erupted into laughter. Zuko shook his head.
 
@@ -558,7 +558,7 @@ Sokka looked impressed. Toph looked jealous. And somewhere, hundreds of miles aw
 
 Katara still looked deeply concerned the more she thought about the banquet.
 
-"Wait... This whole banquet thing..." She glanced between Zuko and \[Y/n\]. "They really want to do that?"
+"Wait... This whole banquet thing..." She glanced between Zuko and Jake. "They really want to do that?"
 
 "Unfortunately." The Fire Lord groaned immediately. The answer carried the exhausted tone of someone who had explained this problem far too many times already.
 
@@ -572,7 +572,7 @@ Katara still looked deeply concerned the more she thought about the banquet.
 
 "People are weird."
 
-"They are." The answer came from both Zuko and \[Y/n\] at exactly the same time. That earned a few laughs. Then Zuko's expression sobered slightly.
+"They are." The answer came from both Zuko and Jake at exactly the same time. That earned a few laughs. Then Zuko's expression sobered slightly.
 
 "The worst part is that nobody treats it like they're talking about actual people." His voice grew quieter, more frustrated. "They talk about it like they're arranging trade agreements." The room fell silent. The Fire Lord looked away for a moment.
 
@@ -580,11 +580,11 @@ Katara still looked deeply concerned the more she thought about the banquet.
 
 The room remained quiet. For a moment, nobody spoke. Then Zuko sighed.
 
-"The problem is that the advisors won't stop bringing it up, so eventually we ran out of excuses." The Fire Lord looked deeply unhappy about the entire situation. "\[Y/n\] did his best to help hold them off, but he got dragged into it in the process." He flashed an apologetic look to his strategist, who just sighed in response. "Which is how we ended up with this banquet."
+"The problem is that the advisors won't stop bringing it up, so eventually we ran out of excuses." The Fire Lord looked deeply unhappy about the entire situation. "Jake did his best to help hold them off, but he got dragged into it in the process." He flashed an apologetic look to his strategist, who just sighed in response. "Which is how we ended up with this banquet."
 
-"That's rough, buddy." Sokka winced, not even managing to earn a laugh with the old callback. Then a thought occurred to him. Immediately. The warrior slowly turned toward \[Y/n\]. "What does he mean by *'dragged into the process'*?" The room turned toward him.
+"That's rough, buddy." Sokka winced, not even managing to earn a laugh with the old callback. Then a thought occurred to him. Immediately. The warrior slowly turned toward Jake. "What does he mean by *'dragged into the process'*?" The room turned toward him.
 
-"You're smart enough to know already." \[Y/n\] sighed, watching Sokka cross his arms over his chest.
+"You're smart enough to know already." Jake sighed, watching Sokka cross his arms over his chest.
 
 "Your title got reinstated. You're a noble again. And you're the Chief Strategist." The warrior leaned forward. "If they can't get the Fire Lord..." A grin appeared. "...are they going to settle for his Chief Strategist?"
 
@@ -592,7 +592,7 @@ The room immediately became interested. Toph perked up. Suki looked amused. Aang
 
 Zuko, however, without even realising it, looked *deeply* irritated.
 
-"Probably." \[Y/n\] sighed heavily. The strategist folded his arms. "I'm fully expecting some of them to try, especially the ones whose daughters don't manage to get Zuko's attention." His brows furrowed at the thought alone. "But I'm not interested either. I have no intention of taking a political wife. And hopefully..." He gestured vaguely. "...the fact that I made Zuko keep my family house disbanded helps." That earned a few confused looks, so he elaborated. "My title was reinstated, and I was reinstated, but my family wasn't." The realisation slowly spread around the room.
+"Probably." Jake sighed heavily. The strategist folded his arms. "I'm fully expecting some of them to try, especially the ones whose daughters don't manage to get Zuko's attention." His brows furrowed at the thought alone. "But I'm not interested either. I have no intention of taking a political wife. And hopefully..." He gestured vaguely. "...the fact that I made Zuko keep my family house disbanded helps." That earned a few confused looks, so he elaborated. "My title was reinstated, and I was reinstated, but my family wasn't." The realisation slowly spread around the room.
 
 "Oh." Aang blinked.
 
@@ -602,15 +602,15 @@ Zuko, however, without even realising it, looked *deeply* irritated.
 
 "I wouldn't count on that."
 
-"Neither would I." The answer came so quit it earned another round of laughter. Then \[Y/n\] sighed. "At least if things get bad, I can leave." The room paused.
+"Neither would I." The answer came so quit it earned another round of laughter. Then Jake sighed. "At least if things get bad, I can leave." The room paused.
 
 "What?" Aang asked.
 
-"If someone starts trying to arrange a marriage proposal, I can just, in theory, make up an excuse to leave." \[Y/n\] pointed toward himself. "I can escape." Then he pointed toward Zuko. The Fire Lord immediately understood where this was going and looked offended before the sentence was even finished. "He can't."
+"If someone starts trying to arrange a marriage proposal, I can just, in theory, make up an excuse to leave." Jake pointed toward himself. "I can escape." Then he pointed toward Zuko. The Fire Lord immediately understood where this was going and looked offended before the sentence was even finished. "He can't."
 
 "That's not fair."
 
-"It is for me." The strategist nodded unapologetically. "If a conversation gets uncomfortable, I can disappear. You have to stay." The Fire Lord groaned. Because, unfortunately, it was true. He was the host. The ruler. The centre of the entire event. He couldn't exactly vanish out a window halfway through a diplomatic conversation. \[Y/n\], meanwhile, had enough excuses locked and loaded that he absolutely could. And judging by the look on his face, he fully intended to if necessary.
+"It is for me." The strategist nodded unapologetically. "If a conversation gets uncomfortable, I can disappear. You have to stay." The Fire Lord groaned. Because, unfortunately, it was true. He was the host. The ruler. The centre of the entire event. He couldn't exactly vanish out a window halfway through a diplomatic conversation. Jake, meanwhile, had enough excuses locked and loaded that he absolutely could. And judging by the look on his face, he fully intended to if necessary.
 
 "I hate that you're right."
 
@@ -634,7 +634,7 @@ Eventually, Katara glanced toward the window. Then Suki. Then Zuko. One by one, 
 
 Slowly, everyone began gathering their things. Chairs were pushed back. Bags were collected. Momo was scooped up after attempting to steal something from Sokka's workbench. The group filtered out of the workshop together and headed toward Appa first. The sky bison was already waiting nearby, lazily chewing on something while enjoying the attention he was receiving from various members of the tribe. Aang immediately hurried over to greet him.
 
-Zuko, Suki, and \[Y/n\] followed more casually. Appa rumbled happily as they approached. \[Y/n\] reached up and scratched behind one of the giant creature's ears, earning an approving snort. Suki laughed as Appa nearly pushed her over, trying to get more attention. Even Zuko smiled faintly as he patted the sky bison's side.
+Zuko, Suki, and Jake followed more casually. Appa rumbled happily as they approached. Jake reached up and scratched behind one of the giant creature's ears, earning an approving snort. Suki laughed as Appa nearly pushed her over, trying to get more attention. Even Zuko smiled faintly as he patted the sky bison's side.
 
 Eventually, there were no more excuses left. The entire group began making their way toward the docks together. Nobody seemed particularly eager to arrive. Especially not Sokka.
 
@@ -670,13 +670,13 @@ Eventually, the harbour came into view. The Fire Nation ship was already waiting
 
 Everything except the people.
 
-\[Y/n\] slowed slightly as they reached the edge of the dock. Beside him, Zuko did the same. Suki stopped, too. The three of them turned around. And suddenly, there were no more distractions left. No workshop. No conversations. No excuses. Just the fact that it was time to say goodbye.
+Jake slowed slightly as they reached the edge of the dock. Beside him, Zuko did the same. Suki stopped, too. The three of them turned around. And suddenly, there were no more distractions left. No workshop. No conversations. No excuses. Just the fact that it was time to say goodbye.
 
 "I'm sorry Dad couldn't be here." Katara smiled sadly.
 
 "It's fine." Zuko shook his head immediately.
 
-"He wanted to." The waterbender nodded. "He's still dealing with everything involving the prisoners." The reminder briefly brought everyone's thoughts back to reality. The Burning Eye. The interrogation. The attack. The investigation still waiting for them. Katara's expression became slightly more serious. "But he wanted me to tell you that if they learn anything..." She glanced between Zuko and \[Y/n\]. "He'll send a message immediately."
+"He wanted to." The waterbender nodded. "He's still dealing with everything involving the prisoners." The reminder briefly brought everyone's thoughts back to reality. The Burning Eye. The interrogation. The attack. The investigation still waiting for them. Katara's expression became slightly more serious. "But he wanted me to tell you that if they learn anything..." She glanced between Zuko and Jake. "He'll send a message immediately."
 
 "Thank you." The Fire Lord nodded. The gratitude was obvious. Katara smiled. Then the silence returned. A slightly awkward one this time. Because suddenly nobody quite knew how to begin. Thankfully, Aang did. The Avatar stepped forward first. Because of course he did. He smiled. A little sad. A little hopeful.
 
@@ -690,21 +690,21 @@ Everything except the people.
 
 "You're welcome."
 
-Aang laughed. Then stepped forward and pulled Zuko into a quick hug. The Fire Lord didn't hesitate to return it. When they pulled apart, Aang turned toward \[Y/n\]. The strategist had approximately half a second to react before receiving the same treatment.
+Aang laughed. Then stepped forward and pulled Zuko into a quick hug. The Fire Lord didn't hesitate to return it. When they pulled apart, Aang turned toward Jake. The strategist had approximately half a second to react before receiving the same treatment.
 
 "Take care of yourself." The words were quiet but deeply sincere.
 
-"You too." \[Y/n\] smiled faintly. Then Aang stepped back, saying his goodbyes to Suki while giving space for the others. Katara was next. She hugged Zuko first, much less awkwardly than either of them would have years ago. Then she pulled away and pointed at him.
+"You too." Jake smiled faintly. Then Aang stepped back, saying his goodbyes to Suki while giving space for the others. Katara was next. She hugged Zuko first, much less awkwardly than either of them would have years ago. Then she pulled away and pointed at him.
 
 "If you get buried under another mountain before the banquet, I'm going to be annoyed."
 
 "I'll do my best." Zuko laughed.
 
-"Good." Then she turned toward \[Y/n\]. The strategist blinked before receiving a hug too. "You too."
+"Good." Then she turned toward Jake. The strategist blinked before receiving a hug too. "You too."
 
 "What did I do?"
 
-"You attract trouble." She laughed. Despite only knowing him a couple of days, she seemed to have sussed that little part of him out very fast. \[Y/n\] sighed dramatically but smiled nevertheless. Katara returned the gesture. Then hugged Suki before stepping back beside Aang.
+"You attract trouble." She laughed. Despite only knowing him a couple of days, she seemed to have sussed that little part of him out very fast. Jake sighed dramatically but smiled nevertheless. Katara returned the gesture. Then hugged Suki before stepping back beside Aang.
 
 Toph was next. Or rather, she wasn't. The earthbender folded her arms.
 
@@ -716,7 +716,7 @@ Toph was next. Or rather, she wasn't. The earthbender folded her arms.
 
 "Acknowledge emotions." The warrior looked offended.
 
-"Ew." The answer came immediately. Toph pointed toward Zuko. "Try not to let the nobles eat you alive." Then toward \[Y/n\]. "And try not to electrocute too many people."
+"Ew." The answer came immediately. Toph pointed toward Zuko. "Try not to let the nobles eat you alive." Then toward Jake. "And try not to electrocute too many people."
 
 "No promises."
 
@@ -732,7 +732,7 @@ Sokka, naturally, insisted on making his goodbye take twice as long as everyone 
 
 "I'm the Fire Lord." Zuko reminded flatly.
 
-"Exactly." Sokka nodded seriously. "Which means they'll do it politely." The others collectively groaned. Then the warrior turned toward \[Y/n\]. "And you."
+"Exactly." Sokka nodded seriously. "Which means they'll do it politely." The others collectively groaned. Then the warrior turned toward Jake. "And you."
 
 "Oh no."
 
@@ -746,43 +746,43 @@ Sokka, naturally, insisted on making his goodbye take twice as long as everyone 
 
 "I know." The declaration somehow sounded even more tragic. Suki laughed and kissed his cheek. The warrior immediately looked much happier. For approximately three seconds. Then he looked sad again.
 
-Eventually, however, there were genuinely no more goodbyes left to say. The crew had finished preparations. The ship was ready. The captain was already waiting. Zuko, Suki, and \[Y/n\] turned toward the gangway. Then Aang suddenly spoke.
+Eventually, however, there were genuinely no more goodbyes left to say. The crew had finished preparations. The ship was ready. The captain was already waiting. Zuko, Suki, and Jake turned toward the gangway. Then Aang suddenly spoke.
 
-"Wait." The three paused. The Avatar smiled. "When we come for the banquet..." He glanced toward the others. "...we'll stay longer this time." The statement earned several approving nods. Katara smiled. Sokka agreed immediately. Even Toph looked vaguely supportive. "You two won't have to leave because of work." The comment earned simultaneous snorts from both Zuko and \[Y/n\]. The Avatar frowned. "What?"
+"Wait." The three paused. The Avatar smiled. "When we come for the banquet..." He glanced toward the others. "...we'll stay longer this time." The statement earned several approving nods. Katara smiled. Sokka agreed immediately. Even Toph looked vaguely supportive. "You two won't have to leave because of work." The comment earned simultaneous snorts from both Zuko and Jake. The Avatar frowned. "What?"
 
 "Nothing."
 
-"You don't believe me." Aang looked offended, but neither of them commented on it because they both knew he was right. Aang pouted for a minute before he smiled again. "Oh, and \[Y/n\]?"
+"You don't believe me." Aang looked offended, but neither of them commented on it because they both knew he was right. Aang pouted for a minute before he smiled again. "Oh, and Jake?"
 
 "Yeah?" The strategist blinked.
 
-"I was thinking about our conversation in the workshop." He explained, crossing his arms over his chest while \[Y/n\]'s mind flashed back to the conversation he was talking about. "And I decided something." The Avatar nodded. "I want you to teach me how to generate lightning."
+"I was thinking about our conversation in the workshop." He explained, crossing his arms over his chest while Jake's mind flashed back to the conversation he was talking about. "And I decided something." The Avatar nodded. "I want you to teach me how to generate lightning."
 
 The dock went silent. Several people blinked. Sokka nearly choked.
 
 "What?" The warrior stared at him. "Aang." The Avatar looked confused. "You want to learn *lightning?*"
 
-"I thought about what \[Y/n\] said." Aang nodded, completely serious. "Being able to restart someone's heart is way too useful not to learn."
+"I thought about what Jake said." Aang nodded, completely serious. "Being able to restart someone's heart is way too useful not to learn."
 
 The silence somehow deepened. Sokka stared. Katara looked thoughtful. Toph immediately looked interested.
 
-Meanwhile, \[Y/n\] just blinked. Then laughed. The sound escaped before he could stop it. Because honestly? That was the most Avatar reasoning imaginable. The life-ending power of lightning... And Aang's first thought was how it could help save people. The strategist shook his head, a smile appearing.
+Meanwhile, Jake just blinked. Then laughed. The sound escaped before he could stop it. Because honestly? That was the most Avatar reasoning imaginable. The life-ending power of lightning... And Aang's first thought was how it could help save people. The strategist shook his head, a smile appearing.
 
 "Sure." He agreed, knowing he'd probably regret this later, but the look on Aang's face was worth it. And, if it meant helping someone Zuko cared about, he'd do it in a heartbeat.
 
-"Really?" Aang brightened immediately. \[Y/n\] simply nodded back while Zuko looked between \[Y/n\] and Aang with a soft, warm smile. The Avatar grinned. Sokka still looked deeply unsettled.
+"Really?" Aang brightened immediately. Jake simply nodded back while Zuko looked between Jake and Aang with a soft, warm smile. The Avatar grinned. Sokka still looked deeply unsettled.
 
 "I feel like we're all glossing over the part where Aang wants to shoot lightning now."
 
-"Technically..." \[Y/n\] argued. "He wants to stop people from dying."
+"Technically..." Jake argued. "He wants to stop people from dying."
 
-"That somehow doesn't make me feel better." The group laughed one final time. Then, finally, there were no more delays left. No more excuses. No more reasons to linger. Zuko stepped forward first. Suki followed. \[Y/n\] fell into step beside them. The three climbed the gangway and boarded the ship. A few minutes later, they were standing together on the deck while sailors moved around them, preparing for departure.
+"That somehow doesn't make me feel better." The group laughed one final time. Then, finally, there were no more delays left. No more excuses. No more reasons to linger. Zuko stepped forward first. Suki followed. Jake fell into step beside them. The three climbed the gangway and boarded the ship. A few minutes later, they were standing together on the deck while sailors moved around them, preparing for departure.
 
 Below, their friends remained gathered at the end of the dock.
 
 Aang. Katara. Sokka. Toph. Appa looming behind them. Momo perched on Aang's shoulder.
 
-The captain called out an order. Lines were released. Sails began to unfurl. And, as the ship slowly started pulling away from the harbour, the group on the dock began waving. Sokka's was the most enthusiastic by far. Naturally. Zuko shook his head fondly and raised a hand in return. Suki waved both arms. \[Y/n\] found himself smiling as he did the same.
+The captain called out an order. Lines were released. Sails began to unfurl. And, as the ship slowly started pulling away from the harbour, the group on the dock began waving. Sokka's was the most enthusiastic by far. Naturally. Zuko shook his head fondly and raised a hand in return. Suki waved both arms. Jake found himself smiling as he did the same.
 
 The distance between them slowly began to grow. But for the first time since arriving at the summit, none of it felt particularly sad.
 
@@ -798,9 +798,9 @@ Eventually, Suki let out a long sigh and stretched her arms over her head. Sever
 
 "Well..." The Kyoshi Warrior glanced toward the ship. "I should probably check on my girls." The statement earned a nod from both men. Suki smiled. Then looked between them knowingly. "Try not to cause any problems while I'm gone."
 
-"No promises." \[Y/n\] replied.
+"No promises." Jake replied.
 
-"That's exactly what I was afraid of." A moment later, she was gone, disappearing toward the centre of the ship where the other Kyoshi Warriors were helping settle in for the voyage, leaving Zuko and \[Y/n\] alone at the railing. For a few moments, neither said anything. The sea stretched endlessly before them. The cold wind tugged gently at their cloaks. Eventually, \[Y/n\] glanced sideways.
+"That's exactly what I was afraid of." A moment later, she was gone, disappearing toward the centre of the ship where the other Kyoshi Warriors were helping settle in for the voyage, leaving Zuko and Jake alone at the railing. For a few moments, neither said anything. The sea stretched endlessly before them. The cold wind tugged gently at their cloaks. Eventually, Jake glanced sideways.
 
 "You doing okay?"
 
@@ -826,7 +826,7 @@ The deck fell silent. Several confused sailors looked toward Zuko. The Fire Lord
 
 Then they were gone, disappearing into the clouds almost as quickly as they'd appeared.
 
-For several seconds, neither Zuko nor \[Y/n\] spoke. Then both of them started laughing. The absurdity of it all finally caught up with them. The dramatic goodbye. The sudden flyover. Toph yelling nicknames across half the ocean. It was impossible not to laugh. Eventually, Zuko shook his head. Still smiling. Still watching the distant shape of Appa vanish into the sky. Then he looked back toward the horizon.
+For several seconds, neither Zuko nor Jake spoke. Then both of them started laughing. The absurdity of it all finally caught up with them. The dramatic goodbye. The sudden flyover. Toph yelling nicknames across half the ocean. It was impossible not to laugh. Eventually, Zuko shook his head. Still smiling. Still watching the distant shape of Appa vanish into the sky. Then he looked back toward the horizon.
 
 The smile remained. Smaller now. Softer. But completely genuine.
 
@@ -840,4 +840,4 @@ For the first time in a very long while...
 
 Everything felt okay.
 
-And standing there beside him, \[Y/n\] couldn't help smiling as well.
+And standing there beside him, Jake couldn't help smiling as well.

@@ -1,8 +1,8 @@
 # Chapter 23: Ouroboric Loathing
 
-Two weeks had passed since the conversation in \[Y/n\]'s office. Two weeks. Fourteen days. Three hundred and thirty-six hours.
+Two weeks had passed since the conversation in Jake's office. Two weeks. Fourteen days. Three hundred and thirty-six hours.
 
-Not that \[Y/n\] was counting.
+Not that Jake was counting.
 
 The problem was that nothing had actually happened during those two weeks.
 
@@ -22,7 +22,7 @@ Now?
 
 Now everything took longer.
 
-A report would arrive at \[Y/n\]'s office needing clarification from the Fire Lord. Instead of walking down the hall immediately to discuss it in person and have it dealt with in minutes, it might sit for an hour.
+A report would arrive at Jake's office needing clarification from the Fire Lord. Instead of walking down the hall immediately to discuss it in person and have it dealt with in minutes, it might sit for an hour.
 
 A question Zuko normally would have brought directly to the strategist would instead be written into the margins of a document, hopefully remembered later for someone else to address with him.
 
@@ -38,11 +38,11 @@ The Chamberlain was beginning to lose his mind.
 
 *"The two of you used to finish this workload in half the time."* A third daily occurrence.
 
-Neither \[Y/n\] nor Zuko had offered a meaningful response. Mostly because neither wanted to explain why. The complaints had gradually started falling on deaf ears, much to the Chamberlain's increasing frustration.
+Neither Jake nor Zuko had offered a meaningful response. Mostly because neither wanted to explain why. The complaints had gradually started falling on deaf ears, much to the Chamberlain's increasing frustration.
 
 Unfortunately for him, he wasn't the only person who had noticed.
 
-Both General Mak and Admiral Jee had realised something was wrong during the first week. Not because \[Y/n\] or Zuko had said anything. Because the general and admiral were observant.
+Both General Mak and Admiral Jee had realised something was wrong during the first week. Not because Jake or Zuko had said anything. Because the general and admiral were observant.
 
 The strategist was quieter.
 
@@ -52,7 +52,7 @@ Conversations between them felt slightly forced. Not hostile. Not angry. Just...
 
 The older men had considered asking about it exactly once. Then decided against it. Whatever existed between the Fire Lord and Chief Strategist was their business. Not Mak's and not Jee's. More importantly, neither of them actually knew enough to help. So they kept his observations to themselves and continued doing their jobs.
 
-If \[Y/n\] or Zuko wanted advice, they could ask. Neither had.
+If Jake or Zuko wanted advice, they could ask. Neither had.
 
 The only person who had gotten anywhere close to the truth was Suki. Which was deeply unfortunate. Because Suki noticing things was generally dangerous. The Kyoshi Warrior had spent two weeks quietly observing, watching the way conversations died unexpectedly, watching the way both men occasionally seemed to forget how to speak whenever the other entered a room, watching them both stare at each other when they thought nobody was looking. Then immediately look away.
 
@@ -70,15 +70,15 @@ Meanwhile, the two men responsible for the entire mess remained completely obliv
 
 The worst part was that neither of them actually wanted the distance that had formed between them. Not in the slightest.
 
-Every morning, \[Y/n\] would wake up determined that today would be different. Today he would stop overthinking every conversation. Today he would stop reading meaning into every glance. Today he would simply speak to Zuko the way he always had.
+Every morning, Jake would wake up determined that today would be different. Today he would stop overthinking every conversation. Today he would stop reading meaning into every glance. Today he would simply speak to Zuko the way he always had.
 
 Then Zuko would smile at him. Or ask him how he'd slept. Or casually ask if he wanted tea before the morning council meeting. And suddenly every carefully rehearsed plan vanished. Every word became something to analyse. Every reply felt wrong before it had even left his mouth. By the time he finally answered, the moment had already passed, leaving behind another awkward silence that hadn't existed two weeks ago.
 
 Zuko wasn't faring any better.
 
-After that disastrous conversation in \[Y/n\]'s office, he had convinced himself that pushing the subject any further would only embarrass both of them. If pretending nothing had happened was what \[Y/n\] wanted, then he would do exactly that. He owed his best friend at least that much.
+After that disastrous conversation in Jake's office, he had convinced himself that pushing the subject any further would only embarrass both of them. If pretending nothing had happened was what Jake wanted, then he would do exactly that. He owed his best friend at least that much.
 
-Unfortunately, pretending nothing had happened turned out to be considerably harder than he'd expected. Every time he caught \[Y/n\] hesitating before entering his office, he wondered whether he had somehow offended him. Every time the strategist cut one of their conversations short, Zuko found himself replaying every word he'd said beforehand, desperately searching for whatever mistake he'd made. Every time \[Y/n\] excused himself a little earlier than usual, the Fire Lord couldn't stop himself from wondering whether his company had somehow become unpleasant.
+Unfortunately, pretending nothing had happened turned out to be considerably harder than he'd expected. Every time he caught Jake hesitating before entering his office, he wondered whether he had somehow offended him. Every time the strategist cut one of their conversations short, Zuko found himself replaying every word he'd said beforehand, desperately searching for whatever mistake he'd made. Every time Jake excused himself a little earlier than usual, the Fire Lord couldn't stop himself from wondering whether his company had somehow become unpleasant.
 
 He never found an answer.
 
@@ -92,9 +92,9 @@ It was when everyone else left that the problems began. The room would suddenly 
 
 It became almost absurd how often it happened.
 
-Several times, Zuko caught himself walking toward \[Y/n\]'s office with no particular reason beyond wanting to talk to him, only to stop halfway down the corridor and turn around before reaching the door.
+Several times, Zuko caught himself walking toward Jake's office with no particular reason beyond wanting to talk to him, only to stop halfway down the corridor and turn around before reaching the door.
 
-Almost every one of those occasions coincided with \[Y/n\] doing exactly the same thing from the opposite end of the palace.
+Almost every one of those occasions coincided with Jake doing exactly the same thing from the opposite end of the palace.
 
 Neither of them ever knew.
 
@@ -106,7 +106,7 @@ It merely reminded everyone just how extraordinary that partnership had become.
 
 The difference was impossible to ignore.
 
-Neither \[Y/n\] nor Zuko realised they were mourning exactly the same thing. Neither spent those two weeks wishing for impossible fantasies.
+Neither Jake nor Zuko realised they were mourning exactly the same thing. Neither spent those two weeks wishing for impossible fantasies.
 
 What they missed was something far simpler.
 
@@ -114,9 +114,9 @@ They missed talking to each other without thinking first. They missed laughing w
 
 And because both believed they were solely responsible for ruining it... Neither found the courage to take the first step toward fixing it. And so the awkwardness continued. Day after day. Growing slightly worse each time neither of them found the courage to say what actually needed to be said.
 
-And now, \[Y/n\] sat alone in his office, staring down at the latest report that had arrived from the Southern Water Tribe. The parchment was covered in Sokka's handwriting, which somehow managed to look simultaneously organised and slightly aggressive. Normally, that alone would have been enough to improve his mood. Unfortunately, the contents were significantly less encouraging. The report detailed everything the Southern Water Tribe's investigators had managed to learn from the Burning Eye prisoners during the previous week. Which was essentially nothing. Interrogations had produced no new names. No locations. No meaningful information about leadership. No indication of future plans. The prisoners either genuinely didn't know anything useful or were far more disciplined than anyone had initially assumed. Neither possibility made him particularly happy.
+And now, Jake sat alone in his office, staring down at the latest report that had arrived from the Southern Water Tribe. The parchment was covered in Sokka's handwriting, which somehow managed to look simultaneously organised and slightly aggressive. Normally, that alone would have been enough to improve his mood. Unfortunately, the contents were significantly less encouraging. The report detailed everything the Southern Water Tribe's investigators had managed to learn from the Burning Eye prisoners during the previous week. Which was essentially nothing. Interrogations had produced no new names. No locations. No meaningful information about leadership. No indication of future plans. The prisoners either genuinely didn't know anything useful or were far more disciplined than anyone had initially assumed. Neither possibility made him particularly happy.
 
-After finishing the final page, \[Y/n\] let out a long sigh and dragged a hand through his hair before dropping the report onto the growing pile beside his desk.
+After finishing the final page, Jake let out a long sigh and dragged a hand through his hair before dropping the report onto the growing pile beside his desk.
 
 A few moments later, he found himself reviewing banquet security plans instead. Unfortunately, that wasn't an improvement. The strategist stared blankly at the schedule in front of him. One and a half months. That was all that remained. Six weeks. Forty-five days.
 
@@ -126,7 +126,7 @@ The first problem involved the Burning Eye. The second involved politicians. The
 
 And the fifth problem...
 
-\[Y/n\] immediately looked away from that thought. Unfortunately, it remained there. Waiting. Like it always did.
+Jake immediately looked away from that thought. Unfortunately, it remained there. Waiting. Like it always did.
 
 The strategist groaned and dropped his head into his hands.
 
@@ -148,7 +148,7 @@ Someone tries to kill him. He stops them. Problem solved. Simple. Manageable. Un
 
 The strategist stared at the security report for another moment. Then sighed before reaching for his tea, only to discover it had gone cold. Which somehow felt like the perfect summary of the last two weeks.
 
-\[Y/n\] slowly lowered his head into his hands once more.
+Jake slowly lowered his head into his hands once more.
 
 The office was silent. The reports remained scattered across his desk. The security plans remained unfinished. The cold tea remained untouched. For several long moments, he simply sat there and breathed.
 
@@ -194,7 +194,7 @@ Zuko was the Fire Lord. The ruler of an entire nation. His best friend. The idea
 
 It was natural. Reasonable. Expected.
 
-\[Y/n\] understood all of that. Logically, he understood it perfectly. His heart, unfortunately, seemed determined to be an idiot.
+Jake understood all of that. Logically, he understood it perfectly. His heart, unfortunately, seemed determined to be an idiot.
 
 The strategist laughed. A short, bitter sound. Because wasn't that ironic? His entire life, people had praised him for being calm. Collected. Rational. The strategist. The planner. The person who could detach himself from emotion and focus on facts. The person who always thought before acting. Who always remained composed. Who always saw situations clearly.
 
@@ -224,17 +224,17 @@ The strategist lowered his forehead onto the desk. The cool wood pressed against
 
 The easy conversations. The jokes. The friendship. The comfort that had always existed between them. Two weeks. Two *stupid* weeks. And somehow he'd managed to damage something that had survived nearly ten years apart.
 
-The realisation hurt more than anything else. Because if there was one thing \[Y/n\] genuinely couldn't forgive himself for, it was that. Not the feelings. Not the heartbreak. Not even the embarrassment.
+The realisation hurt more than anything else. Because if there was one thing Jake genuinely couldn't forgive himself for, it was that. Not the feelings. Not the heartbreak. Not even the embarrassment.
 
 The possibility that he was ruining things between himself and Zuko. That was the part he couldn't bear. And the more he thought about it, the more convinced he became that he was already doing exactly that.
 
-He was hurting the one person he wanted to protect most, and Zuko didn't even know why. The knowledge made \[Y/n\] hate himself more with each passing day. If this had been any other problem, he would have solved it already. He would have buried his pride, swallowed his emotions, done whatever was necessary to keep their friendship intact.
+He was hurting the one person he wanted to protect most, and Zuko didn't even know why. The knowledge made Jake hate himself more with each passing day. If this had been any other problem, he would have solved it already. He would have buried his pride, swallowed his emotions, done whatever was necessary to keep their friendship intact.
 
 But this... this refused to obey reason.
 
 No matter how viciously he criticised himself, no matter how many sleepless nights he spent trying to convince his own heart to let go, that stupid ache in his chest refused to disappear. It simply remained there, stubborn and relentless, poisoning every conversation and every glance until it felt like it was slowly destroying the most precious relationship he'd ever had. He wanted to rip the feeling out of himself. To tear it away by force if he had to. Instead, all he could do was watch as it continued ruining everything, while Zuko smiled a little less convincingly with each passing day, and hate himself for being powerless to stop it.
 
-\[Y/n\] squeezed his eyes shut. It didn't help. If anything, it made it worse. Because now there was nothing to distract him. Nothing except his own thoughts. And once they started moving, they refused to stop.
+Jake squeezed his eyes shut. It didn't help. If anything, it made it worse. Because now there was nothing to distract him. Nothing except his own thoughts. And once they started moving, they refused to stop.
 
 The memories arrived one after another. Relentless.
 
@@ -256,7 +256,7 @@ Of everything his mind could have chosen, it kept returning to that. The pieces.
 
 The realisation that, despite eight years apart, Zuko still somehow felt familiar, still somehow felt like home.
 
-\[Y/n\] pressed the heels of his hands against his eyes.
+Jake pressed the heels of his hands against his eyes.
 
 *Please stop...*
 
@@ -266,7 +266,7 @@ The shed. The strategist immediately wished his memory would skip that one. Unfo
 
 The medbay followed immediately afterwards. The worry. The relief. The exhaustion.
 
-Then the tea with Iroh. His gentle smile and warmth. The way he talked about \[Y/n\]'s return as if it were one of the best things that'd happened to his beloved nephew. The way he talked about fire and lightning being perfect together, balancing each other, helping each other.
+Then the tea with Iroh. His gentle smile and warmth. The way he talked about Jake's return as if it were one of the best things that'd happened to his beloved nephew. The way he talked about fire and lightning being perfect together, balancing each other, helping each other.
 
 Then dinner with Ursa. The warmth of it. The normality. The strange feeling of belonging somewhere again after years spent convincing himself he didn't need that.
 
@@ -282,7 +282,7 @@ Agni help him.
 
 The room.
 
-\[Y/n\] lowered his head further into his hands. Because that memory hurt most of all. The conversation. The honesty. The way they'd finally admitted things neither of them usually said aloud. How much they cared. How much they worried. How badly they wanted to protect each other.
+Jake lowered his head further into his hands. Because that memory hurt most of all. The conversation. The honesty. The way they'd finally admitted things neither of them usually said aloud. How much they cared. How much they worried. How badly they wanted to protect each other.
 
 The way Zuko had looked at him. The way he'd listened. The way he'd understood.
 
@@ -308,7 +308,7 @@ And that was exactly the problem.
 
 The memories didn't stop. They simply went further back. Past the Southern Water Tribe. Past the war. Past the reunion. Past the letter. Past everything.
 
-Until suddenly, \[Y/n\] was remembering a palace courtyard and two children arguing over a Pai Sho board. Six and seven years old. The memory arrived so clearly it almost hurt. Zuko sitting across from him with his arms folded. Scowling. Always scowling. The future Fire Lord had somehow spent half his childhood looking offended by something. Usually \[Y/n\].
+Until suddenly, Jake was remembering a palace courtyard and two children arguing over a Pai Sho board. Six and seven years old. The memory arrived so clearly it almost hurt. Zuko sitting across from him with his arms folded. Scowling. Always scowling. The future Fire Lord had somehow spent half his childhood looking offended by something. Usually Jake.
 
 The strategist let out a weak laugh despite himself. Because he remembered that too. Remembered beating him. Repeatedly.
 
@@ -336,7 +336,7 @@ The memories blurred together.
 
 Sleepovers. Late-night conversations. Theaters. Festival celebrations. Fireworks. Birthday parties. Afternoons spent practising forms until both of them were exhausted.
 
-The way Zuko always became intensely competitive over completely pointless things. The way he celebrated victories. The way he sulked after losses. The way he'd immediately drag \[Y/n\] into whatever ridiculous idea had just occurred to him.
+The way Zuko always became intensely competitive over completely pointless things. The way he celebrated victories. The way he sulked after losses. The way he'd immediately drag Jake into whatever ridiculous idea had just occurred to him.
 
 The strategist felt his throat tighten. Because the further back the memories went, the worse it became.
 
@@ -346,7 +346,7 @@ In all of them.
 
 Every year. Every memory. Every stage of growing up. Zuko had been there.
 
-The realisation struck harder than any of the others. Because suddenly \[Y/n\] wasn't thinking about the Southern Water Tribe. Or the banquet. Or the Chamberlain. Or the stupid feelings that refused to die.
+The realisation struck harder than any of the others. Because suddenly Jake wasn't thinking about the Southern Water Tribe. Or the banquet. Or the Chamberlain. Or the stupid feelings that refused to die.
 
 He was thinking about seven-year-old Zuko demanding rematches until he finally won.
 
@@ -358,7 +358,7 @@ About all the tiny memories that should have been insignificant. The kind most p
 
 The thought hit him harder than anything else. Because it meant those memories weren't one-sided. They mattered to both of them. They always had.
 
-\[Y/n\] lowered his head further into his hands. His chest ached. His throat felt tight. And for perhaps the first time since all of this began, he understood why he couldn't make the feelings disappear.
+Jake lowered his head further into his hands. His chest ached. His throat felt tight. And for perhaps the first time since all of this began, he understood why he couldn't make the feelings disappear.
 
 It wasn't because of the Southern Water Tribe.
 
@@ -374,7 +374,7 @@ The truth was that somewhere along the way, without ever realising it, Zuko had 
 
 And that realisation hurt enough to make him wish the memories had stayed buried.
 
-\[Y/n\] tried to push the thought away.
+Jake tried to push the thought away.
 
 Again.
 
@@ -448,7 +448,7 @@ The answer had been sitting in front of him the entire time.
 
 And no matter how much he wished otherwise, no amount of strategy, logic, or planning was going to make it disappear.
 
-The office door opened. \[Y/n\] nearly jumped out of his skin. For one brief, horrifying moment, he thought it might be Zuko. The possibility alone was enough to send a fresh wave of panic through him.
+The office door opened. Jake nearly jumped out of his skin. For one brief, horrifying moment, he thought it might be Zuko. The possibility alone was enough to send a fresh wave of panic through him.
 
 Fortunately, it wasn't.
 
@@ -456,7 +456,7 @@ Unfortunately, it was Suki.
 
 Which wasn't much better.
 
-The Kyoshi Warrior stepped into the room and closed the door behind her. For a second, neither of them spoke. \[Y/n\] immediately straightened in his chair and reached for the nearest report, desperately trying to look like a man who hadn't been quietly having an emotional crisis thirty seconds earlier. He adjusted the papers. Picked up his brush. Forced his expression back into something resembling normality. The effort lasted approximately two seconds. Because the moment he looked up, he realised Suki was already watching him.
+The Kyoshi Warrior stepped into the room and closed the door behind her. For a second, neither of them spoke. Jake immediately straightened in his chair and reached for the nearest report, desperately trying to look like a man who hadn't been quietly having an emotional crisis thirty seconds earlier. He adjusted the papers. Picked up his brush. Forced his expression back into something resembling normality. The effort lasted approximately two seconds. Because the moment he looked up, he realised Suki was already watching him.
 
 And she knew.
 
@@ -464,7 +464,7 @@ Maybe not the details. Maybe not everything. But enough.
 
 The strategist had spent years becoming very good at hiding things. Suki had spent years becoming very good at noticing things. Neither skill was particularly useful right now.
 
-A sad smile appeared on her face. Small, gentle, and real. A smile that meant she already knew the answer to a question. \[Y/n\] immediately hated it. Because sympathy was dangerous. Sympathy meant people noticed. And right now, he desperately wanted nobody to notice anything.
+A sad smile appeared on her face. Small, gentle, and real. A smile that meant she already knew the answer to a question. Jake immediately hated it. Because sympathy was dangerous. Sympathy meant people noticed. And right now, he desperately wanted nobody to notice anything.
 
 The strategist cleared his throat and gestured vaguely toward the chair across from his desk.
 
@@ -474,9 +474,9 @@ Suki's smile softened slightly. For a moment, she didn't answer. Which somehow m
 
 "I did." The answer was quiet. Then her eyes flicked toward the untouched dinner. The scattered reports. The cold tea. And finally, back to him. "But I think whatever I came here for can probably wait a minute."
 
-The knot in \[Y/n\]'s stomach immediately tightened. Because suddenly he had the horrible feeling that Suki wasn't here to discuss work at all. Suki was quiet for a moment before leaning back slightly in her chair.
+The knot in Jake's stomach immediately tightened. Because suddenly he had the horrible feeling that Suki wasn't here to discuss work at all. Suki was quiet for a moment before leaning back slightly in her chair.
 
-"\[Y/n\]."
+"Jake."
 
 "What?" The strategist immediately knew he wasn't going to like whatever came next.
 
@@ -484,7 +484,7 @@ The knot in \[Y/n\]'s stomach immediately tightened. Because suddenly he had the
 
 This? This was concern. Real concern. And right now, concern felt dangerous.
 
-"I'm fine." \[Y/n\] forced a shrug. Suki stared at him. The silence lasted exactly long enough for him to know she didn't believe him. Then she sighed.
+"I'm fine." Jake forced a shrug. Suki stared at him. The silence lasted exactly long enough for him to know she didn't believe him. Then she sighed.
 
 "No, you're not." The answer came immediately. Certain. Matter-of-fact. The kind of statement that wasn't really an argument so much as an observation. The strategist looked away.
 
@@ -498,31 +498,31 @@ This? This was concern. Real concern. And right now, concern felt dangerous.
 
 "The banquet is *making* me miserable."
 
-"The banquet is not responsible for all of this." Suki's eyebrow twitched. The gesture toward him was vague. Yet somehow incredibly accurate. \[Y/n\] hated it. The Kyoshi Warrior was quiet for a moment. Then her expression softened slightly. "You and Zuko have both been a wreck for two weeks."
+"The banquet is not responsible for all of this." Suki's eyebrow twitched. The gesture toward him was vague. Yet somehow incredibly accurate. Jake hated it. The Kyoshi Warrior was quiet for a moment. Then her expression softened slightly. "You and Zuko have both been a wreck for two weeks."
 
 The strategist froze. Only for a second. But it was enough. Suki noticed. Of course she noticed. She always noticed. Neither of them commented on it. Instead, she continued.
 
-"Nobody knows why." She started, concern clear in her voice. "The Chamberlain thinks you're both overworked." She continued, causing \[Y/n\]'s mind to flash to the old man who'd unleashed the floodgates that caused this whole mess with those comments of his. "Ty Lee thinks you've secretly started a blood feud." That actually earned the faintest snort. Good. At least something was normal.
+"Nobody knows why." She started, concern clear in her voice. "The Chamberlain thinks you're both overworked." She continued, causing Jake's mind to flash to the old man who'd unleashed the floodgates that caused this whole mess with those comments of his. "Ty Lee thinks you've secretly started a blood feud." That actually earned the faintest snort. Good. At least something was normal.
 
 Unfortunately, Suki wasn't finished.
 
-"Mak and Jee noticed too." That got his attention. Suki watched the flicker of surprise in his face, sighing softly. "They haven't said anything." The reassurance came immediately. "But still..." Suki folded her arms. "Something happened." \[Y/n\] felt his stomach tighten. The strategist immediately looked back toward the reports on his desk.
+"Mak and Jee noticed too." That got his attention. Suki watched the flicker of surprise in his face, sighing softly. "They haven't said anything." The reassurance came immediately. "But still..." Suki folded her arms. "Something happened." Jake felt his stomach tighten. The strategist immediately looked back toward the reports on his desk.
 
 "I'm just not feeling well." The excuse sounded weak even to him. Suki didn't bother pretending to believe it.
 
-"And Zuko?" The question was casual. Too casual. \[Y/n\] focused very hard on the report in front of him.
+"And Zuko?" The question was casual. Too casual. Jake focused very hard on the report in front of him.
 
 "I don't know." A lie. Not technically. He didn't know exactly what Zuko was feeling.  Only that he'd looked just as miserable for the last two weeks. Only that every conversation between them had become awkward. Only that neither of them seemed capable of looking at the other for too long anymore. Only that every interaction felt wrong.
 
 The strategist pushed the thought away immediately. Then cleared his throat.
 
-"You said you needed something." The change in subject was obvious. Painfully obvious. Neither of them acknowledged that. Instead, \[Y/n\] gestured toward her. "What did you come here for?"
+"You said you needed something." The change in subject was obvious. Painfully obvious. Neither of them acknowledged that. Instead, Jake gestured toward her. "What did you come here for?"
 
-Suki studied him. And, for one terrifying moment, he thought she might ignore the question entirely. Thought she might keep pushing. Instead, she let out a slow breath. The sad smile returned. Small. Knowing. Far more knowing than \[Y/n\] was comfortable with. Then she nodded.
+Suki studied him. And, for one terrifying moment, he thought she might ignore the question entirely. Thought she might keep pushing. Instead, she let out a slow breath. The sad smile returned. Small. Knowing. Far more knowing than Jake was comfortable with. Then she nodded.
 
 "Right." The single word carried enough understanding to make him nervous. Fortunately, she finally looked away. Unfortunately, the expression on her face suggested the conversation wasn't nearly as over as she was pretending it was. "The security plan." Suki shook her head before holding out a hand.
 
-"For the banquet?" \[Y/n\] frowned.
+"For the banquet?" Jake frowned.
 
 "Unless we're suddenly guarding a cabbage merchant convention."
 
@@ -534,7 +534,7 @@ The strategist snorted despite himself. Then reached toward a stack of documents
 
 "In case any of your girls aren't available."
 
-The Kyoshi Warrior blinked. Then looked at the additional document. \[Y/n\] had already included alternate assignments, adjusted patrol routes, replacement positions, and revised response plans. Of course he had.
+The Kyoshi Warrior blinked. Then looked at the additional document. Jake had already included alternate assignments, adjusted patrol routes, replacement positions, and revised response plans. Of course he had.
 
 "You already planned for that?"
 
@@ -542,7 +542,7 @@ The Kyoshi Warrior blinked. Then looked at the additional document. \[Y/n\] had 
 
 "Yeah." She breathed out, looking him over as her eyes softened. "I know." She accepted the documents and skimmed the first page. Exactly long enough to confirm everything looked correct. Then nodded. "Thanks."
 
-\[Y/n\] simply hummed and immediately returned his attention to the report waiting on his desk. The conversation should have ended there. Probably would have. Unfortunately, Suki didn't leave immediately. Instead, she remained standing where she was. Quiet. Watching him. The strategist felt the weight of her gaze almost immediately. Unfortunately, he already knew what she'd see. The dark circles beneath his eyes. The exhaustion. The fact that he'd barely been sleeping. The redness lingering around his eyes from a night spent fighting thoughts he no longer had the energy to suppress.
+Jake simply hummed and immediately returned his attention to the report waiting on his desk. The conversation should have ended there. Probably would have. Unfortunately, Suki didn't leave immediately. Instead, she remained standing where she was. Quiet. Watching him. The strategist felt the weight of her gaze almost immediately. Unfortunately, he already knew what she'd see. The dark circles beneath his eyes. The exhaustion. The fact that he'd barely been sleeping. The redness lingering around his eyes from a night spent fighting thoughts he no longer had the energy to suppress.
 
 The fact that he looked wrong.
 
@@ -554,9 +554,9 @@ Just... wrong.
 
 Like something important inside him had cracked.
 
-\[Y/n\] kept his eyes on the report. Pretended not to notice. Pretended not to care. Pretended everything was normal. The act felt increasingly pathetic. After a long moment, Suki sighed. The sound was soft. Sad. The sort of sigh someone made when they knew they couldn't help. The Kyoshi Warrior took a step toward the door. Then stopped.
+Jake kept his eyes on the report. Pretended not to notice. Pretended not to care. Pretended everything was normal. The act felt increasingly pathetic. After a long moment, Suki sighed. The sound was soft. Sad. The sort of sigh someone made when they knew they couldn't help. The Kyoshi Warrior took a step toward the door. Then stopped.
 
-"\[Y/n\]."
+"Jake."
 
 "Hm?" The strategist's grip tightened slightly around his pen. Suki hesitated. For once, she seemed genuinely uncertain. Then she looked back at him before speaking quietly.
 
@@ -564,11 +564,11 @@ Like something important inside him had cracked.
 
 No teasing. No jokes. No smug comments. Just sincerity. The kind that somehow hurt more than anything else. Because she meant it.
 
-\[Y/n\] stared down at the report in front of him. The words blurred slightly. He swallowed. Opened his mouth. Then closed it again. Nothing came out. Not because he didn't hear her. Not because he didn't appreciate it. Because if he tried to answer, he wasn't entirely sure what would happen. And right now, he couldn't risk finding out.
+Jake stared down at the report in front of him. The words blurred slightly. He swallowed. Opened his mouth. Then closed it again. Nothing came out. Not because he didn't hear her. Not because he didn't appreciate it. Because if he tried to answer, he wasn't entirely sure what would happen. And right now, he couldn't risk finding out.
 
 So the silence stretched. Long enough for the answer to become obvious. Long enough for Suki to understand. The Kyoshi Warrior's expression softened one final time. Then she nodded. Slowly. As though accepting something.
 
-"Okay." The word was quiet, but carried enough weight that it almost crushed him. A moment later, she turned and walked out of the office. The door clicked shut behind her, leaving \[Y/n\] alone once more.
+"Okay." The word was quiet, but carried enough weight that it almost crushed him. A moment later, she turned and walked out of the office. The door clicked shut behind her, leaving Jake alone once more.
 
 The strategist stared at the report for several seconds. Then lowered his head. Because somewhere beneath the exhaustion, the guilt, the confusion, and the ache in his chest, another feeling had settled.
 
@@ -598,7 +598,7 @@ So many people who cared. And somehow he still sat here alone, pretending everyt
 
 He squeezed his eyes shut, and for perhaps the hundredth time that day, he hated himself for it.
 
-The office was silent. Suki was gone. The door was closed. And for the first time all evening, there was no strength left within him to pretend. \[Y/n\] stared down at the report in front of him. Then at the untouched security plans. Then at absolutely nothing. The pressure he'd spent weeks forcing down suddenly felt unbearable.  His hands shook slightly. The strategist immediately clenched them into fists. As though that would somehow help. As though he could still control any of this.
+The office was silent. Suki was gone. The door was closed. And for the first time all evening, there was no strength left within him to pretend. Jake stared down at the report in front of him. Then at the untouched security plans. Then at absolutely nothing. The pressure he'd spent weeks forcing down suddenly felt unbearable.  His hands shook slightly. The strategist immediately clenched them into fists. As though that would somehow help. As though he could still control any of this.
 
 He was ruining everything.
 
@@ -610,15 +610,15 @@ The awkward conversations. The shorter discussions. The way he'd started avoidin
 
 Because Zuko didn't even know why. That was the cruellest part. The Fire Lord had absolutely no idea what was happening. As far as he knew, his best friend had simply started pulling away. Started acting strangely. Started treating him differently for reasons he couldn't understand.
 
-And the more \[Y/n\] thought about it, the more awful that became.
+And the more Jake thought about it, the more awful that became.
 
-Because Zuko would blame himself. Of course he would. He always did. \[Y/n\] knew him too well. Knew exactly how his mind worked. Every awkward conversation. Every failed joke. Every uncomfortable silence. Zuko was probably dissecting all of it. Trying to figure out what he'd done wrong. Trying to figure out why things felt different. Trying to fix a problem he didn't even know existed.
+Because Zuko would blame himself. Of course he would. He always did. Jake knew him too well. Knew exactly how his mind worked. Every awkward conversation. Every failed joke. Every uncomfortable silence. Zuko was probably dissecting all of it. Trying to figure out what he'd done wrong. Trying to figure out why things felt different. Trying to fix a problem he didn't even know existed.
 
 He didn't have the right. That thought had become almost as constant as the ache in his chest. He didn't have the right to make Zuko question himself. Didn't have the right to pull away from the person who had spent countless nights hoping he'd find his way home, who had welcomed him back into his life without hesitation, who had trusted him with everything from the Fire Nation's future to his own fears and doubts.
 
 Zuko had done nothing to deserve this.
 
-Nothing except continue being exactly the person \[Y/n\] had always admired. Yet somehow, because of feelings that were entirely his own fault, he had repaid that kindness by becoming distant, awkward and withdrawn. Every strained conversation felt like another betrayal. Every excuse to leave early felt like another wound he was inflicting on someone who had never once intended to hurt him.
+Nothing except continue being exactly the person Jake had always admired. Yet somehow, because of feelings that were entirely his own fault, he had repaid that kindness by becoming distant, awkward and withdrawn. Every strained conversation felt like another betrayal. Every excuse to leave early felt like another wound he was inflicting on someone who had never once intended to hurt him.
 
 So he kept trying to stop. Every morning he promised himself he would act normally. He would smile when Zuko smiled. He would laugh at his jokes. He would stay after meetings instead of immediately finding an excuse to leave. He would prove to himself that he was stronger than whatever ridiculous feeling had taken root inside him. Then Zuko would walk into the room, their eyes would meet for the briefest of moments, and that familiar ache would bloom beneath his ribs all over again.
 
@@ -626,9 +626,9 @@ It wasn't just there anymore. It seemed to grow every time they were together, t
 
 That was the trap he couldn't escape. Being near Zuko made the feeling in his chest unbearable, but avoiding him hurt in an entirely different way. Every instinct screamed at him to stay close to his oldest friend, to return to the effortless conversations and comfortable silences they had always shared. At the same time, every moment spent beside him made it harder to pretend those feelings weren't there, made it harder to stop himself from wanting something he knew could never happen. It was an impossible balance, and with every passing day he found himself failing it a little more.
 
-He hated himself for every hesitant smile, every shortened conversation, every step he took away from Zuko. But no matter how fiercely he scolded himself, no matter how desperately he begged his own heart to let go, it refused. It simply kept beating harder whenever Zuko was near, as though determined to ruin the one relationship \[Y/n\] valued above all others.
+He hated himself for every hesitant smile, every shortened conversation, every step he took away from Zuko. But no matter how fiercely he scolded himself, no matter how desperately he begged his own heart to let go, it refused. It simply kept beating harder whenever Zuko was near, as though determined to ruin the one relationship Jake valued above all others.
 
-And all because \[Y/n\] was too weak to get over something that was never going to happen.
+And all because Jake was too weak to get over something that was never going to happen.
 
 The thought finally broke something. A sharp, painful crack somewhere deep inside his chest.
 
@@ -674,7 +674,7 @@ For hurting Zuko...
 
 "Please stop!"
 
-The words poured out between ragged breaths, quiet enough that nobody outside the room would hear, harsh enough that every one of them cut. Because if there was one person \[Y/n\] had always known how to be cruel to, it was himself.
+The words poured out between ragged breaths, quiet enough that nobody outside the room would hear, harsh enough that every one of them cut. Because if there was one person Jake had always known how to be cruel to, it was himself.
 
 And right now, he couldn't think of a single reason he didn't deserve it.
 

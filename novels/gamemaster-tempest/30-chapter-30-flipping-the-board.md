@@ -10,11 +10,11 @@ The meeting room adjoining the palace council chambers was crowded despite the l
 
 'Takumi' glared at everyone with the impotent fury of a man who had spent the last hour discovering exactly how badly his plans had failed. Beside him sat the Dai Li agent. Unlike 'Takumi', the Earth Kingdom operative looked considerably more nervous. The man looked significantly less confident than he had during the kidnapping. The remaining eight Burning Eye operatives occupied the floor nearby under heavy guard.
 
-Kenta stood behind them with his arms folded. Hori stood beside him. Neither soldier looked particularly concerned. After all, every prisoner had already been searched, restrained, searched again, restrained again, and then searched one more time because Kenta had apparently become paranoid after discovering how many hidden weapons professional terrorists could fit inside their clothing. And considering Kenta had personally witnessed \[Y/n\] electrocute one of them unconscious earlier, he didn't seem eager to be the guard who disappointed the Chief Strategist by letting one of the prisoners keep a hidden weapon.
+Kenta stood behind them with his arms folded. Hori stood beside him. Neither soldier looked particularly concerned. After all, every prisoner had already been searched, restrained, searched again, restrained again, and then searched one more time because Kenta had apparently become paranoid after discovering how many hidden weapons professional terrorists could fit inside their clothing. And considering Kenta had personally witnessed Jake electrocute one of them unconscious earlier, he didn't seem eager to be the guard who disappointed the Chief Strategist by letting one of the prisoners keep a hidden weapon.
 
 At the centre of the room sat the actual meeting.
 
-Zuko occupied the head of the table. \[Y/n\] sat beside him. Mak stood nearby, reviewing several reports Jee had only recently finished compiling. Aang, Katara, Sokka, Toph, Hakoda, Malina, Mai, Ty Lee and the Northern Water Tribe representatives occupied the remaining seats.
+Zuko occupied the head of the table. Jake sat beside him. Mak stood nearby, reviewing several reports Jee had only recently finished compiling. Aang, Katara, Sokka, Toph, Hakoda, Malina, Mai, Ty Lee and the Northern Water Tribe representatives occupied the remaining seats.
 
 The Grand Chamberlain pinched the bridge of his nose for what was likely the twentieth time that evening. His posture radiated the sort of exhausted irritation only a man who had spent months planning a political banquet could achieve. Around him sat captured terrorists, intelligence reports, and enough evidence of a multi-national conspiracy to occupy several governments for the foreseeable future. None of which, apparently, improved his mood.
 
@@ -26,9 +26,9 @@ The Grand Chamberlain pinched the bridge of his nose for what was likely the twe
 
 "Well, yeah." Sokka gestured toward the bound operatives occupying the floor. "You can't blame the seating arrangements for that." Toph snorted. Aang immediately looked away to hide a smile. Sokka continued regardless. "Food was good. Decorations were good. Music was good." Sokka nodded thoughtfully. "The terrorism was a whole separate issue." The Chamberlain stared at him for several long seconds before deciding the conversation wasn't worth surviving and simply turning away. With a low groan, he rubbed both temples and muttered something under his breath that sounded suspiciously like a prayer for patience.
 
-Beside each other at the table, Zuko and \[Y/n\] exchanged a glance. Both immediately recognised the exact same thought in the other's eyes. This whole banquet had been the Chamberlain's idea. The months of planning. The endless guest lists. The marriage dossiers. The noble families. All of it. Neither said a word. Neither pointed it out. Both very wisely chose to bite their tongues and remain silent. Across the room, Mai noticed the shared look and immediately had to hide a smile behind her teacup. On the other side of the table, Toph stretched in her chair.
+Beside each other at the table, Zuko and Jake exchanged a glance. Both immediately recognised the exact same thought in the other's eyes. This whole banquet had been the Chamberlain's idea. The months of planning. The endless guest lists. The marriage dossiers. The noble families. All of it. Neither said a word. Neither pointed it out. Both very wisely chose to bite their tongues and remain silent. Across the room, Mai noticed the shared look and immediately had to hide a smile behind her teacup. On the other side of the table, Toph stretched in her chair.
 
-"So are we waiting for somebody or are we just staring at these idiots until sunrise?" One of the prisoners looked offended and snapped his head toward Toph, his accessories jingling in the process. Toph pointed directly at him. "Yeah, you specifically." Across the room, 'Takumi' glared at everyone. The glare seemed particularly focused on \[Y/n\], who ignored him completely. The strategist was currently studying several documents Jee had assembled from the captured operatives.
+"So are we waiting for somebody or are we just staring at these idiots until sunrise?" One of the prisoners looked offended and snapped his head toward Toph, his accessories jingling in the process. Toph pointed directly at him. "Yeah, you specifically." Across the room, 'Takumi' glared at everyone. The glare seemed particularly focused on Jake, who ignored him completely. The strategist was currently studying several documents Jee had assembled from the captured operatives.
 
 "The estate raid?" Zuko asked. Jee nodded and opened the folder he had been reviewing. Several pages of hastily compiled reports sat inside, covered in notes from soldiers, investigators, and intelligence officers.
 
@@ -48,37 +48,37 @@ Beside each other at the table, Zuko and \[Y/n\] exchanged a glance. Both immedi
 
 "We did recover material from a number of concealed compartments throughout the estate." Immediately, interest returned. "Financial ledgers. Correspondence. Journals. Meeting notes." He tapped a finger against the stack. "Most of it was hidden well enough that an ordinary search would have missed it entirely."
 
-"Which means we should be highly suspicious of all of it." \[Y/n\] said immediately. Several people blinked. The strategist leaned back in his chair. "Anyone capable of orchestrating a multi-national conspiracy while hiding beneath multiple governments doesn't accidentally leave incriminating evidence lying around his close advisor's house." He gestured toward the documents. "The fact that we found them is exactly why I don't trust them."
+"Which means we should be highly suspicious of all of it." Jake said immediately. Several people blinked. The strategist leaned back in his chair. "Anyone capable of orchestrating a multi-national conspiracy while hiding beneath multiple governments doesn't accidentally leave incriminating evidence lying around his close advisor's house." He gestured toward the documents. "The fact that we found them is exactly why I don't trust them."
 
 "So they're fake?" Hakoda frowned.
 
-"Possibly." \[Y/n\] replied. "Or partially genuine. Or mostly genuine with key details altered. Or entirely fabricated with just enough truth mixed in to appear convincing." Mak glanced toward the reports.
+"Possibly." Jake replied. "Or partially genuine. Or mostly genuine with key details altered. Or entirely fabricated with just enough truth mixed in to appear convincing." Mak glanced toward the reports.
 
 "At the moment, the documents are evidence of what someone may have wanted us to find. Nothing more." The room grew thoughtful.
 
-"Long Feng and Takumi are methodical." \[Y/n\] continued. "Patient. Careful. Every move we've uncovered so far has involved misdirection." His eyes drifted briefly toward the stack of papers. "Which means the safest assumption is that these records were left behind deliberately." A pause followed. "The question isn't whether they're trying to tell us something." His expression hardened slightly. "The question is what they're hoping we'll overlook while we're busy reading it." He let the words sit in the air for a moment as the others in attendance mulled them over before speaking up again.
+"Long Feng and Takumi are methodical." Jake continued. "Patient. Careful. Every move we've uncovered so far has involved misdirection." His eyes drifted briefly toward the stack of papers. "Which means the safest assumption is that these records were left behind deliberately." A pause followed. "The question isn't whether they're trying to tell us something." His expression hardened slightly. "The question is what they're hoping we'll overlook while we're busy reading it." He let the words sit in the air for a moment as the others in attendance mulled them over before speaking up again.
 
-"There's something else." \[Y/n\]'s voice drew the room's attention again. He reached for another report Jee had brought with him and flipped through several pages before finding the section he wanted. "After we identified the real Takumi as the source of the leaks, we started cross-referencing his name against archived records from Ozai's reign." The strategist tapped a finger against the paper. "According to those reports, Takumi wasn't simply another noble. He was a close advisor to my uncle." Several eyebrows rose around the table. "More than that..." \[Y/n\] continued, frowning slightly as he read. "He was apparently considered a personal friend." That got a noticeably stronger reaction. Even Zuko looked surprised. Katara leaned forward slightly.
+"There's something else." Jake's voice drew the room's attention again. He reached for another report Jee had brought with him and flipped through several pages before finding the section he wanted. "After we identified the real Takumi as the source of the leaks, we started cross-referencing his name against archived records from Ozai's reign." The strategist tapped a finger against the paper. "According to those reports, Takumi wasn't simply another noble. He was a close advisor to my uncle." Several eyebrows rose around the table. "More than that..." Jake continued, frowning slightly as he read. "He was apparently considered a personal friend." That got a noticeably stronger reaction. Even Zuko looked surprised. Katara leaned forward slightly.
 
-"What do you know about him?" She asked. The question made \[Y/n\] pause. He stared at the report for a moment before letting out a small, disbelieving laugh.
+"What do you know about him?" She asked. The question made Jake pause. He stared at the report for a moment before letting out a small, disbelieving laugh.
 
 "Honestly?" He looked up from the papers. "Nothing." That answer drew several confused looks.
 
-"Nothing?" Hakoda repeated. \[Y/n\] shook his head.
+"Nothing?" Hakoda repeated. Jake shook his head.
 
 "Until today, I had absolutely no idea they were close." He leaned back in his chair. "I never saw him around my uncle. Not once. No meetings. No dinners. No social visits. Nothing." The more he thought about it, the stranger it became. "Which means one of two things. Either the records are wrong..." He paused briefly. "Or my uncle deliberately kept that relationship away from me." Understanding slowly spread around the room.
 
-"Why would he do that?" Aang tilted his head. \[Y/n\] immediately snorted.
+"Why would he do that?" Aang tilted his head. Jake immediately snorted.
 
 "Because I was a child." Several people laughed quietly. The strategist gestured vaguely toward himself. "A child who spent most of his free time around the Crown Prince." That earned a look from Zuko.
 
-"\[Y/n\]..." Katara began carefully. "Are you saying you would've accidentally exposed classified political information?"
+"Jake..." Katara began carefully. "Are you saying you would've accidentally exposed classified political information?"
 
 "Absolutely." The answer came so quickly that it startled a laugh out of her. "Not intentionally, obviously. But if Uncle had mentioned something sensitive and then Zuko and I started talking about politics or strategy or Pai Sho..." He shrugged. "I could've repeated something without even realising it mattered." His expression softened slightly. "My uncle wasn't paranoid. But he was careful." Beside him, Zuko nodded slowly.
 
-"That actually makes sense." Everyone looked toward him. The Fire Lord folded his arms thoughtfully. "The Burning Eye couldn't have existed back then. Not like this." He glanced toward the closed doors where the prisoners had been taken. "So I seriously doubt your uncle was involved in anything remotely close to what Takumi is doing now." \[Y/n\] nodded in agreement. Zuko continued anyway. "But he was a senior political advisor serving under Ozai. If he had a friendship with another influential noble, that relationship could've affected negotiations, appointments, military planning..." He shrugged. "Anything, really." A small smile tugged at the corner of his mouth. "And your uncle was definitely smart enough to realise that anything he said to you could eventually become something you said to me."
+"That actually makes sense." Everyone looked toward him. The Fire Lord folded his arms thoughtfully. "The Burning Eye couldn't have existed back then. Not like this." He glanced toward the closed doors where the prisoners had been taken. "So I seriously doubt your uncle was involved in anything remotely close to what Takumi is doing now." Jake nodded in agreement. Zuko continued anyway. "But he was a senior political advisor serving under Ozai. If he had a friendship with another influential noble, that relationship could've affected negotiations, appointments, military planning..." He shrugged. "Anything, really." A small smile tugged at the corner of his mouth. "And your uncle was definitely smart enough to realise that anything he said to you could eventually become something you said to me."
 
-"Or something you repeated to your father." \[Y/n\] added.
+"Or something you repeated to your father." Jake added.
 
 "Or one of our tutors." Zuko nodded.
 
@@ -86,9 +86,9 @@ Beside each other at the table, Zuko and \[Y/n\] exchanged a glance. Both immedi
 
 "Politics has always been full of people looking for reasons to misunderstand each other."
 
-"And my uncle spent his entire career making sure nobody got the chance." \[Y/n\] finished quietly. The thought lingered in the room for a moment as everyone considered just how much of the man they had never truly known.
+"And my uncle spent his entire career making sure nobody got the chance." Jake finished quietly. The thought lingered in the room for a moment as everyone considered just how much of the man they had never truly known.
 
-The conversation gradually died down after that. Several people were still considering the implications of Takumi's connection to \[Y/n\]'s uncle, while others had returned to reviewing reports or quietly discussing the next phase of the investigation. For a brief moment, the room settled into an uneasy calm. Then a quiet laugh broke the silence. Every head turned. The man pretending to be Takumi was sitting on the floor with a grin spread across his face, shaking his head as though the entire room had somehow missed the point.
+The conversation gradually died down after that. Several people were still considering the implications of Takumi's connection to Jake's uncle, while others had returned to reviewing reports or quietly discussing the next phase of the investigation. For a brief moment, the room settled into an uneasy calm. Then a quiet laugh broke the silence. Every head turned. The man pretending to be Takumi was sitting on the floor with a grin spread across his face, shaking his head as though the entire room had somehow missed the point.
 
 "You really think you've won..." He said, his smile widening slightly. "You have no idea what you're dealing with." The threat landed with considerably less impact than he seemed to expect. Aang sighed. Katara rolled her eyes. Sokka looked bored. Even the Grand Chamberlain, despite everything he had learned that night, seemed more tired than intimidated.
 
@@ -100,15 +100,15 @@ The conversation gradually died down after that. Several people were still consi
 
 "You don't understand."
 
-"That's usually what people say when they're tied up on the floor." Toph said. Several people laughed. The operative's expression darkened immediately. He looked toward Zuko, then \[Y/n\].
+"That's usually what people say when they're tied up on the floor." Toph said. Several people laughed. The operative's expression darkened immediately. He looked toward Zuko, then Jake.
 
 "You think this is over?"
 
-"Of course it isn't." The answer came from \[Y/n\] before anyone else could speak. The strategist calmly set down his teacup and folded his hands together. "Long Feng spent years building this organisation. We already know they have operatives in multiple nations, political connections, hidden funding sources, and safehouses we haven't discovered yet." He shrugged lightly. "Anyone expecting all of that to disappear overnight would be an idiot." Several people nodded in agreement. Mak looked particularly pleased by the realistic assessment. "It'll take months to dismantle completely." \[Y/n\] continued. "Possibly longer. We'll need to identify remaining members, track down Long Feng and the real Takumi, investigate every lead, and verify every piece of evidence we uncover." The operative's smug smile slowly returned.
+"Of course it isn't." The answer came from Jake before anyone else could speak. The strategist calmly set down his teacup and folded his hands together. "Long Feng spent years building this organisation. We already know they have operatives in multiple nations, political connections, hidden funding sources, and safehouses we haven't discovered yet." He shrugged lightly. "Anyone expecting all of that to disappear overnight would be an idiot." Several people nodded in agreement. Mak looked particularly pleased by the realistic assessment. "It'll take months to dismantle completely." Jake continued. "Possibly longer. We'll need to identify remaining members, track down Long Feng and the real Takumi, investigate every lead, and verify every piece of evidence we uncover." The operative's smug smile slowly returned.
 
 "Then you admit it."
 
-"I do." \[Y/n\] nodded. Then he smiled. The expression immediately made the operative look less confident. "Fortunately, I like our odds." He leaned back in his chair slightly. "After all, your organisation spent months planning tonight. You infiltrated noble circles, replaced guests, planted operatives throughout the palace, coordinated a kidnapping, and constructed an entire plan around isolating me from my allies." The strategist paused. "And I dismantled the whole thing in twelve minutes." Silence filled the room. "While captured." He added. Toph whistled at his confidence. Sokka nearly choked. Even Zuko looked suspiciously amused. Meanwhile, the operative looked ready to strangle someone. \[Y/n\] simply picked up his tea again. The strategist took another sip and looked directly at the bound man. "As I said..." He replied calmly. "I like our odds."
+"I do." Jake nodded. Then he smiled. The expression immediately made the operative look less confident. "Fortunately, I like our odds." He leaned back in his chair slightly. "After all, your organisation spent months planning tonight. You infiltrated noble circles, replaced guests, planted operatives throughout the palace, coordinated a kidnapping, and constructed an entire plan around isolating me from my allies." The strategist paused. "And I dismantled the whole thing in twelve minutes." Silence filled the room. "While captured." He added. Toph whistled at his confidence. Sokka nearly choked. Even Zuko looked suspiciously amused. Meanwhile, the operative looked ready to strangle someone. Jake simply picked up his tea again. The strategist took another sip and looked directly at the bound man. "As I said..." He replied calmly. "I like our odds."
 
 Before 'Takumi' could think of a response, the doors opened. Every conversation immediately stopped as all heads turned toward the entrance.
 
@@ -126,7 +126,7 @@ The name seemed to suck the air from the room.
 
 The Dai Li operative visibly stiffened. For the first time all evening, something resembling genuine discomfort crossed his face. Slowly, Jian looked away. His jaw clenched hard enough to be visible from across the room, but he refused to meet Kuei's eyes. The reaction alone was enough to make several people around the table exchange uneasy looks. Kuei stared at him in disbelief. Then at the restraints. Then back at Jian again.
 
-"What is going on?" He demanded. The confusion had vanished from his voice, replaced by alarm. He stepped further into the room, looking between Zuko, \[Y/n\], and the bound Dai Li operative. "Why is my guard restrained?" His gaze locked onto Jian once more. The Earth King's voice grew sharper with every question. "Someone explain this. Right now."
+"What is going on?" He demanded. The confusion had vanished from his voice, replaced by alarm. He stepped further into the room, looking between Zuko, Jake, and the bound Dai Li operative. "Why is my guard restrained?" His gaze locked onto Jian once more. The Earth King's voice grew sharper with every question. "Someone explain this. Right now."
 
 Zuko was already on his feet before anyone else could answer. The Fire Lord's expression was calm, but there was a heaviness to it that immediately made Kuei's stomach drop.
 
@@ -146,9 +146,9 @@ Zuko was already on his feet before anyone else could answer. The Fire Lord's ex
 
 Zuko let him speak. Let the denial run its course. Let Kuei cling to the possibility that there had been some mistake. Only when the Earth King's voice finally fell silent did the Fire Lord speak again.
 
-"I'm sorry." The apology sounded no easier the second time. "But it's true." Kuei's face tightened. Zuko continued anyway. "Jian assisted in the kidnapping of my Chief Strategist tonight." The words seemed to physically hurt the Earth King. "When \[Y/n\] was taken from the ballroom, Jian was waiting." Zuko glanced briefly toward the bound Dai Li operative. "He helped restrain him. Helped move him. Helped keep him imprisoned." Kuei slowly turned toward Jian, searching desperately for some sign that the accusation was wrong. The former guard remained silent.
+"I'm sorry." The apology sounded no easier the second time. "But it's true." Kuei's face tightened. Zuko continued anyway. "Jian assisted in the kidnapping of my Chief Strategist tonight." The words seemed to physically hurt the Earth King. "When Jake was taken from the ballroom, Jian was waiting." Zuko glanced briefly toward the bound Dai Li operative. "He helped restrain him. Helped move him. Helped keep him imprisoned." Kuei slowly turned toward Jian, searching desperately for some sign that the accusation was wrong. The former guard remained silent.
 
-"And then, he made a mistake." The Fire Lord's gaze shifted toward \[Y/n\]. "While he was being held, \[Y/n\] started asking questions." Several people around the table looked toward the strategist. Kuei followed suit. "\[Y/n\] began narrowing down suspects." Zuko explained. "Military officers didn't fit. Politicians didn't fit. Foreign agents didn't fit. Eventually, he arrived at one name." The room grew noticeably quieter. Even the bound operatives seemed to tense. "Long Feng." The name hung in the air once more. Zuko's expression hardened slightly. "According to \[Y/n\], Jian panicked the moment it was spoken. Not later. Not after evidence was presented. The moment Long Feng's name entered the conversation." Kuei looked toward Jian again. The former agent lowered his head. The Fire Lord reached into the folder beside him.
+"And then, he made a mistake." The Fire Lord's gaze shifted toward Jake. "While he was being held, Jake started asking questions." Several people around the table looked toward the strategist. Kuei followed suit. "Jake began narrowing down suspects." Zuko explained. "Military officers didn't fit. Politicians didn't fit. Foreign agents didn't fit. Eventually, he arrived at one name." The room grew noticeably quieter. Even the bound operatives seemed to tense. "Long Feng." The name hung in the air once more. Zuko's expression hardened slightly. "According to Jake, Jian panicked the moment it was spoken. Not later. Not after evidence was presented. The moment Long Feng's name entered the conversation." Kuei looked toward Jian again. The former agent lowered his head. The Fire Lord reached into the folder beside him.
 
 "And then there's this." Slowly, he placed a small evidence pouch onto the table. Inside sat a familiar sachet. Several people in the room recognised it immediately. Hakoda's expression darkened. The Northern Water Tribe representatives exchanged uneasy looks. Even Kuei frowned as he stared at the object.
 
@@ -172,13 +172,13 @@ A sharp laugh suddenly echoed through the chamber. Everyone turned toward the fa
 
 "A stronger world. A better world. That's what we're building." He laughed again. "And you?" He nodded toward Kuei. "You were nothing but a pawn. Useful enough to keep around while Jian got close to the people we needed him close to, but that's all you ever were."
 
-"That's a very interesting speech coming from you." \[Y/n\] let out a slow sigh. The strategist looked genuinely exhausted. The operative frowned. \[Y/n\] continued before he could respond. "Because if we're discussing pawns, then I think you've misunderstood your position entirely." Several heads turned toward him. "The real Takumi vanished before the operation even began. Long Feng vanished too. They left you standing in the ballroom to take the blame for everything if the plan failed." The operative's expression darkened. \[Y/n\] folded his arms. "You weren't trusted with the important work. You weren't given an escape route. You weren't even considered valuable enough to protect." His eyes narrowed slightly. "The real pawn here was you." To everyone's surprise, the operative simply laughed.
+"That's a very interesting speech coming from you." Jake let out a slow sigh. The strategist looked genuinely exhausted. The operative frowned. Jake continued before he could respond. "Because if we're discussing pawns, then I think you've misunderstood your position entirely." Several heads turned toward him. "The real Takumi vanished before the operation even began. Long Feng vanished too. They left you standing in the ballroom to take the blame for everything if the plan failed." The operative's expression darkened. Jake folded his arms. "You weren't trusted with the important work. You weren't given an escape route. You weren't even considered valuable enough to protect." His eyes narrowed slightly. "The real pawn here was you." To everyone's surprise, the operative simply laughed.
 
 "I know." The answer caught several people off guard. His grin widened. "And I don't care. My sacrifice means nothing compared to what we're building. Long Feng's vision is bigger than any one person. If I die helping create that future, then so be it." Something finally snapped in Jian.
 
 "For once in your life, shut up." The room fell silent again. Jian was glaring at the operative now, genuine anger breaking through the composure he'd maintained all evening. "You sound like an idiot." The operative looked genuinely offended. Jian looked ready to strangle him despite being tied up. "Just shut up, Tatsuo!" The instant the name left his mouth, Jian froze. So did everyone else. Slowly, very slowly, Toph's grin appeared. Sokka sat upright in his chair. Mai raised an eyebrow. Ty Lee blinked.
 
-"Tatsuo?" She repeated. Across the room, the fake Takumi's... No... *Tatsuo's* face went pale. Jian closed his eyes. Too late. The damage was done. Beside Zuko, \[Y/n\] looked thoroughly pleased with himself.
+"Tatsuo?" She repeated. Across the room, the fake Takumi's... No... *Tatsuo's* face went pale. Jian closed his eyes. Too late. The damage was done. Beside Zuko, Jake looked thoroughly pleased with himself.
 
 "Well..." He said lightly. "That certainly makes the paperwork easier." With a quiet sigh, Zuko stepped forward before the conversation could continue spiralling. The Fire Lord's attention shifted away from the prisoners and toward Kuei, Hakoda, and the Northern Water Tribe representatives.
 
@@ -192,11 +192,11 @@ A sharp laugh suddenly echoed through the chamber. Everyone turned toward the fa
 
 "Then I understand completely." The Southern Chief folded his arms. "If you'd warned us beforehand and the wrong person overheard..." He glanced toward Jian. "The entire operation would've fallen apart." The Northern Water Tribe representatives exchanged looks before eventually nodding as well. None of them seemed particularly happy about being kept in the dark, but none could argue with the results. Kuei remained silent longer than anyone else. His eyes stayed fixed on Jian. The betrayal still sat plainly on his face. Eventually, the Earth King exhaled and slowly nodded.
 
-"Clearly..." His voice was quieter than before. More tired. "Clearly, you made the right decision." Jian closed his eyes. Kuei looked away from him at last. "Because if you hadn't..." He glanced around the room at the captured operatives. "...We'd probably still be wondering how Long Feng kept learning everything we did." \[Y/n\] waited for the silence to settle before speaking again. The strategist folded his arms and glanced briefly toward the prisoners occupying the floor.
+"Clearly..." His voice was quieter than before. More tired. "Clearly, you made the right decision." Jian closed his eyes. Kuei looked away from him at last. "Because if you hadn't..." He glanced around the room at the captured operatives. "...We'd probably still be wondering how Long Feng kept learning everything we did." Jake waited for the silence to settle before speaking again. The strategist folded his arms and glanced briefly toward the prisoners occupying the floor.
 
 "For now, Tatsuo, Jian, and the remaining operatives will be transferred to Capital City Prison." None of them looked particularly pleased by that prospect. Good. "They'll be interrogated while we progress with the investigation into the Burning Eye's remaining assets, contacts, funding sources, and safehouses." He glanced toward Jee's reports. "We already know Long Feng didn't build an organisation this large alone. There will be more names. More leads. More people involved." His expression hardened slightly. "We'll find them." His attention shifted toward Kuei.
 
-"As for Jian..." The room grew quieter. The former Dai Li agent looked up for the first time in several minutes. \[Y/n\] continued. "Once the investigation is complete, he'll be returned to the Earth Kingdom." Kuei remained silent, listening. "His crimes were committed against multiple nations, but he betrayed you personally." The strategist's voice remained calm. "He stood at your side. He abused your trust. He used his position to aid Long Feng while pretending to serve the Earth Kingdom." A pause followed. "Because of that, I believe his final judgement belongs to you." Several people around the room nodded. \[Y/n\] inclined his head slightly. "Honour dictates that the person he betrayed should be the one to decide his fate."
+"As for Jian..." The room grew quieter. The former Dai Li agent looked up for the first time in several minutes. Jake continued. "Once the investigation is complete, he'll be returned to the Earth Kingdom." Kuei remained silent, listening. "His crimes were committed against multiple nations, but he betrayed you personally." The strategist's voice remained calm. "He stood at your side. He abused your trust. He used his position to aid Long Feng while pretending to serve the Earth Kingdom." A pause followed. "Because of that, I believe his final judgement belongs to you." Several people around the room nodded. Jake inclined his head slightly. "Honour dictates that the person he betrayed should be the one to decide his fate."
 
 For several moments, Kuei didn't answer. His eyes remained fixed on Jian. The Earth King looked exhausted. Older than he had when he'd entered the room. Eventually, however, he nodded slowly. The gesture carried a weight that words couldn't have.
 
@@ -234,7 +234,7 @@ Zuko slowly rose from his chair as well. The Fire Lord looked genuinely saddened
 
 "Thank you." A few moments later, the four of them departed together. The room settled once more before Hakoda eventually pushed himself to his feet. The Southern Chief stretched slightly and rolled one shoulder.
 
-"Well..." The single word immediately drew attention. "That certainly wasn't the evening I expected." Sokka snorted loudly. Several others looked suspiciously amused. Hakoda ignored them all. Turning toward Zuko and \[Y/n\], he inclined his head. "We'll keep watch in the South." The Northern Water Tribe representatives stood as well.
+"Well..." The single word immediately drew attention. "That certainly wasn't the evening I expected." Sokka snorted loudly. Several others looked suspiciously amused. Hakoda ignored them all. Turning toward Zuko and Jake, he inclined his head. "We'll keep watch in the South." The Northern Water Tribe representatives stood as well.
 
 "We will guard the North." One of them said.
 
@@ -256,41 +256,41 @@ The Grand Chamberlain lasted less than a minute after the others left. With a we
 
 "What?" The Chamberlain frowned. Sokka grinned.
 
-"You're completely wrong." His smile widened further. "Zuko definitely made a connection tonight." The Chamberlain immediately grew suspicious. Aang buried his face in one hand. Katara sighed because she already knew exactly where this was going. Slowly, dramatically, Sokka turned his head until he was looking directly at \[Y/n\]. The grin on his face became absolutely unbearable. "A *very meaningful* connection."
+"You're completely wrong." His smile widened further. "Zuko definitely made a connection tonight." The Chamberlain immediately grew suspicious. Aang buried his face in one hand. Katara sighed because she already knew exactly where this was going. Slowly, dramatically, Sokka turned his head until he was looking directly at Jake. The grin on his face became absolutely unbearable. "A *very meaningful* connection."
 
-"Shut up." \[Y/n\] felt his face heat instantly.
+"Shut up." Jake felt his face heat instantly.
 
 "*Please* shut up." Beside him, Zuko looked equally horrified. Sokka ignored both of them and laughed even harder.
 
 "What?" He asked innocently. "I'm just saying." Katara finally gave up trying to hide her smile.
 
-"For what it's worth..." That instantly made things worse. Both men visibly tensed. Katara smiled sweetly. "The dance was lovely." Both men froze in embarrassment as she continued. "And everyone was watching." The room immediately erupted. Toph doubled over laughing. Sokka slapped the table. Aang didn't even try not to smile. Meanwhile, \[Y/n\] dropped his forehead into one hand while Zuko looked moments away from throwing himself off the nearest balcony.
+"For what it's worth..." That instantly made things worse. Both men visibly tensed. Katara smiled sweetly. "The dance was lovely." Both men froze in embarrassment as she continued. "And everyone was watching." The room immediately erupted. Toph doubled over laughing. Sokka slapped the table. Aang didn't even try not to smile. Meanwhile, Jake dropped his forehead into one hand while Zuko looked moments away from throwing himself off the nearest balcony.
 
 "I hate all of you." The complaint came from both of them at exactly the same time, which only made their friends laugh harder.
 
-The Grand Chamberlain watched the younger generation descend into laughter and teasing for several moments, his expression growing steadily more exasperated with every passing second. Eventually, his gaze drifted away from Sokka's antics and landed on something else entirely. His eyes narrowed slightly. The royal amulet pinned over \[Y/n\]'s chest caught the light as he shifted in his chair. The older man's expression immediately changed.
+The Grand Chamberlain watched the younger generation descend into laughter and teasing for several moments, his expression growing steadily more exasperated with every passing second. Eventually, his gaze drifted away from Sokka's antics and landed on something else entirely. His eyes narrowed slightly. The royal amulet pinned over Jake's chest caught the light as he shifted in his chair. The older man's expression immediately changed.
 
 "Actually..." He said suddenly. The room quieted. "I meant to mention that earlier." Several people looked toward him. The Chamberlain pointed directly at the amulet. "You shouldn't be wearing that." The room went completely silent.
 
-"What?" \[Y/n\] blinked. The older man sighed.
+"What?" Jake blinked. The older man sighed.
 
-"Something like that being displayed so publicly was highly inappropriate." His gaze remained fixed on the amulet. "A royal symbol personally gifted by the Fire Lord, worn openly in front of half the nobility in the nation..." He shook his head. "Surely you understand the impression that creates." Nobody answered. The Chamberlain continued regardless. "The entire purpose of the banquet was to encourage noble families to view His Majesty as a potential husband." His expression tightened. "Instead, they spent the evening watching the Fire Lord's Chief Strategist parade around with a royal amulet before sharing a dance with him." The older man gestured vaguely between them. "Frankly, it made it appear as though Chief Strategist \[Y/n\] was considerably more important to His Majesty than any of the candidates in attendance."
+"Something like that being displayed so publicly was highly inappropriate." His gaze remained fixed on the amulet. "A royal symbol personally gifted by the Fire Lord, worn openly in front of half the nobility in the nation..." He shook his head. "Surely you understand the impression that creates." Nobody answered. The Chamberlain continued regardless. "The entire purpose of the banquet was to encourage noble families to view His Majesty as a potential husband." His expression tightened. "Instead, they spent the evening watching the Fire Lord's Chief Strategist parade around with a royal amulet before sharing a dance with him." The older man gestured vaguely between them. "Frankly, it made it appear as though Chief Strategist Jake was considerably more important to His Majesty than any of the candidates in attendance."
 
-Several people suddenly found the table fascinating. Others looked suspiciously amused. Before \[Y/n\] could think of a response, Zuko spoke first.
+Several people suddenly found the table fascinating. Others looked suspiciously amused. Before Jake could think of a response, Zuko spoke first.
 
-"That's exactly why I gave it to him." The room froze. Nobody moved. Nobody spoke. \[Y/n\] felt every ounce of warmth in his body immediately rush toward his face. Across the table, Sokka looked like he had just been handed the greatest gift imaginable. Katara slowly closed her eyes. Aang covered his mouth. Toph's grin became genuinely dangerous. Meanwhile, the Chamberlain simply stared at Zuko. Then at \[Y/n\]. Then back at Zuko again.
+"That's exactly why I gave it to him." The room froze. Nobody moved. Nobody spoke. Jake felt every ounce of warmth in his body immediately rush toward his face. Across the table, Sokka looked like he had just been handed the greatest gift imaginable. Katara slowly closed her eyes. Aang covered his mouth. Toph's grin became genuinely dangerous. Meanwhile, the Chamberlain simply stared at Zuko. Then at Jake. Then back at Zuko again.
 
 "What?" He asked. Zuko looked completely serious.
 
 "I gave him the amulet so they would think that." The silence somehow deepened. The realisation arrived slowly. *Painfully*. The Chamberlain's eyes moved between them several more times as the pieces finally began fitting together. First confusion. Then suspicion. Then understanding. Then regret. A long sigh escaped him. One hand slid slowly down his face as though physically trying to wipe away the knowledge he'd just acquired. The room watched in silence. Finally, the older man lowered his hand and looked toward the ceiling.
 
-"I was right..." Nobody liked how resigned he sounded. The Chamberlain shook his head. "All of our problems really would've been solved if \[Y/n\] was a woman." The explosion was immediate.
+"I was right..." Nobody liked how resigned he sounded. The Chamberlain shook his head. "All of our problems really would've been solved if Jake was a woman." The explosion was immediate.
 
-"SHUT UP!" \[Y/n\] shouted.
+"SHUT UP!" Jake shouted.
 
 "Absolutely not!" Zuko snapped at the exact same time.
 
-Toph folded in half, laughing. Sokka actually fell sideways in his chair. Katara buried her face in her hands while Aang looked genuinely concerned that the Chamberlain had finally lost his mind. Meanwhile, \[Y/n\] looked one comment away from throwing a government official through a wall. Realising his mistake far too late, the Chamberlain closed his eyes and sighed once more.
+Toph folded in half, laughing. Sokka actually fell sideways in his chair. Katara buried her face in her hands while Aang looked genuinely concerned that the Chamberlain had finally lost his mind. Meanwhile, Jake looked one comment away from throwing a government official through a wall. Realising his mistake far too late, the Chamberlain closed his eyes and sighed once more.
 
 "I should stop talking."
 
@@ -298,11 +298,11 @@ Toph folded in half, laughing. Sokka actually fell sideways in his chair. Katara
 
 "Immediately." Aang agreed.
 
-Despite the mutual embarrassment currently threatening to kill both him and \[Y/n\], Zuko eventually managed to recover first. *Barely*. The Fire Lord cleared his throat and sat up a little straighter. The room slowly settled as everyone's attention shifted toward him. Unfortunately, that only seemed to make him more aware of the fact that everyone else was staring at him with increasingly knowing expressions.
+Despite the mutual embarrassment currently threatening to kill both him and Jake, Zuko eventually managed to recover first. *Barely*. The Fire Lord cleared his throat and sat up a little straighter. The room slowly settled as everyone's attention shifted toward him. Unfortunately, that only seemed to make him more aware of the fact that everyone else was staring at him with increasingly knowing expressions.
 
-"Right." He rubbed the back of his neck. "If that's all..." His gaze flickered briefly toward \[Y/n\] before returning to the others. "...There's something that \[Y/n\] and I need to discuss. In private."
+"Right." He rubbed the back of his neck. "If that's all..." His gaze flickered briefly toward Jake before returning to the others. "...There's something that Jake and I need to discuss. In private."
 
-The silence lasted exactly half a second. Then Sokka let out a loud wolf whistle. The sound echoed through the meeting room. At exactly the same moment, a small bolt of lightning shot across the table. Sokka yelped. The blast missed his head by less than an inch before striking the wall behind him with a sharp crack. Everyone turned toward \[Y/n\]. The strategist looked entirely unapologetic. Sokka slowly lowered himself back into his chair.
+The silence lasted exactly half a second. Then Sokka let out a loud wolf whistle. The sound echoed through the meeting room. At exactly the same moment, a small bolt of lightning shot across the table. Sokka yelped. The blast missed his head by less than an inch before striking the wall behind him with a sharp crack. Everyone turned toward Jake. The strategist looked entirely unapologetic. Sokka slowly lowered himself back into his chair.
 
 "Okay..." He said. "That one was fair..." Toph immediately burst out laughing.
 
@@ -314,11 +314,11 @@ The silence lasted exactly half a second. Then Sokka let out a loud wolf whistle
 
 The pair somehow looked even more embarrassed. Across the room, Sokka had recovered enough to point dramatically at them again.
 
-"You know, if you two come back tomorrow and pretend nothing happened, literally nobody is going to believe you." Another small spark danced threateningly between \[Y/n\]'s fingers. Sokka immediately lowered his hand. "Message received." Katara shook her head fondly while Toph continued laughing. Even Aang was smiling now. For once, nobody seemed interested in teasing them out of malice. If anything, the entire group looked relieved. Like they'd been waiting months for this moment and were simply happy it had finally arrived.
+"You know, if you two come back tomorrow and pretend nothing happened, literally nobody is going to believe you." Another small spark danced threateningly between Jake's fingers. Sokka immediately lowered his hand. "Message received." Katara shook her head fondly while Toph continued laughing. Even Aang was smiling now. For once, nobody seemed interested in teasing them out of malice. If anything, the entire group looked relieved. Like they'd been waiting months for this moment and were simply happy it had finally arrived.
 
 The Grand Chamberlain watched the exchange in silence. Then, after a few moments, he let out the deepest sigh anyone present had ever heard. It sounded like the last breath of a man surrendering to fate. One hand slid down his face before he waved vaguely toward the door.
 
-"Go." Nobody moved. The older man pointed again. "We'll deal with the aftermath with the council later." Zuko looked relieved. \[Y/n\] looked relieved. The Chamberlain looked tired. And as the two young men finally rose from their seats and headed toward the door, the older official pinched the bridge of his nose one final time and muttered something under his breath about needing a very long vacation. As the pair reached the doorway, Toph's grin widened.
+"Go." Nobody moved. The older man pointed again. "We'll deal with the aftermath with the council later." Zuko looked relieved. Jake looked relieved. The Chamberlain looked tired. And as the two young men finally rose from their seats and headed toward the door, the older official pinched the bridge of his nose one final time and muttered something under his breath about needing a very long vacation. As the pair reached the doorway, Toph's grin widened.
 
 "Try actually talking this time." Both men froze for half a second. The reaction was so immediate that everyone noticed. And immediately started laughing again.
 
@@ -332,7 +332,7 @@ The Grand Chamberlain watched the exchange in silence. Then, after a few moments
 
 "What?"
 
-Ignoring the renewed chorus of teasing, complaints, and laughter behind them, Zuko and \[Y/n\] quickly stepped through the doorway. The doors swung shut behind them. The noise immediately became muffled. Silence settled over the corridor. For the first time all evening, neither of them was surrounded by nobles. Or ministers. Or terrorists. Or friends determined to make their lives difficult.
+Ignoring the renewed chorus of teasing, complaints, and laughter behind them, Zuko and Jake quickly stepped through the doorway. The doors swung shut behind them. The noise immediately became muffled. Silence settled over the corridor. For the first time all evening, neither of them was surrounded by nobles. Or ministers. Or terrorists. Or friends determined to make their lives difficult.
 
 The quiet lingered for a moment. Then another. Finally, from somewhere behind the closed doors, Sokka's voice somehow still carried through.
 
@@ -340,4 +340,4 @@ The quiet lingered for a moment. Then another. Finally, from somewhere behind th
 
 A loud smack followed. Probably Katara.
 
-Zuko closed his eyes. \[Y/n\] pinched the bridge of his nose. Neither of them turned around. Instead, they continued walking down the empty corridor together, knowing that very soon, things were going to change in ways equally terrifying and exhilarating.
+Zuko closed his eyes. Jake pinched the bridge of his nose. Neither of them turned around. Instead, they continued walking down the empty corridor together, knowing that very soon, things were going to change in ways equally terrifying and exhilarating.
