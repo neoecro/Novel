@@ -138,7 +138,7 @@ Immediately, all three looked up. And immediately, all three looked ready to kil
 
 Slowly, Renji stood and approached the bars while that familiar expression returned to his face; that same smug little smile that made Jake very glad he got to launch him through a wall.
 
-"...Well. To what do we owe the honour?" He sneered, his smile twitching as if maintaining it were physically painful. "...The great strategist came to visit us personally?"
+"...Well. To what do we owe the honour?" He sneered, his gaze sweeping dismissively over Jake's short, slender frame through the bars as his smile twitched. "...The great little strategist came to visit us personally?"
 
 "You have some nerve showing yourself in front of us." Han chimed in, grinding his teeth.
 
@@ -150,7 +150,7 @@ Renji's smile vanished immediately. Daro looked deeply offended. Han physically 
 
 The three men glared openly now, but Jake simply rolled his eyes again and unfolded a document from beneath his arm.
 
-"...Anyway." The word landed flatly, like Jake had decided the conversation had already wasted enough of his time. He reached beneath his arm, unfolded the transfer authorisation with complete indifference, and glanced down at it briefly before looking back toward the three men. "You're being transferred to The Boiling Rock." He announced,d watching the briefest flash of panic in Renji's eyes. "Which means this is your last chance." Jake folded the paper once more. "Give me something useful... And maybe I'll reconsider whether you stay here."
+"...Anyway." The word landed flatly, like Jake had decided the conversation had already wasted enough of his time. He reached beneath his arm, unfolded the transfer authorisation with complete indifference, and glanced down at it briefly before looking back toward the three men. "You're being transferred to The Boiling Rock." He announced, watching the briefest flash of panic in Renji's eyes. "Which means this is your last chance." Jake folded the paper once more. "Give me something useful... And maybe I'll reconsider whether you stay here."
 
 Immediately, Renji scoffed, as if somehow he still possessed enough pride for that.
 
@@ -162,7 +162,7 @@ Slowly, Jake blinked once. Then twice. And suddenly, he almost smiled. Not pleas
 
 "...Someone like me?" Then Jake looked around the cell: at the stone floor, the walls, the cramped space, then back toward Renji. "You know, I think the funniest part of all this... is that you still think you're important."
 
-That made them freeze. Prefect. Jake tilted his head slightly.
+That made them freeze. Perfect. Jake tilted his head slightly.
 
 "You're being transferred out of *this* prison." He gestured around, keeping his voice flat to the point of sounding uninterested. "The *important* prison." He specified, watching the irritation rise amongst the trio. "...You know... The one where they keep actual threats." He laughed, short and mocking. And they hated it. "And now you're being moved to the place where they dump criminals they don't particularly care about anymore."
 

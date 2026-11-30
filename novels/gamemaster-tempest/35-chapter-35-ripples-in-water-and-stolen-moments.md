@@ -240,7 +240,7 @@ Neither paid it any attention. For several moments, they simply stayed there, sm
 
 "What?" Jake asked.
 
-"Nothing." The Fire Lord's smile widened. The strategist immediately narrowed his eyes. Zuko eventually pulled back just enough for their foreheads to separate before letting himself lean sideways until his head came to rest on Jake's shoulder. The movement was completely natural now, neither of them thinking twice about it. Jake smiled softly and responded in kind, resting his own head atop Zuko's.
+"Nothing." The Fire Lord's smile widened. The strategist immediately narrowed his eyes. Zuko eventually pulled back just enough for their foreheads to separate before Jake let himself lean sideways until his head rested against Zuko's broad shoulder. The movement was completely natural now, neither of them thinking twice about it. Zuko smiled softly and responded in kind, resting his cheek lightly atop Jake's dark hair.
 
 For a while, they simply sat there beneath the flowering tree, feet dangling in the fountain while the turtle ducks paddled lazily through the water around them. The sounds of the palace felt impossibly distant. No council meetings. No reports. No nobles. Just the gentle trickle of water and the warmth of the person beside him.
 

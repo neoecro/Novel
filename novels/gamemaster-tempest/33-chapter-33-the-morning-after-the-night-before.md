@@ -148,7 +148,11 @@ A few moments later, both men were mostly dressed and ready to leave. Mostly.
 
 Zuko caught sight of his reflection and groaned. His hair was a disaster. An absolute catastrophe. Strands stuck out in several directions at once, his topknot was nowhere to be seen, and his fringe looked like it had personally survived a small war.
 
-One look at the tangled mess was enough for him to quietly hand Jake a comb. Jake stared at it, then at him, then sighed dramatically before accepting his fate. A few moments later, Zuko was seated in front of the mirror while Jake stood behind him, running the comb through the dark strands. Neither had the energy for anything elaborate that morning. Eventually, Jake gathered it into a simple high ponytail before securing it neatly enough to support the Fire Lord's crown.
+One look at the tangled mess was enough for him to quietly hand Jake a comb. Jake stared at it, then at him, then sighed dramatically before accepting his fate. A few moments later, Zuko was seated in front of the mirror while Jake stood behind him, running the comb through the dark strands. Neither had the energy for anything elaborate that morning. Eventually, Jake gathered it into a simple high ponytail, rising slightly onto his toes even with Zuko seated so he could reach cleanly and secure it enough to support the Fire Lord's crown.
+
+"Need a stool?" Zuko asked deadpan through the mirror, earning an immediate, sharp tug on his ponytail.
+
+"Do you want to wear the crown crooked?" Jake shot back smoothly.
 
 The room remained quiet except for the occasional scrape of the comb through Zuko's hair. What surprised Jake most was the fact that Zuko kept making small, contented sighs every few moments. Not dramatic ones. Just soft little breaths whenever the comb moved through a particularly stubborn section. The strategist raised an eyebrow as another one escaped him. Then another. And another. By the fourth, he couldn't help himself.
 
@@ -187,6 +191,10 @@ Both men froze. Slowly, they looked around the table. Every single person was st
 "What?" Zuko asked.
 
 "The smiles." Ty Lee pointed at them. "You've got matching smiles."
+
+"Well, it definitely isn't matching heights," Sokka grinned, gesturing between Zuko's broad frame and Jake beside him. "Seriously, how do you even hear him from all the way up there?"
+
+"Hey, at least he doesn't hit his head on palace doorframes," Toph snorted.
 
 "Oh, Agni above..." Jake rolled his eyes.
 

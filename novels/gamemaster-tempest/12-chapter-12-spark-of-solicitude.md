@@ -340,7 +340,7 @@ Until suddenly-
 
 Fire and lightning collided hard enough to throw both of them backwards on impact. Stone cracked beneath their feet as they skidded violently across the yard, both digging their heels down to stop themselves. Sparks scattered beneath Jake's feet while heat rolled off Zuko in waves. They stared at each other from opposite sides of the yard while smoke drifted lazily between them, both breathing harder now. Hair a mess. Clothes slightly singed. Then slowly Zuko grinned.
 
-"You're slowing down." He couldn't stop the airy laugh that forced its way out of him as he challenged the other man, who immediately raised a brow in response.
+"You're slowing down." He couldn't stop the airy laugh that forced its way out of him as his eyes flicked teasingly down toward Jake's boots. "Or are those short legs finally getting tired?" Jake immediately raised a brow in response.
 
 "You're breathing like an old man." He shot back, smirking when Zuko's grin faltered.
 

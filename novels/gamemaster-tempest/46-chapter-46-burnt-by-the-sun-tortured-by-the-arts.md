@@ -592,6 +592,10 @@ When the curtains opened, they had apparently skipped an enormous portion of the
 
 "Finally, some accuracy."
 
+"Honestly, they didn't even exaggerate that part," Sokka grinned toward Jake. "Zuko could probably toss you over one shoulder like a sack of rice."
+
+"Sokka," Jake warned flatly, tiny sparks popping at his fingertips while Zuko failed completely to hide a smirk.
+
 Actor Toph eventually put Actor Jake down, turned away for approximately half a second, and Actor Jian and Actor Tatsuo immediately sprinted onto the stage. Without a word, each grabbed Actor Jake beneath one arm, lifted him completely off the floor and ran away with his legs dangling uselessly between them. Actor Toph remained exactly where he was, staring blankly forward.
 
 "Jake?" He called. "Why have you become so quiet? Is my dancing so magnificent that you've been rendered speechless?"

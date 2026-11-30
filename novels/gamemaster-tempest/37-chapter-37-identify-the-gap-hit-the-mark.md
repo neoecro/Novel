@@ -434,7 +434,9 @@ For a moment, Zuko simply stared at him. Then a very familiar look appeared on t
 
 "*Oh?*" The mischievous glint appeared in his own eyes. "Well..." He stepped forward again until there was barely any distance between them. "I'm sure the Fire Lord can meet those demands." Jake immediately felt his face grow warm but kept his smirk, which only made Zuko look more pleased with himself. The Fire Lord leaned in just enough for his voice to drop. "In fact, I think he'd be more than happy to."
 
-Jake rolled his eyes so hard it was a wonder they didn't fall out of his head. Then, before Zuko could continue, the strategist reached up, grabbed the front of his robes, and pulled him into a kiss. The Fire Lord made a surprised sound against his lips before immediately kissing him back.
+Jake rolled his eyes so hard it was a wonder they didn't fall out of his head. Zuko smirked faintly, glancing down at him. "Trying to look intimidating from down there?"
+
+Jake didn't bother dignifying that with an answer. Instead, he reached up, grabbed the front of Zuko's robes, and pulled him down into a kiss. The Fire Lord made a surprised sound against his lips before immediately kissing him back.
 
 "You're lucky you're cute." Jake smirked slightly as he pulled back just enough to murmur against Zuko's lips. Zuko's answering grin was entirely too pleased with itself.
 

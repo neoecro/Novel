@@ -498,7 +498,7 @@ Aang's smile somehow widened even further as he looked between Jake and Zuko. Th
 
 "It's good to see you, Aang."
 
-"You too."  The exchange was simple, easy, and completely genuine. Watching it, Jake found himself understanding a little better why Zuko always seemed happier whenever Team Avatar came up in conversation. Meanwhile, he continued standing there awkwardly like an abandoned piece of furniture. Unfortunately, Aang's attention eventually returned to him. The Avatar looked him over for a second before grinning.
+"You too."  The exchange was simple, easy, and completely genuine. Watching it, Jake found himself understanding a little better why Zuko always seemed happier whenever Team Avatar came up in conversation. Meanwhile, he continued standing there awkwardly like an abandoned piece of furniture. Unfortunately, Aang's attention eventually returned to him. The Avatar looked him over for a second—taking in the dark hair, fair skin, and the fact that Jake barely reached Zuko's shoulder even in thick winter boots—before grinning.
 
 "You look way less intimidating than Zuko's letters made you sound." Jake slowly turned toward Zuko, already fighting the overwhelming urge to smack the Fire Lord upside the head. Zuko immediately looked away. Unfortunately, there were more pressing concerns. Namely, the fact that the Avatar was looking at him expectantly. Jake straightened instinctively. Every piece of diplomatic training he'd ever received immediately seized control. The earlier advice about *not* sounding like he was negotiating a treaty vanished from his mind completely.
 

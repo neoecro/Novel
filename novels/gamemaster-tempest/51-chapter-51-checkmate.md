@@ -34,7 +34,7 @@ Everyone else remained silent for a moment. Jake, however, wasn't looking at the
 
 "I find that very hard to believe." For the first time since the confrontation began, Long Feng's attention shifted entirely onto the Fire Nation strategist.
 
-"Do you?" He asked smoothly. Jake nodded once.
+"Do you?" He asked smoothly, his gaze sliding coldly over Jake's slight, slender frame as if dismissing a child. "For someone scarcely bigger than a palace page, you speak with remarkable arrogance." Jake nodded once, entirely unbothered.
 
 "I do." He gestured casually around the room. "Because if you genuinely knew we were coming, and genuinely believed you had everything under control..." He tilted his head slightly. "Then why are you still standing here?" The question lingered in the air. "You're heavily outmatched." Another glance around the room. "And trapped." Long Feng's smile faltered. It lasted barely the span of a heartbeat, but Jake caught it. So did Zuko. The former Grand Secretariat quickly straightened his posture again, forcing the smile back into place as though nothing had happened. Jake smiled faintly in return.
 

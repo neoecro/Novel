@@ -226,7 +226,9 @@ Zuko groaned loudly. Sokka looked seconds away from collapsing with laughter. An
 
 And, for some reason... what they were teasing him about was making that extremely persistent warm feeling in his chest come back.
 
-The strategist grabbed the nearest crate and began aggressively reorganising supplies that absolutely did not need reorganising while muttering under his breath about throwing people into the ocean. Behind him, Suki looked entirely too pleased with herself. While Sokka seemed to decide that this was the funniest thing he'd ever witnessed. The Fire Lord immediately looked like he regretted waking up that morning.
+The strategist grabbed the nearest crate and began aggressively reorganising supplies that absolutely did not need reorganising while muttering under his breath about throwing people into the ocean. Behind him, Suki looked entirely too pleased with herself. While Sokka seemed to decide that this was the funniest thing he'd ever witnessed. The Fire Lord immediately looked like he regretted waking up that morning, though Sokka wasn't finished.
+
+"Besides, look at the two of you," Sokka added cheerfully, gesturing between Zuko's broad shoulders and Jake's much smaller frame. "He's practically built like a royal bedpost and you're small enough to curl up on half a pillow."
 
 Eventually, Sokka's laughter died down enough for him to remain upright. Unfortunately, this only made him more dangerous. With the confidence of a man who had completely misunderstood the level of danger he was in, he casually draped an arm over Zuko's shoulders. The Fire Lord immediately looked offended by the contact. Sokka ignored him as he let out a long, theatrical sigh.
 
