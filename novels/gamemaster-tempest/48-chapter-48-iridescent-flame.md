@@ -162,7 +162,7 @@ Jake rested both forearms on the table, letting out another slow sigh before loo
 
 "The plan is for Zuko and I to meet the reconnaissance squad Admiral Jee's organising before they enter Qinchao Village." He glanced down briefly at the report lying on the table. "If Long Feng really is operating there, we don't have much time. The moment word reaches him that those supply caches were seized, he'll start covering his tracks or disappear entirely." He paused before continuing, another thought having settled in his mind since reading Jee's report. "There's something else that's bothering me." Everyone listened quietly.
 
-"The Burning Eye wasn't just targeting Zuko and I." He looked toward Aang. "They wanted Aang captured alive as well, so they could make an example out of him." Aang slowly nodded.Jake continued. "If the Chin Clan really is involved..." He folded his hands together. "Then Qinchao Village becomes an even more likely location." Suki looked thoughtfully toward the floor before nodding.
+"The Burning Eye wasn't just targeting Zuko and I." He looked toward Aang. "They wanted Aang captured alive as well, so they could make an example out of him." Aang slowly nodded. Jake continued. "If the Chin Clan really is involved..." He folded his hands together. "Then Qinchao Village becomes an even more likely location." Suki looked thoughtfully toward the floor before nodding.
 
 "Because of Avatar Kyoshi." Aang's expression became more serious as he immediately understood. "Kyoshi killed Chin the Conqueror." She finished, and Jake nodded.
 

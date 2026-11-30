@@ -200,7 +200,7 @@ They stayed like that, joined and breathing, while the steam continued its etern
 
 "Shh." Zuko turned him, drew him back into the water, and held him against his chest, his arms wrapped securely around his waist. "Stay. Just a little longer. Don't think yet." Jake let himself be held. He felt Zuko's heart still hammering against his back, the sweat cooling on his own skin where the air touched it, the water's heat seeping back into his bones.
 
-"You're staring..." Jake fored out through heavy breaths, craning his neck back to look into Zuko's scarred eye.
+"You're staring..." Jake forced out through heavy breaths, craning his neck back to look into Zuko's scarred eye.
 
 "Mmm." Zuko pressed a lazy kiss to Jake's shoulder. "Hard not to. My chief strategist, completely undone. Beautiful." Jake's laugh came out breathless, exhausted. Zuko pressed another kiss, this one to the nape of his neck. The torchlight continued its dance in the steam, and Jake watched it, refusing the thoughts that waited; Ming-Li, the council, the revisions that would still need to happen before sunrise.
 

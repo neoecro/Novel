@@ -296,4 +296,4 @@ Zuko shifted slightly, feeling the warmth of Jake's body against his. He looked 
 
 "Is that a threat or a promise?" Zuko's breath hitched, a small, expectant smile forming on his face.
 
-"A bit of both, for you." Jake whispered back teasingly as he flashed his partner a smile and pulled him down into the embrace os the soft silk sheets. And as the moon hung over the capital, they fell into a deep, dreamless sleep, locked in an embrace that no amount of time or distance could ever truly break.
+"A bit of both, for you." Jake whispered back teasingly as he flashed his partner a smile and pulled him down into the embrace of the soft silk sheets. And as the moon hung over the capital, they fell into a deep, dreamless sleep, locked in an embrace that no amount of time or distance could ever truly break.

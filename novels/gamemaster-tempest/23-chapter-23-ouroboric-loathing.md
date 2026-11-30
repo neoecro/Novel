@@ -340,7 +340,7 @@ The way Zuko always became intensely competitive over completely pointless thing
 
 The strategist felt his throat tighten. Because the further back the memories went, the worse it became.
 
-There wasn't a first memory of when he started caring about Zuko. That was the problem. There wasn't some clear beginning. No moment where the Fire Lord had become irreplaceable in his life. Neither of the remmeber the exact moment their first argument turned into a precious friendship. He was simply... there.
+There wasn't a first memory of when he started caring about Zuko. That was the problem. There wasn't some clear beginning. No moment where the Fire Lord had become irreplaceable in his life. Neither of them remember the exact moment their first argument turned into a precious friendship. He was simply... there.
 
 In all of them.
 

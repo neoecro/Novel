@@ -180,7 +180,7 @@ The small house was modest inside, little more than a simple sitting room, kitch
 
 "How dare you doubt my brilliance." Toph looked deeply offended.
 
-"I'm not doubting it ."
+"I'm not doubting it."
 
 "You are."
 

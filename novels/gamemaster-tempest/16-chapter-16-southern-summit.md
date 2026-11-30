@@ -510,7 +510,7 @@ As the laughter gradually faded, Aang's expression became thoughtful again. The 
 
 "Actually..." He began, looking the strategist up and down worriedly. "Are you okay?" The question caught Jake slightly off guard. Aang nodded toward the reports. "The assassination attempt." For all the discussion surrounding the attack, very few people had actually asked about the person who'd been stabbed. Jake blinked once before answering.
 
-"I'm fine." The response came automatically. "The injuries were largely surface-level." He vaguley jestred to where he was injured. "Cuts. Bruises. The only serious injury was a blade through the shoulder." That earned a collective wince from several people. Aang looked horrified. Katara looked like she wanted to inspect the injury personally, despite it already being healed.
+"I'm fine." The response came automatically. "The injuries were largely surface-level." He vaguely gestured to where he was injured. "Cuts. Bruises. The only serious injury was a blade through the shoulder." That earned a collective wince from several people. Aang looked horrified. Katara looked like she wanted to inspect the injury personally, despite it already being healed.
 
 "I recovered." Jake shrugged. "The healers did good work. And fortunately, The Burning Eye only wants me dead." He pointed toward Zuko. "They want the Fire Lord alive, so we can consider that any other major targets with whom they also share 'personal business' will be the same." Zuko immediately looked offended.
 

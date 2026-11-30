@@ -68,7 +68,7 @@ Jake went quiet after that. He just stood there for several seconds, turning Zuk
 
 Jake was quiet again for a few seconds after that. Then slowly he exhaled and looked back toward Zuko properly. Really looked at him. Not the Fire Lord. Not the ruler of a nation. Just Zuko.
 
-"I meant what I said in front of Iroh." He started, watching the recollection flash in Zuko's eyes.Jake's expression softened slightly. "I came back because of responsibility. But I'm staying because I believe in you. And because I believe in whatever future you're trying to build here." He almost let a laugh escape him. Not mocking. Not teasing. Not amused at Zuko. Amused at how simple it really was.
+"I meant what I said in front of Iroh." He started, watching the recollection flash in Zuko's eyes. Jake's expression softened slightly. "I came back because of responsibility. But I'm staying because I believe in you. And because I believe in whatever future you're trying to build here." He almost let a laugh escape him. Not mocking. Not teasing. Not amused at Zuko. Amused at how simple it really was.
 
  For a second, Zuko just stared at Jake, eyes widening slightly before something in his expression softened all at once. Surprise came first. Then disbelief. Then something warmer and quieter settled underneath it all. Because even after everything, after eight years apart, after awkward reunions and arguments and misunderstandings, hearing Jake say it so plainly still felt unreal somehow. Like some small part of him had spent the last month hoping that was true while being too afraid to actually believe it. And spirits help him, hearing it out loud made his chest hurt in a way he wasn't prepared for.
 

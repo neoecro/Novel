@@ -320,7 +320,7 @@ Slowly, the frantic screaming in his head dulled into manageable suffering. Not 
 
 "It only got confirmed a few days ago!" He argued, crossing his arms over his chest before letting out a sigh. "...And you're worrying too much. You don't need to stress." His expression softened slightly then. "My friends are going to love you." He declared without even the slightest hint of hesitation in his voice, which somehow only made Jake feel even worse.
 
-"...Zuko." Across the desk, Jake stared for several long seconds before sighing and slumping slightly back into his chair. "You know that's not helping, right?" He rubbed at his forehead with complete exhaustion. "Because now I *know* I'm going to panic... And probably embarrass myself... Or embarrass *you.*.. Or somehow embarrass the entire Fire Nation." At this point, Jake fully believed all three outcomes were equally possible.
+"...Zuko." Across the desk, Jake stared for several long seconds before sighing and slumping slightly back into his chair. "You know that's not helping, right?" He rubbed at his forehead with complete exhaustion. "Because now I *know* I'm going to panic... And probably embarrass myself... Or embarrass *you*... Or somehow embarrass the entire Fire Nation." At this point, Jake fully believed all three outcomes were equally possible.
 
 Zuko went quiet for a moment after that. The tiny smile from earlier faded, and his usual grumpy little frown slowly returned instead. Not irritated. Not annoyed. Just thoughtful. He stared at Jake for several seconds before very flatly saying,
 

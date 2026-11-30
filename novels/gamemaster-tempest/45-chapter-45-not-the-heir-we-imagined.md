@@ -152,7 +152,7 @@ Zuko looked no better than Jake. The Fire Lord had collapsed into one of the cus
 
 "The dragon part caught me off guard." She looked between the pair of them. "The rest... less so." Suki chuckled as she looked at the couple standing beside the nest.
 
-"To be fair..." She began teasingly. "...you've only technically been together a couple of months." She glanced toward Mai and Ty Lee before looking back at them. "But you've both been acting like a married couple since Jake came back almost ten months ago." Mai nodded triedly with a small smug smirk.
+"To be fair..." She began teasingly. "...you've only technically been together a couple of months." She glanced toward Mai and Ty Lee before looking back at them. "But you've both been acting like a married couple since Jake came back almost ten months ago." Mai nodded tiredly with a small smug smirk.
 
 "You really have."
 
@@ -162,7 +162,7 @@ Zuko looked no better than Jake. The Fire Lord had collapsed into one of the cus
 
 "You spend nearly every minute together." Mai observed.
 
-"Half the palace already knows you share one room already." Toph added with an entirely unhelpful grin. Another round of laughter spread around the room before Aang suddenly snapped his fingers.
+"Half the palace already knows you share one room." Toph added with an entirely unhelpful grin. Another round of laughter spread around the room before Aang suddenly snapped his fingers.
 
 "You know..." He looked toward the dragon egg. "...The council wanted an heir." Sokka's grin immediately returned.
 
@@ -278,7 +278,7 @@ Aang's eyes remained fixed on the golden dragon egg, wonder still written across
 
 "Don't let the baby hatch while we're gone." Katara added with a teasing smirk while shoving her brother hard enough to make him stumble through the doorway. Toph stood next, wearing the most unapologetically smug grin in the room.
 
-"You know..." She said innocently, walking past the table. "...I was wondering why you two kept disappearing together every evening." Zuko slowly looked up. "Turns out you were just really excited for parenthood." She snirked while Zuko visibly fought back the urge to set her on fire. Even Mai let out the smallest laugh as she followed her toward the door. Ty Lee paused long enough to beam brightly at the pair of them.
+"You know..." She said innocently, walking past the table. "...I was wondering why you two kept disappearing together every evening." Zuko slowly looked up. "Turns out you were just really excited for parenthood." She smirked while Zuko visibly fought back the urge to set her on fire. Even Mai let out the smallest laugh as she followed her toward the door. Ty Lee paused long enough to beam brightly at the pair of them.
 
 "For what it's worth, I think you'll be great dads." She sang before skipping out of the room behind Mai. Suki smiled warmly before stopping.
 

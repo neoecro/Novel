@@ -816,7 +816,7 @@ To Jake's considerable surprise, Izumi listened. Not because she understood any 
 
 "Who's that?"
 
-"Genersal Mak."
+"General Mak."
 
 "What does he do?"
 

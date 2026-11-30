@@ -456,7 +456,7 @@ Instead, they wandered all the way back to the day he'd returned to the capital.
 
 The strategist felt his stomach twist. Because he remembered what had happened. He remembered realising that the Fire Lord hadn't simply remembered him. He'd remembered everything. The strategies. The conversations. The arguments. The lessons. The games.
 
-Eight years... Eight years apart, and Zuko had still remembered the exact moves from the last unfinished match they'd played as children. Not approximately. Not generally. Exactly. As though that final game had never really ended.As though he'd been carrying it with him the entire time.
+Eight years... Eight years apart, and Zuko had still remembered the exact moves from the last unfinished match they'd played as children. Not approximately. Not generally. Exactly. As though that final game had never really ended. As though he'd been carrying it with him the entire time.
 
 The realisation had stunned him then. Now, it just hurt.
 

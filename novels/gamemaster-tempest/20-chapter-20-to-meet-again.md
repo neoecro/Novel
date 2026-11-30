@@ -82,7 +82,7 @@ Eventually, the conversation drifted away from Suki's relentless teasing and tow
 
 "What?" Suki glanced over. Jake stared blankly into the distance.
 
-"The Grand Chamberlain." He forced out, a headache alreay talking form. For a second, Suki looked confused. Then the realisation dawned. A moment later, she burst out laughing.
+"The Grand Chamberlain." He forced out, a headache already taking form. For a second, Suki looked confused. Then the realisation dawned. A moment later, she burst out laughing.
 
 "Oh, spirits."
 
@@ -274,7 +274,7 @@ After several frantic seconds of slapping at his sleeve, Sokka finally managed t
 
 "It was worth it."
 
-Meanwhile, both Jake and Zuko stood there looking utterly defeated. Neither had a response. Neither had the energy. The pair exchanged a glance. A silent one. The kind that said *these people are impossible.* But unfortunately, and entirely thanks to the teasing, neother could look at eachother for more than a couple of seconds before looking away.
+Meanwhile, both Jake and Zuko stood there looking utterly defeated. Neither had a response. Neither had the energy. The pair exchanged a glance. A silent one. The kind that said *these people are impossible.* But unfortunately, and entirely thanks to the teasing, neither could look at each other for more than a couple of seconds before looking away.
 
 Across from them, Suki and Sokka continued laughing uncontrollably. Which somehow made everything worse. Because the more embarrassed the two of them became, the funnier the entire situation apparently was.
 

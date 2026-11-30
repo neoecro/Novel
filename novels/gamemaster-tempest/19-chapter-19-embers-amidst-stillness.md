@@ -212,7 +212,7 @@ And somehow, after everything that had happened that day, hearing it felt like t
 
 The small moment of laughter faded, leaving behind a quieter atmosphere than before. Neither of them seemed in a rush to fill it. As Zuko's gaze drifted downward, however, something caught his attention. His expression immediately changed.
 
-"Jake?" He called out softly. The strategist looked over. Zuko nodded toward the bed between them. Only then did Jake realise one of his hands was trembling slightly where it rested beside him. Not violently, just enough to be noticeable. The kind of nervous trembling that came after danger had passed rather than during it. He instinctively tried to still it, curling his fingers into his palm. It didn't entirely work. Zuko watched the attempt for a moment before quietly looking back up to meet Jake's eyes. "Are you really okay?" The question wasn't accusatory. It wasn't sceptical. If anything, it sounded worried.
+"Jake?" He called out softly. The strategist looked over. Zuko nodded toward the bed between them. Only then did Jake realise one of his slender, pale hands was trembling slightly where it rested beside him. Not violently, just enough to be noticeable. The kind of nervous trembling that came after danger had passed rather than during it. He instinctively tried to still it, curling his fingers into his palm. It didn't entirely work. Zuko watched the attempt for a moment before quietly looking back up to meet Jake's eyes. "Are you really okay?" The question wasn't accusatory. It wasn't sceptical. If anything, it sounded worried.
 
 Jake stared at his hand for a few seconds before letting out a slow breath. There wasn't much point pretending anymore. Not after everything they'd just discussed.
 

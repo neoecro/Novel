@@ -8,7 +8,7 @@ The meeting chamber had emptied considerably by the time Jake and Zuko reached t
 
 "Pretty much." Jake nodded. Neither looked particularly upset by it, mostly because neither of them had expected anything else. Sokka looked delighted that his observation had been confirmed. Aang, meanwhile, looked considerably less amused. The Avatar folded his arms.
 
-"Actually..." His gaze shifted between Zuko and Jake. "Why didn't either of you tell us about the assassination attempt or the kidnapping plot? You never mentioned ot in the letters or when we met up yesterday, just that you were having trouble with an insurgency group." The question immediately drew everyone's attention. Zuko scratched the back of his neck, a sure sign he didn't have a particularly good answer.
+"Actually..." His gaze shifted between Zuko and Jake. "Why didn't either of you tell us about the assassination attempt or the kidnapping plot? You never mentioned it in the letters or when we met up yesterday, just that you were having trouble with an insurgency group." The question immediately drew everyone's attention. Zuko scratched the back of his neck, a sure sign he didn't have a particularly good answer.
 
 "We were handling it."
 
@@ -616,7 +616,7 @@ Toph stepped forward first. A stomp of her foot sent stone surging upward around
 
 Unfortunately, being restrained did nothing to improve the prisoners' attitudes. The moment Jake stepped forward, the chorus began. Threats. Insults. Promises that they'd never talk. One swore vengeance. Another loudly declared that the Burning Eye would never be stopped. A third started listing increasingly creative ways he hoped Jake would die. The strategist stared at them for a long moment before slowly pinching the bridge of his nose.
 
-"I am *way* too tired for this bullshit." Without another word, he grabbed one of the metal bindings and sent lightning surging through it. Blue-white electricity raced across the restraints and into every captive at once. The pile immediately convulsed as curses turned into startled yelps and then silence. One by one, they slumped unconscious against each other. Jake released the metal cable and watched smoke lazily rise from several uniforms before nodding in satisfaction. "Much better." Behind him, Sokka looked both impressed and concerned, while Toph proudly announced that Sparky 2 was surprsingly ueful. Jake decided he'd rather fight another combustion bender than acknowledge that nickname.
+"I am *way* too tired for this bullshit." Without another word, he grabbed one of the metal bindings and sent lightning surging through it. Blue-white electricity raced across the restraints and into every captive at once. The pile immediately convulsed as curses turned into startled yelps and then silence. One by one, they slumped unconscious against each other. Jake released the metal cable and watched smoke lazily rise from several uniforms before nodding in satisfaction. "Much better." Behind him, Sokka looked both impressed and concerned, while Toph proudly announced that Sparky 2 was surprisingly useful. Jake decided he'd rather fight another combustion bender than acknowledge that nickname.
 
 For a few moments, the group simply stood there, breathing heavily, covered in snow, bruises, dust, and varying amounts of criminal. The pile of restrained Burning Eye operatives sat nearby like an extremely unfortunate monument to poor life choices. Nobody seemed particularly eager to move them. Or touch them. Or acknowledge that they now had eleven prisoners. Which was admittedly a lot. Katara was the first to break the silence. The waterbender rubbed her forehead. Then glanced toward the unconscious pile.
 
@@ -678,7 +678,7 @@ The cavern fell quiet again. Not because the conversation was over. Because ever
 
 "Mine too. Fireboy and Combustion Man 2.0 both had it out for me." Toph folded her arms.
 
-"The firbender and two waterbenders clearly wanted me dead, too." Katara nodded. The waterbender glanced toward the pile. "They were trying to kill us." The realisation settled heavily over the group. One by one, everyone started connecting the dots.
+"The firebender and two waterbenders clearly wanted me dead, too." Katara nodded. The waterbender glanced toward the pile. "They were trying to kill us." The realisation settled heavily over the group. One by one, everyone started connecting the dots.
 
 Aang: alive.
 

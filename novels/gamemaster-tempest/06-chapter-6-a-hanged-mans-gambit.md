@@ -376,7 +376,7 @@ Second: they were standing *far* closer than they had been a minute ago.
 
 Wonderful. Absolutely wonderful. Now there was nowhere to look except directly at him. At his stupidly serious expression. At the scar crossing his face. At eyes that looked far too sincere for someone threatening Spirit World homicide.
 
-And despite ot all, Jake realised Zuko genuinely meant it.
+And despite it all, Jake realised Zuko genuinely meant it.
 
 Not the murder part.
 
@@ -1062,7 +1062,7 @@ Karr Lok had docks, markets, and shop work. Not palace combat drills, relentless
 
 He was going to survive an assassination attempt only to die because he stopped training seriously. His father would come back from the Earth Kingdom just to insult him.
 
-Renji stepped forward again, circling slowly through the wreckage of the room while keeping his blade raised. Broken wood crunched beneath his feet as lanternlight flickered across his face, casting long shadows over the ruined shed. Blood dripped steadily from Jake's cheek now, warm against his skin, while pain pulsed through his ribs every time he breathed. Across from him, Renji smiled thinly.
+Renji stepped forward again, circling slowly through the wreckage of the room while keeping his blade raised. Broken wood crunched beneath his feet as lanternlight flickered across his face, casting long shadows over the ruined shed. Blood dripped steadily from Jake's cheek now, warm against his fair skin, while pain pulsed through his ribs every time he breathed. Across from him, Renji smiled thinly.
 
 "Maybe the stories of the Harper family's little prodigy were exaggerated."
 

@@ -426,7 +426,7 @@ And in that final, peaceful moment... they were no longer two old men who had ca
 
 Sitting beneath the pavilion was no longer the ninety-three-year-old Lord Zuko lying against his ninety-two-year-old husband, Lord Jake.
 
-It wasn't the twenty-one-year-old Fire Lord Zuko resting beside his twenty-year-old husband, Chieft Strategist Jake.
+It wasn't the twenty-one-year-old Fire Lord Zuko resting beside his twenty-year-old husband, Chief Strategist Jake.
 
 Instead, two little boys slept soundly against one another exactly as they had on the very first day they met.
 

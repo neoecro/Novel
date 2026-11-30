@@ -220,7 +220,7 @@ Strategy existed everywhere in the palace. In games. In conversations. In politi
 
 "You beat him?" Zuko blinked. There was immediate disbelief in his voice. Not because he doubted Jake was skilled. But because the idea of anyone defeating the Fire Lord's Chief Strategist and surviving the experience felt deeply improbable.
 
-"Once." A faint breeze stirred loose strands of Jake's hair as he spoke. The lantern hanging near the pavilion entrance swayed gently overhead, creaking softly against its chain.
+"Once." A faint breeze stirred loose strands of Jake's dark hair as he spoke. The lantern hanging near the pavilion entrance swayed gently overhead, creaking softly against its chain.
 
 "How are you alive?" Zuko asked, his mouth agape as Jake grinned faintly.
 
@@ -346,7 +346,7 @@ The strategist, meanwhile, regarded the board thoughtfully. Only a few seconds p
 
 "I'm adapting." At that, one of the man's eyebrows lifted slightly in clear surprise. For perhaps the first time in all the time Zuko had known the older man, the strategist looked genuinely caught off guard. The silence stretched just long enough for Zuko's confidence to begin wavering slightly.
 
-"Well..." He said after a pause, sweatdropping slightly at the young lord. "That's certainly a start..." The strategist and his nephew shared a look. "You seemed surprised by his adaptation." He remakred while his nephew just shrugged.
+"Well..." He said after a pause, sweatdropping slightly at the young lord. "That's certainly a start..." The strategist and his nephew shared a look. "You seemed surprised by his adaptation." He remarked while his nephew just shrugged.
 
 "I've met Prince Zuko."
 

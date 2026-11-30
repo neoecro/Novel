@@ -568,7 +568,7 @@ The walk back out of the prison passed in relative silence. Heavy doors groaned 
 
 Beside him, Kenta and Hori followed a few paces behind while exchanging increasingly awkward glances with one another. Finally, after several minutes of visible hesitation, Kenta cleared his throat.
 
-"...Sir." Silence. No response. Kenta looked ahead nervously. "...I didn't know you had.. that side to you."
+"...Sir." Silence. No response. Kenta looked ahead nervously. "...I didn't know you had... that side to you."
 
 "...Are you trying to get electrocuted?" Immediately, Hori turned toward him with complete horror written across his face.
 

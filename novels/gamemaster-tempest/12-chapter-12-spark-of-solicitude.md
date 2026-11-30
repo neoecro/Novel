@@ -310,7 +310,7 @@ The fight continued.
 
 Fire and lightning. Again and again and again.
 
-Zuko's attacks became sharper. Faster. His movements redirected lightning smoother and more naturaly with each attempt. Less hesitation. Less thought. Across from him, Jake unconsciously kept changing things too. Adjusting release points. Redirecting flow differently. Tiny shifts. Tiny experiments. Lightning through legs. Through movement. Through momentum.
+Zuko's attacks became sharper. Faster. His movements redirected lightning smoother and more naturally with each attempt. Less hesitation. Less thought. Across from him, Jake unconsciously kept changing things too. Adjusting release points. Redirecting flow differently. Tiny shifts. Tiny experiments. Lightning through legs. Through movement. Through momentum.
 
 Neither noticed. Neither realised. Because, honestly, both of them had long since stopped caring about Azula and reports and theories. Somewhere along the way, the investigation had disappeared entirely and turned into something much simpler.
 
@@ -410,7 +410,7 @@ Somewhere beneath a pile of debris, Zuko slowly lifted one hand, drawing the gir
 
 "...We..." He forced out, struggling to even finish the sentence as his abs cried out in pain. "...did make up..."
 
-Across the yard, Jake slowly dragged himself halfway upright, face covered in dust and hair sticking in approximately fourteen different directions.
+Across the yard, Jake slowly dragged himself halfway upright, his fair skin smudged with dust and his dark hair sticking out in approximately fourteen different directions.
 
 "...Yeah..." He hissed, not at all liking the sharp pain in his leg when he shifted his position. "...we're doing great."
 

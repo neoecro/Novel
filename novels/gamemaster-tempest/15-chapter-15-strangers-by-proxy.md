@@ -106,7 +106,7 @@ Honestly? They were probably right.
 
 With a sigh, he stood from the chair and fastened the cloak around his neck. The extra weight settled comfortably across his shoulders. Warmth spread through him immediately.
 
-He briefly studied his appearance in the mirror on the wall. His travelling outfit consisted of a long crimson inner robe with a high standing collar, fine gold piping, and broad gold trim running vertically down the front. Over the robe was his new long black cloak that reached almost to the ankles, left open at the front to reveal the crimson layer beneath. The cloak was lined with thick cream-brown fur around the hood, collar, sleeve cuffs, and bottom hem. The sleeves were wide and ended in oversized fur cuffs, with black fingerless gloves extending underneath. Around the waist, a wide crimson sash was wrapped several times and secured with an ornate clasp, from which a long gold tassel hung.  The lower half consisted of dark, fitted trousers tucked into black boots with subtle gold trim around the tops and soles.
+He briefly studied his appearance in the mirror on the wall—dark hair framing his fair skin, the heavy winter layers making his short, slender frame look even smaller. His travelling outfit consisted of a long crimson inner robe with a high standing collar, fine gold piping, and broad gold trim running vertically down the front. Over the robe was his new long black cloak that reached almost to the ankles, left open at the front to reveal the crimson layer beneath. The cloak was lined with thick cream-brown fur around the hood, collar, sleeve cuffs, and bottom hem. The sleeves were wide and ended in oversized fur cuffs, with black fingerless gloves extending underneath. Around the waist, a wide crimson sash was wrapped several times and secured with an ornate clasp, from which a long gold tassel hung.  The lower half consisted of dark, fitted trousers tucked into black boots with subtle gold trim around the tops and soles.
 
 It was far more than he was used to wearing, but given how he was warned he'd never experienced cold like this before, he wasn't exactly rushing to test his chances.
 
@@ -234,7 +234,7 @@ Still lying face-down in the snow, Jake turned his head just enough to see Sokka
 
 "It's great to see you."
 
-"You too, buddy." Only then did Jake finally manage to push himself upright. The accomplishment felt significant. Heroic, even. Snow clung stubbornly to his cloak. His sleeves. His hair. His dignity. Mostly his dignity. Beside him, Hakoda watched the entire scene unfold. Then slowly cleared his throat.
+"You too, buddy." Only then did Jake finally manage to push himself upright. The accomplishment felt significant. Heroic, even. Snow clung stubbornly to his cloak. His sleeves. His dark hair. His dignity. Mostly his dignity. Beside him, Hakoda watched the entire scene unfold. Then slowly cleared his throat.
 
 "Sokka."
 
@@ -478,7 +478,7 @@ Then something small launched itself from Appa's back. A blur of white and brown
 
 "I missed you, too, Momo." The tiny creature immediately began climbing over her shoulders while Sokka reached over to scratch behind its ears.
 
-Before Jake had time to properly process the existence of the flying lemur, movement atop Appa's saddle caught his attention again. A small figure climbed down from the sky bison's back with practised ease before landing on the ice below. Toph. Even from a distance, Jake immediately recognised her from the descriptions he'd read. She was considerably shorter than he'd expected, though the confidence in the way she carried herself more than made up for it. The legendary earthbender stretched her arms above her head and immediately grimaced as her feet touched the ice.
+Before Jake had time to properly process the existence of the flying lemur, movement atop Appa's saddle caught his attention again. A small figure climbed down from the sky bison's back with practised ease before landing on the ice below. Toph. Even from a distance, Jake immediately recognised her from the descriptions he'd read. She was even shorter than he'd expected, though the confidence in the way she carried herself more than made up for it. The legendary earthbender stretched her arms above her head and immediately grimaced as her feet touched the ice.
 
 "Ugh. I hate this place already." The complaint earned immediate laughter from Sokka and Katara while Toph continued muttering about frozen wastelands and terrible footing. Meanwhile, Jake found himself staring for a moment. One of the people who had helped end the Hundred-Year War was standing right there in front of him, complaining about ice. Somehow, that was not what he'd imagined. Jake watched as Toph immediately reached out and latched onto Suki's arm the moment she reached the ground. "How am I supposed to see when the ground keeps trying to be slippery?" Suki laughed and patiently guided her a few steps farther from Appa while Toph continued her running commentary about frozen wastelands and terrible life choices.
 

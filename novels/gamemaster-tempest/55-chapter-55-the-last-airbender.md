@@ -78,7 +78,7 @@ The meeting resumed its familiar rhythm almost immediately after Jake had once a
 
 "Uh, y-yes, Grand Chamberlain!" He cleared his throat. Then began reading. "*'Flameo, Hotman! Flameo Sparkleman! How's ruling the Fire Nation?'*" He began, already making Jake and Zuko regret not just asking for the letter. "*'I hope the boring chamberlain you both keep mentioning in your missives isn't still... annoying you.'*" Silence swallowed the room in an instant. The entire audience chamber slowly... very slowly... turned toward the Grand Chamberlain. The poor man stood frozen. His expression shifted from outrage... To confusion... To something suspiciously resembling hurt.
 
-"..*.'Boring?'*" He repeated quietly to himself. Atop the dais, both Zuko and Jake closed their eyes simultaneously. Zuko slowly buried his face in one hand as he shook his head. Beside him, Jake felt his shoulders creeping up to his ears. Neither said a word. Both were suddenly regretting ever mentioning the Chamberlain in letters to Aang. The messenger, meanwhile, continued reading with the growing resignation of someone who now understood exactly why he'd hesitated.
+"...*'Boring?'*" He repeated quietly to himself. Atop the dais, both Zuko and Jake closed their eyes simultaneously. Zuko slowly buried his face in one hand as he shook his head. Beside him, Jake felt his shoulders creeping up to his ears. Neither said a word. Both were suddenly regretting ever mentioning the Chamberlain in letters to Aang. The messenger, meanwhile, continued reading with the growing resignation of someone who now understood exactly why he'd hesitated.
 
 "*'Also, I really hope that one minister finally shut up with that stupid request that keeps making Jake mad and Zuko tired.'*" Almost as one, every minister in the chamber slowly turned toward the unfortunate official whose proposal had just been rejected for the fourth consecutive week. The minister looked around in confusion before quietly shrinking into his chair.
 
@@ -1816,7 +1816,7 @@ Above them came a familiar, joyful roar. Appa circled overhead before diving eag
 
 "He'd sulk for a month." Zuko laughed outright at the image. "Or try to convince it they're siblings." Both of them smiled as they watched the masters of the sky weaving effortlessly through the clouds around them. At the very front of the saddle, Aang gripped the reins once more, his eyes shining brighter than they had in years. He looked ahead toward the endless blue sky waiting beyond the mountains and smiled.
 
-"Appa..." Ae said softly. "Yip yip!"
+"Appa..." He said softly. "Yip yip!"
 
 With one mighty roar that echoed across the hidden valley, Appa surged upward alongside his long-lost kin. Together they climbed into the brilliant morning sky, surrounded once more by the gentle giants that had carried the Air Nomads for generations. None of them knew exactly what tomorrow would bring. There would be new challenges, new journeys and new stories waiting beyond the horizon. But as the wind carried them higher and the voices of the air bison filled the heavens once more, every one of them knew one thing with absolute certainty.
 

@@ -440,7 +440,7 @@ Slowly, he looked sideways at Zuko. Then looked away. Then looked down into his 
 
 Across from him, Zuko turned slowly with the expression of a man who had just realised his own family had switched sides. Meanwhile, Jake sat there feeling something deeply satisfying bloom in his chest. Jake kept his gaze fixed on the wall to hide the smile trying to betray him, while beside him, Zuko crossed his arms with all the dignity of a man actively losing an argument.
 
-"Oh, well then, why don't we tell my uncle about the time you tried firebending, set your own hair and fire and couldn't figure out how to put it out?" Jake felt every last shred of amusement leave his body, replaced by an irk mark on the side of his forehead.
+"Oh, well then, why don't we tell my uncle about the time you tried firebending, set your own hair on fire and couldn't figure out how to put it out?" Jake felt every last shred of amusement leave his body, replaced by an irk mark on the side of his forehead.
 
 "Oh, you wanna go there? How about the time you set the ball on fire and nearly hit Mai in the face with it?"
 
@@ -592,7 +592,7 @@ He opened his mouth to reply. Then he closed it when he failed. Again. And again
 
 Then, after a moment, Jake spoke again.
 
-"And..." He paused, feeling the heat rising to his cheeks as the words themselves got caught in his throat, speaking itself becomming difficult again. Jake looked away for exactly one second. Then back. "...I believe in you."
+"And..." He paused, feeling the heat rising to his cheeks as the words themselves got caught in his throat, speaking itself becoming difficult again. Jake looked away for exactly one second. Then back. "...I believe in you."
 
 Nothing moved. Nothing breathed. And slowly Zuko's expression changed. Because for several long seconds, Jake and Zuko simply looked at each other. Neither spoke. Neither moved. Jake immediately regretted existing somewhere around the *I believe in you* part, but it was too late now. Far, *far* too late.
 

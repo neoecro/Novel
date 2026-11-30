@@ -164,7 +164,7 @@ Jake stared at the page. Then slowly closed his eyes. Then reopened them. Read i
 
 "...Agni, help me *again.*"
 
-Shaking his head, he tossed the letter to the side, plopping down on the side of the bed as his hand ran through his hair. For a few moments, he simply sat there, staring at nothing, because despite all the parts of the letter that *should* have concerned him;
+Shaking his head, he tossed the letter to the side, plopping down on the side of the bed as his hand ran through his dark hair. For a few moments, he simply sat there, staring at nothing, because despite all the parts of the letter that *should* have concerned him;
 
 Ozai loyalists. Political unrest. The New Ozai Society. Possible traitors in the palace.
 

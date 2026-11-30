@@ -308,7 +308,7 @@ But that wasn't the answer he was supposed to give. Not after almost ten years. 
 
 "You literally played Pai Sho together every week since you were like six."
 
-The memory arrived uninvited the moment she said it. Sunlit palace pavilions. Wooden game boards resting between scattered cushions. Zuko glaring furiously at trapped formations while insisting he was still winning somehow. A strange ache settled briefly in Jake's chest briefly before he shoved it away again.
+The memory arrived uninvited the moment she said it. Sunlit palace pavilions. Wooden game boards resting between scattered cushions. Zuko glaring furiously at trapped formations while insisting he was still winning somehow. A strange ache settled briefly in Jake's chest before he shoved it away again.
 
 "That's because he was terrible at it." The insult came automatically. Familiar. Easy. And despite everything, the years apart, the exile, the war, it slipped out with exactly the same dry cadence he would have used at eleven years old.
 
@@ -476,7 +476,7 @@ Suki blinked slightly. Her posture shifted almost imperceptibly, like she hadn't
 
 "But his father-"
 
-"Wasn't him." The answer came instantly. Certain. Firm, in a way very little else about the conversation had been. For a moment, even Ty Lee went quiet. The only sound in the room was the faint hiss of the cooling kettle and the distant crash of waves beyond the harbour cliffs. Jake exhaled slowly, gaze drifting briefly toward the window where the ocean stretched out under a heavy sky. "I knew Zuko..." He added after a moment, quieter now. "Not the Fire Lord he became. Not the man he had to grow into." His fingers rested loosely around his teacup. "But him." He couldn't help btu smile as his mind flashed back to the pouting prince sitting across from him, accusing him of cheating every time he lost.
+"Wasn't him." The answer came instantly. Certain. Firm, in a way very little else about the conversation had been. For a moment, even Ty Lee went quiet. The only sound in the room was the faint hiss of the cooling kettle and the distant crash of waves beyond the harbour cliffs. Jake exhaled slowly, gaze drifting briefly toward the window where the ocean stretched out under a heavy sky. "I knew Zuko..." He added after a moment, quieter now. "Not the Fire Lord he became. Not the man he had to grow into." His fingers rested loosely around his teacup. "But him." He couldn't help but smile as his mind flashed back to the pouting prince sitting across from him, accusing him of cheating every time he lost.
 
 "I've seen what Ozai was like..." He said simply, thinking back to the handful of times he'd been in the same room as the man. Even at such a young age, Jake knew there was more to that man than anyone was brave enough to admit. "And I've seen what Zuko chose to become after him." His eyes lowered for a moment. "Those are not the same thing."
 
@@ -656,7 +656,7 @@ A faint warmth settled unpleasantly in his chest. Annoying. Very annoying. The r
 
 *Just... come talk to me. Please...*
 
-Outside the windows, night had fully settled fully over Karr Lok harbour now. The ocean beyond town reflected scattered lantern lights in fractured streaks across dark water while wind rattled softly against the roof overhead. Jake didn't register any of it.
+Outside the windows, night had fully settled over Karr Lok harbour now. The ocean beyond town reflected scattered lantern lights in fractured streaks across dark water while wind rattled softly against the roof overhead. Jake didn't register any of it.
 
 Jake folded the letter carefully. Then unfolded it again, almost immediately.
 

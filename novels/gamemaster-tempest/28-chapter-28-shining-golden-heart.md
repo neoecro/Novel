@@ -96,7 +96,7 @@ For several long moments, nobody spoke. Then Zuko slowly lifted his head from wh
 
 "You don't sound sympathetic."
 
-"That's because I'm not." Noren replied causally, clearly enjoying the look of betrayal that crossed the younger man's face. Iroh chuckled.
+"That's because I'm not." Noren replied casually, clearly enjoying the look of betrayal that crossed the younger man's face. Iroh chuckled.
 
 "The banquet has not even begun, and both of you already look as though you've survived a siege."
 
