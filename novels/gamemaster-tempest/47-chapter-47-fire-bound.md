@@ -52,7 +52,7 @@ By the time Zuko worked a third finger in, Jake was rocking down onto the digits
 
 Zuko positioned himself carefully. The blunt head of his cock pressed against Jake's prepared entrance. For a long moment neither of them moved. Then Zuko pushed forward in one slow, deliberate motion.
 
-The stretch burned in the best possible way. Jake kept his eyes open, watching every flicker of emotion that crossed Zuko's face as the Fire Lord sank deeper. Inch by inch Zuko filled him until their hips were flush and Jake could feel the heavy, pulsing weight of him buried to the root. The difference in their builds only heightened the sensation — Zuko's broader frame pressing him into the mattress, the heat of his body almost overwhelming.
+The stretch burned in the best possible way. Jake kept his eyes open, watching every flicker of emotion that crossed Zuko's face as the Fire Lord sank deeper. Inch by inch Zuko filled him until their hips were flush and Jake could feel the heavy, pulsing weight of him buried to the root. The size difference was impossible to ignore — Zuko's broader shoulders and thicker frame pressed him firmly into the mattress, the residual heat of his bending making him feel larger, heavier, more solid with every inch that claimed him.
 
 "Move," Jake ordered softly.
 
