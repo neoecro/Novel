@@ -18,29 +18,125 @@ Zuko's hands gripped Jake's shoulders with a strength that bordered on painful a
 
 "Then stop breathing and just feel this." He surged forward again, his tongue sliding against Zuko's in a wet, demanding rhythm. The kiss deepened, turning hungry, the friction of their lips creating a heat that rivalled the Fire Lord's own bending. Zuko groaned, his hips jerking forward instinctively, pressing his already half-hard cock against Jake's thigh. The realisation hit them both like a physical blow. The longing they had nursed in silence for months that felt like years had finally boiled over into raw, unfiltered lust.
 
-They stumbled inside, mouths never fully parting, clothes becoming casualties of urgency. By the time they reached the edge of the massive bed, both men were bare. Jake sat first, then pulled Zuko down between his open thighs. The size difference was immediately apparent — Zuko's broader shoulders and thicker frame filled the space between Jake's legs in a way that made the strategist feel claimed even before anything more happened.
+Zuko didn't wait for another word; he lunged forward, capturing Jake's lips again in a kiss filled with overwhelming desire and long-suppressed hunger. It wasn't a gentle reunion. It was a collision. Their teeth clashed, a sharp snap of bone against bone that neither noticed, too consumed by the sudden, violent release of years of longing. Zuko's tongue pushed past Jake's lips, tasting of the spiced wine from the feast, claiming the space with an urgency that bordered on panic.
 
-Jake cupped Zuko's face, thumbs stroking over the scarred cheek with deliberate care.
+Jake groaned into the kiss, his hands sliding up from Zuko's waist to grip the back of his neck, pulling him closer until there was no air left between them. The kiss deepened, having long since turned from a sweet acknowledgement of love into a starving demand. They were two drowning men finding the surface at the same time, clutching at each other with a grip that threatened to bruise.
 
-"I want you inside me," he said, voice low and certain. "I've thought about this. About how it would feel to have you take me. About the way your heat would feel when you finally pushed in. I want that tonight. I want to feel every inch of you."
+"Inside." Zuko gasped, breaking the kiss for a fraction of a second, his golden eyes blown wide, pupils dilated until the iris was a mere sliver of amber. "Now. Please. I can't... I can't be out here anymore."
 
-Zuko's breath hitched hard. His golden eyes searched Jake's face, dark with hunger and something almost reverent.
+Jake didn't need to be told twice.
 
-"You're sure?"
+They didn't walk so much as stumble back from the balcony, their bodies entwined, mouths never parting for more than a second, their legs tangling in the heavy silk of what remained of their banquet attire. They crashed through the ornate sliding doors of the bedchamber, the heavy wood clicking shut behind them with a finality that severed them from the rest of the palace. The momentum carried them both across the polished obsidian floors of the bedchamber. The room was dimly lit by several thick, rich-scented candles, their amber flames dancing in the wake of the sudden intrusion. The air was thick with the scent of burning incense and the musk of anticipation.
 
-"I've been sure for a long time." Jake let a small, controlled spark of static dance from his fingertips across Zuko's collarbone, watching the Fire Lord shiver. "I like the way it feels when you fill me. I like knowing I can take everything you give and still be the one who makes you lose control. Let me have that."
+Zuko didn't make it to the bed before Jake had him pressed against the wall, hands frantically searching for the fastenings of Zuko's elaborate robes.
 
-A visible full-body shudder ran through Zuko. He nodded once, almost shaky, and reached for the oil left waiting on the low table. He warmed it thoroughly between his palms before sliding a slick hand between Jake's thighs.
+"Too many layers..." Jake muttered, his breath hot against Zuko's neck. "Who designed these things? It's like trying to unwrap a gift in a hurricane."
 
-The first finger pressed in slowly. Jake exhaled through his nose, eyes locked on Zuko's the entire time. When a second finger joined and began to stretch him with careful, thorough motions, Jake let another controlled thread of static spark across Zuko's forearm — just enough to make the Fire Lord inhale sharply and press deeper.
+"Just... rip them if you have to. I don't care about the silk." Zuko let out a breathless huff, his own hands working at Jake's formal uniform.
+
+"Careful what you wish for." Jake whispered, his voice dropping an octave. And, despite all of Zuko's teasing just seconds prior, the Fire Lord was suddenly getting increasingly frustrated with Jake's own garments, which seemed to be just as stubborn as their owner.
+
+"Get these off." Zuko commanded, though his voice lacked any royal authority, replaced instead by a shaky, raw need. He fumbled with the gold clasps of what remained of Jake's formal robes, his fingers clumsy.
+
+"I believe the term my beloved Fire Lord is searching for is *'please'.*" Jake chuckled, a low, vibrating sound in his chest, as he reached down to help. Zuko let out a sharp, frustrated huff, his face flushing a deep crimson.
+
+"Shut up. Just... help me."
+
+He tugged at the gold-embroidered sash, his movements hurried and clumsy. The urgency was a living thing between them, a tension so thick it felt like the air before a thunderstorm. They stripped with a frantic energy, clothes being discarded with reckless abandon. Silk robes were tossed aside, boots kicked off with dull thuds against the floor. The sounds of the room were filled with the rhythmic rustle of fabric and the wet, sliding sounds of skin meeting skin.
+
+"I thought the Fire Lord was supposed to save himself for his wedding night." Jake teased, smirking against Zuko's lips.
+
+"Shut up." Zuko replied, pulling Jake even closer as he rammed his tongue back into his mouth to silence him. Jake chuckled against his lips, leaning further into the kiss.
+
+As Jake reached out to pull Zuko closer, his concentration flickered. He was shaking, his heart hammering against his ribs like a trapped bird, and in his agitation, a tiny, jagged spark of blue static leapt from his fingertips. The spark snapped sharply against the bare skin of Zuko's hip, right where the robe had fallen away.
+
+Zuko didn't flinch. He didn't pull away. Instead, his entire body arched, his back slamming against the wall as a loud, guttural moan ripped from his throat, a sound of pure, unadulterated pleasure that echoed off the high ceilings. His eyes rolled back, his breath hitching in a jagged sob. Jake froze, his hand still hovering near Zuko's waist.
+
+"Zuko?! Shit! I'm sorry! I didn't mean to-"
+
+"Do it again."
+
+Jake froze, his hand still hovering over Zuko's hip. He stared at the Fire Lord, shocked by the reaction. He had expected a jump of surprise or perhaps a hiss of pain. He hadn't expected this total, visceral surrender. Zuko slowly opened his eyes, and they were glazed with a sudden, overwhelming intensity. He looked wrecked, his chest heaving, a flush of deep red spreading from his neck up to his cheeks. He leaned into Jake's touch, his voice a broken whisper.
+
+"Do it again." He repeated, the desperation intensifying tenfold.
+
+Jake blinked, his shock shifting into a slow, predatory realisation. He had known Zuko for years, had seen him as the burdened Fire Lord, but he had never seen him like this. The sight of one of the most powerful men in the world reduced to a shivering, needy mess by a tiny bit of electricity sent a surge of confidence through Jake's veins. A smirk tugged at the corner of his mouth.
+
+"You like that, do you?" Jake murmured, his voice humming with newfound authority. Zuko panted, his chest heaving, a thin sheen of sweat already coating his skin. He looked up at Jake, his expression one of glazed longing and submission.
+
+"Yes..." He whimpered, the request barely audible. "Please, Jake. Do it again. Please. I... I didn't know it would feel like that." Zuko swallowed hard, his throat bobbing.
+
+"I can imagine." Jake said, his eyes narrowing. He let the static dance along his fingertips again, gently trailing along Zuko's v-line as a faint hum of blue light danced across his skin. Zuko groaned as he let his head hang forward, resting against Jake's shoulder as he forced heavy, shaky breaths out one after another.
+
+"S-Stop being so g-gentle..." Zuko forced out, shuddering every time Jake moved his fingers across his skin. His words were like a catalyst for the man. As his smirk grew, Jake slowly raised one of his hands from Zuko's hips, gently trailing it up his chest, his neck and his cheek until it eventually settled in Zuko's hair. Zuko let out a long, relaxed sigh as Jake's fingers threaded through his dark locks just as they did that morning before the banquet.
+
+Then, without warning, Jake's fist closed, gripping Zuko's hair tight and pulling it back in a single, rough grasp. Another moan tore through Zuko the moment his head went back. Jake didn't waste a second. Before Zuko could even realise what was happening, Jake leaned forward and kissed his now-exposed neck, sucking on his sensitive skin and biting down on his collarbone as he did. Zuko's eyes rolled to the back of his head as Jake pulled back after a few long seconds before immediately latching his lips around another part of Zuko's skin. Over and over again. Marking him again and again as he moved along Zuko's neck and collarbone relentlessly. The mere thought alone of Jake marking his skin like this was enough to make his knees weak. The act itself completely sent him over the edge.
+
+"What?" Jake asked with feigned innocence. "I'm just doing what you asked." The only response Zuko could muster to the teasing was a strained moan that ripped its way out of him as the feeling of overwhelming euphoria washed through him in overpowering waves. Jake's hand pulled his hair while the other traced his sensitive skin with static, and his mouth left hickey after hickey on his skin. Zuko swore he was seeing stars.
+
+As Zuko began to fall forward, struggling to stay up due to the overwhelming stimulation, Jake used the momentum to spin and push Zuko toward the bed, locking his lips over Zuko's once more as they moved. They didn't stop until the backs of Zuko's knees hit the edge of the massive, red-canopied bed. Jake followed him down, the impact sending a shudder through the mattress. They collapsed onto the wide, silk-covered mattress, a tangle of limbs and half-removed clothing. The urgency remained, but it shifted, becoming something more focused, more deliberate.
+
+They stripped each other of their trousers and undergarments with a frantic energy, clothes being discarded in a haphazard trail across the floor. When they were finally completely skin-to-skin, the contrast was striking. Zuko was huge and built with muscle, his skin golden and radiating a natural, simmering heat beneath the amber glow of the surrounding candles. Jake felt the warmth emanating from him, a constant, comforting glow that seemed to pull him in.
+
+Zuko lay back on the sheets, his chest rising and falling rapidly. He looked vulnerable, stripped of his titles and his armour, his golden eyes searching Jake's face with a mixture of love and raw desire.
+
+"I've wanted this for so long." Zuko whispered, his voice trembling. "Even before I found you again. I used to dream about..."
+
+"Shh." Jake interrupted, leaning down to capture Zuko's lips again. "Don't talk about the past. Just be here. With me." The kiss was slower now, more exploratory. Jake moved his hand down Zuko's chest, tracing the line of his ribs, feeling the way Zuko's muscles jumped under his touch.
+
+A smirk played on Jake's lips. The Fire Lord yelped at the sudden shift, but his complaints caught in his throat when he looked up and saw the starving glint in Jake's eyes. He had always been the strategist, the one who saw the board and anticipated the move. So, seeing the oh-so-powerful Fire Lord, the man who commanded legions and bent the very essence of fire to his will, reduced to a shivering, needy mess beneath him, ignited something primal in his gut.
+
+"I think I recall Fire Lord asking for a favour?" Jake teased, his voice dripping with a newfound confidence.
+
+"I'm not the Fire Lord right now. I'm just..." He trailed off, desperately trying to catch his breath. "I'm just yours. Please." Zuko reached up, grabbing Jake's wrist and pulling his hand back toward his hip, his movements desperate. Jake shifted, moving his body to straddle Zuko's thighs. He leaned down, his lips brushing against Zuko's ear, his voice a low growl.
+
+"Then be mine. All of you." He let another small spark dance across Zuko's skin, trailing it from the hip down to the inner thigh. Zuko shrieked, a high, thin sound of overstimulation, his legs shaking uncontrollably. The sensation was a sharp, electric needle that bypassed the nerves and went straight to the core of his desire.
+
+The atmosphere in the room shifted, the tension thickening until it felt like a physical weight. Jake began to explore Zuko's body with a slow, deliberate intensity. He kissed the line of Zuko's jaw, the sensitive dip of his collarbone, and the scarred tissue of his face, treating the mark of shame as a sacred relic. Zuko responded with desperate whimpers, his hands clawing at Jake's back, leaving red crescents in his skin.
+
+Dismissing the lightning and relishing in the shiver that ran through Zuko's body when he did, Jake moved his hands once more to trace the gorgeous outline of Zuko's entire form. He let his fingers graze Zuko's stomach, circling the navel, before sliding lower.
+
+When Jake's hand finally closed around Zuko's cock, Zuko let out a sharp, strangled cry, his hips bucking upward. He was already leaking pre-cum, the clear fluid slicking the head of his cock and starting to leak onto Jake's hand. He was hard, throbbing with a heartbeat that Jake could feel through his palm.
+
+"Agni, you're so hot." Jake groaned, leaning down to lick a stripe up the length of Zuko's shaft.
+
+"Jake... oh, Agni, Jake..." Zuko gasped, his fingers digging into the silk sheets, bunching the fabric in his fists.
+
+Jake took him into his mouth, gagging a little due to his inexperience, but relishing the heat of Zuko's skin contrasting with the cool air of the room. He sucked slowly at first, swirling his tongue around the slit, listening to the way Zuko's breathing turned into a series of erratic whimpers. He used his hand to massage Zuko's balls, feeling them tighten and lift against his palm. The sound of it, the wet noise of Jake's mouth on Zuko's cock, filled the quiet room. Zuko began to moan louder, his legs shaking, his hips beginning to roll in a subconscious attempt to push deeper into Jake's throat.
+
+"Stop." Zuko gasped, pulling back slightly, his voice thick with need. "I can't... I can't take it. I want you inside me. Please, I need you."
+
+Jake pulled away, a string of saliva connecting them for a brief moment before it snapped. He looked at Zuko, seeing the sheer desperation in his eyes, the way he was practically begging. The power dynamic had shifted completely. Zuko was the Fire Lord, but here, in the sanctuary of his bed, he wanted to be conquered.
+
+"We have to be careful." Jake whispered, though his own voice was shaking. "It's... It's our first time."
+
+"I don't care. Just be gentle. And don't stop." Zuko reached up, cupping Jake's cheek.
+
+As they moved toward the act itself, the inexperience of their youth surfaced. There was a clumsy moment where Jake tried to position himself, only for Zuko to shift too quickly, nearly knocking them both off the bed.
+
+"Wait, wait..." Zuko gasped, his face flushed. "Is this... do we just...?" Jake paused, his own heart hammering against his ribs.
+
+"I'm not entirely sure. I've read books, but..."
+
+"Books are useless." Zuko groaned, pulling Jake back down for a kiss. "Just... figure it out. I need you. I don't care if it's messy."
+
+Jake looked at Zuko for a long moment, then spoke with quiet certainty.
+
+"I want you inside me." He said it plainly, without hesitation. "I've thought about this. About how it would feel to have you take me. I want that tonight."
+
+Zuko's eyes widened, a flush rising on his cheeks. "Jake—"
+
+"I'm sure." Jake reached up and cupped the back of Zuko's neck. "I like the way it feels when you fill me. I like knowing I can take everything you give and still be the one who makes you lose control. Let me have that."
+
+A visible shudder ran through Zuko. He nodded once, almost reverent, and reached for the oil. He warmed it thoroughly between his palms before sliding a slick hand between Jake's thighs. The first finger pressed in slowly. Jake exhaled through his nose, eyes locked on Zuko's the entire time. When a second finger joined and began to stretch him with careful, thorough motions, Jake let a controlled thread of static spark across Zuko's forearm — just enough to make the Fire Lord inhale sharply and press deeper.
 
 "Still so tight," Zuko murmured, voice rough.
 
-"Then open me up properly," Jake answered, a small, crooked smile playing at his lips even as his breath came shorter. "I want to feel every inch of you when you finally push in. Don't rush it... but don't make me wait forever either."
+"Then open me up properly," Jake answered, a small, crooked smile playing at his lips even as his breath came shorter. "I want to feel every inch of you when you finally push in."
 
-By the time Zuko worked a third finger inside, Jake was rocking down onto the digits, fucking himself slowly on his husband's hand while residual static crackled faintly across his own skin. Pre-cum beaded at the tip of his cock and slid down the shaft in a slow, glistening trail. The wet, rhythmic sounds of oil and flesh filled the quiet room.
+By the time Zuko worked a third finger inside, Jake was rocking down onto the digits, fucking himself slowly on the Fire Lord's hand while residual static crackled faintly across his own skin. Pre-cum beaded at the tip of his cock and slid down the shaft.
 
-"Enough," Jake decided at last, voice strained but still carrying that quiet authority. He reached down, wrapped his fingers around Zuko's thick, flushed cock, and gave it a firm stroke that made the Fire Lord's hips jerk. "Now. Inside me."
+"Enough," Jake decided at last, voice strained but still carrying that quiet authority. "Now. Inside me."
 
 Zuko positioned himself carefully. The blunt head of his cock pressed against Jake's prepared entrance. For a long moment neither of them moved. Then Jake locked his ankles behind Zuko's back and pulled.
 
@@ -62,18 +158,76 @@ Jake came first. The orgasm hit him like a lightning strike — sudden, white-ho
 
 They collapsed together in a tangled, trembling heap, chests heaving. For a long time neither of them spoke. Jake's fingers continued to trail lazy, barely-there sparks across Zuko's back as their breathing slowly evened out.
 
-Eventually Jake let out a quiet, satisfied huff of laughter against Zuko's temple.
+"I think..." Zuko murmured, pulling Jake closer to his chest. "That was the best strategy you've ever come up with." Jake laughed, the sound light and airy, as he curled into the Fire Lord's embrace.
 
-"I think..." he murmured, "that was the best strategy you've ever come up with."
+"I'll put it in the official report, Operation: '*Bed The Fire Lord'* was a resounding success." His words made Zuko groan, but he didn't let go.
 
-Zuko groaned, but the sound was warm and full of affection as he pulled Jake even closer, still buried inside him.
+Zuko felt his eyes trace the clear scratch marks he could see on Jake's shoulders and forearms that definitely covered the man's back too. Jake, meanwhile, was counting the sheer number of already-darkening hickeys he'd left all along Zuko's chest, neck and collarbone. They were each other's canvas that night, and they were both immensely proud of their masterpieces.
 
-"I'll put it in the official report," Jake continued, voice drowsy but still edged with that same quiet confidence. "Operation: 'Bed The Fire Lord' was a resounding success."
+The room fell quiet except for the occasional crackle from a candle and the distant sounds of the capital beyond the palace walls. Zuko had one arm draped lazily across his eyes while Jake lay beside him, staring at the ceiling. Neither seemed particularly interested in moving. Eventually, however, Jake let out a quiet hum and sat up.
 
-Zuko's answering laugh was muffled against Jake's shoulder. They stayed tangled together as the candles burned lower, trading soft kisses and even softer words. Eventually Jake extracted himself just long enough to fetch a basin of warm water and a clean cloth. He cleaned them both with quiet, careful efficiency before pulling a fresh sheet over their cooling bodies. Zuko watched him the entire time with half-lidded golden eyes, a small, genuine smile playing at the corners of his mouth.
+"What are you doing?" Zuko lowered his arm slightly. Jake didn't answer. That immediately made Zuko suspicious. The strategist simply climbed out of bed and disappeared into the adjoining bathroom. For several seconds, there was silence. Then, the sound of running water. Then, cupboards opening. Then, more shuffling. Zuko finally sat up. "Jake?" No answer. A moment later, the bathroom door opened again. And suddenly everything made sense.
 
-"You can't relax for five minutes," Zuko murmured.
+Jake emerged carrying a basin of water in one hand and a damp cloth in the other that he was already using to clean the last remnants of both his and Zuko's orgasms from his lower body. On the way back to the bed, he casually grabbed a folded sheet from a nearby cabinet.
 
-"Excuse me for wanting to take care of you after that," Jake replied dryly, though the effect was softened by the way he immediately settled back into Zuko's arms the moment the cloth was set aside. The residual heat of the Fire Lord's body and the faint ache of being so thoroughly taken settled into something deeply satisfying.
+For a moment, Zuko simply stared. Then he started laughing. The strategist looked offended.
 
-They drifted off locked together, the distant sounds of the capital a soft lullaby beyond the palace walls. For the first time in eight years, neither of them dreamed of anything but the warmth of the body beside them.
+"What?"
+
+"You are unbelievable."
+
+"What?"
+
+"You can't relax for five minutes."
+
+"Excuse me for wanting to take care of you after that." Jake rolled his eyes. The Fire Lord continued laughing as he reluctantly shifted out of the way and allowed Jake to pull the now-dirtied sheet free. Sweat and cum stains covered portions of the fabric, evidence of exactly how much emotional control two powerful benders had collectively failed to maintain that evening.
+
+With practised efficiency, Jake spread the clean sheet across the mattress before sitting back down beside him. Then, without warning, he grabbed Zuko's ankle. The Fire Lord jumped as he was pulled forward.
+
+"What are you doing now?"
+
+"You have even more cum on *and* in you than the sheet did."
+
+Zuko groaned dramatically. But he didn't pull away. Instead, he simply sat there while Jake used the damp cloth to wipe away the remaining traces of the night's activities from his skin before carefully cleaning the evidence of their activities from both of them. Once he was satisfied, Jake discarded the cloth back into the basin and carried everything back into the bathroom.
+
+When he finally returned, Zuko was still sitting on the edge of the bed, watching him with obvious amusement.
+
+"You know..." The Fire Lord said. "Most people would've ignored that until morning."
+
+"Forgive me for wanting to take care of the man I love." Jake replied, rolling his eyes with a smug smile. "Unless, of course, you wanted to spend the night covered and filled with dry cum?" He asked mockingly, and Zuko groaned again as Jake climbed back onto the bed.
+
+"Shut up. Just... stay here. Don't move for at least three days." Zuko sighed, leaning back against the new, clean covers. Jake immediately settled beside him and, without hesitation, wrapped an arm around his waist before pulling him closer. Zuko let himself be dragged across the mattress with absolutely no resistance whatsoever.
+
+"I think I can manage that." Jake replied, closing his eyes and laying his head on Zuko's chest as he listened to the steady, rhythmic beat of Zuko's heart. For the first time that night, there were no confessions left to make. No investigations to discuss. No nobles to complain about. No terrorists to hunt.
+
+Just the two of them beneath fresh sheets, tangled together in comfortable silence while the lights of the Fire Nation capital glowed beyond the balcony doors. And as Zuko relaxed against him and felt Jake immediately pull him a little closer still, he decided he had absolutely no intention of moving again until morning.
+
+"You think anyone else heard?" Zuko shifted slightly, his voice a mere whisper, sounding completely exhausted but profoundly happy.
+
+"Probably." Jake let out a weak, genuine laugh, kissing Zuko's sweat-slicked shoulder. "I think the guards might think there was a lightning strike or a bonfire inside your bedroom." And, despite knowing that Jake was absolutely right, Zuko couldn't help but laugh back, closing his eyes and snuggling closer into Jake's warmth.
+
+The two of them drifted together with their eyes closed and limbs tangled, not asleep yet, just unwound. The room was still humming with the faint, lingering scent of ozone and fire, a testament to the storm they had finally allowed to break. The royal palace continued its quiet vigil around them, but inside the red-canopied bed, the world had shrunk to the size of two people, finally admitting just how deeply they cared.
+
+They lay there in the cooling air, the silence of the night returning to the palace. The distance of eight years had been bridged not just by words, but by the violent, beautiful collision of their bodies and their elements. As the last of the steam cleared and the candles fully settled back into their steady glow, Zuko slowly opened his eyes and turned to gaze at Jake once more, finally whole, finally home.
+
+Zuko shifted slightly, feeling the warmth of Jake's body against his. He looked down at the man who had been his anchor in a world of chaos, the one person who had seen him at his worst over and over again since he'd come back into his life and still chosen to stay.
+
+"Are you still awake?" Zuko asked, his voice a soft murmur. Jake shifted, humming in response and tightening his grip on Zuko's waist.
+
+"Barely. Why?"
+
+"I was just thinking..." Zuko said, his fingers tracing the line of Jake's shoulder. "About the eight years. How much time we missed." Jake lifted his head, his eyes finally opening as they searched for Zuko's.
+
+"We didn't miss it." Jake replied, tired but certain as he pulled the other man even closer. "We grew. I became the man who could stand by you, and you became the man you could finally be proud of." He declared, lifting a hand to run his fingers gently over the ridges of Zuko's scarred skin once more before leaning in to place a reverent kiss under his left eye, treating the scarred tissue like an object of the most divine worship. The other man sighed and leaned into the feeling, his smile widening. "Besides, if we'd tried this at sixteen, we probably would have burned the whole damn palace down." He laughed, shaking his head at the thought.
+
+"Probably. Though, with your lightning and my fire, we might have just created a very large explosion." Zuko chuckled, a low, warm sound.
+
+"Exactly." Jake smirked, leaning up to press a soft, lingering kiss to Zuko's lips. "And we wouldn't want to ruin the decor. The Fire Lord has such expensive taste." Zuko rolled his eyes, but he pulled Jake back down into the pillows, the playfulness of the moment mirroring the new, secure bond between them. The weight of the crown still existed, the political turmoil of the Fire Nation still waited outside the door, but for now, in the sanctuary of the bedchamber, they were simply two people who had found their way back to each other.
+
+"I love you." Zuko said, the words coming easily now, no longer burdened by fear or hesitation.
+
+"I love you too, Zuko." Jake replied, closing his eyes and sinking back into the warmth. "Now go to sleep before I decide to test my lightning again."
+
+"Is that a threat or a promise?" Zuko's breath hitched, a small, expectant smile forming on his face.
+
+"A bit of both, for you." Jake whispered back teasingly as he flashed his partner a smile and pulled him down into the embrace of the soft silk sheets. And as the moon hung over the capital, they fell into a deep, dreamless sleep, locked in an embrace that no amount of time or distance could ever truly break.
