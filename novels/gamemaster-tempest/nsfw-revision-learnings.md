@@ -38,6 +38,7 @@ Simply swapping names or pronouns creates subtle broken lines if underlying acti
 - **Check relationship & timeline continuity:**
   - Verify whether the characters are dating, engaged, married, etc. in that chapter (do not insert `"husband"` before marriage).
   - Verify first-time continuity: remove words like **`"Still"`** (*"Still so tight"*) that accidentally imply prior sexual history in a first-time scene.
+- **Check cross-chapter & multi-round callbacks:** Switching roles in an earlier chapter or Round 1 can break later chapters or Round 2 callbacks (e.g., lines referencing *"when I did it to you"*, *"the first time you topped me"*, *"when I was the one tied up"*, or *"balance the scales"*). Always check both internal multi-round callbacks and later-chapter references.
 - **Verify physical scar & appearance accuracy:**
   - Zuko's burn scar is over his **left eye/face**—never place *"scarred skin"* on the back of his neck or unrelated body parts.
   - Ensure Jake's profile (**short, petite, slender, fair skin, dark hair**) stays consistent without changing his canon male pronouns.

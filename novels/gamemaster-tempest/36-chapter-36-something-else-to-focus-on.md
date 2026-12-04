@@ -54,9 +54,9 @@ Zuko didn't answer with words. Instead, he stood, shedding the remaining layers 
 
 "Not tonight." Zuko declared. The hand remained extended, patient, offering nothing but presence. "Tonight is the hot springs. Tonight is warm water and no parchment and no one asking you to predict five years of harvest yields based on rainfall patterns you haven't verified."
 
-And after the hours of discussion earlier that day, Jake swore to Agnit hat offer sounded like paradise.
+And after the hours of discussion earlier that day, Jake swore to Agni that offer sounded like paradise.
 
-Slowly, Jake took the hand. Zuko's grip tightened, steadying him as he descended the steps, still wearing his clothes as the water swallowed his legs in progressive heat that demanded attention and amplified his other sensations. By the time he stood chest-deep opposite the Fire Lord, his mind had achieved something approaching blankness; a rare state, unfamiliar, almost threatening in its emptiness.
+Slowly, Jake took the hand. Zuko's grip tightened, steadying him as he descended the steps, still wearing his clothes as the water swallowed his legs in progressive heat that demanded attention and amplified his other sensations. By the time he stood up to his collarbones opposite the Fire Lord, his mind had achieved something approaching blankness; a rare state, unfamiliar, almost threatening in its emptiness.
 
 "Better." Zuko nodded, though his eye remained sharp, reading Jake's face with the same intensity he applied to state documents. "But not enough."
 
@@ -182,7 +182,7 @@ Zuko thrust again, establishing a rhythm that Jake couldn't control, could only 
 
 The control required was immense. Jake focused on the torchlight, on the steam, on the specific points of contact; Zuko's hand on his cock, Zuko's cock in his ass, Zuko's chest pressed to his back when the Fire Lord leaned forward to change the angle, to drive deeper. He held the edge of orgasm with the same discipline he applied to lightning, feeling it build in his lower spine, in his balls, in the base of his cock where Zuko's thumb pressed just hard enough to maintain pressure without release. Jake's fingers scraped against smooth rock, seeking purchase as his body rocked forward with each thrust. Water splashed around his knees, the sound obscenely loud in the quiet night. His hair stuck to his sweat-damp neck.
 
- "Look at you." Zuko's voice came out rougher than intended, raw with want. His golden eyes traced the curve of his boyfriend's spine, the way those broad shoulders trembled with each movement. The Fire Lord's hands gripped Jake's hips hard enough to bruise, anchoring them both as he drove deeper.
+ "Look at you." Zuko's voice came out rougher than intended, raw with want. His golden eyes traced the curve of his boyfriend's spine, the way those slender shoulders trembled with each movement. The Fire Lord's hands gripped Jake's hips hard enough to bruise, anchoring them both as he drove deeper.
 
  "Can't- AH-" Jake managed before his words dissolved into a moan. His elbows buckled, chest pressing against the cool stone surrounding the spring.
 

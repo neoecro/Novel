@@ -6,11 +6,11 @@ The air in the Fire Lord's private chambers hung heavy with the scent of sandalw
 
 "I'm not pacing. I'm... considering the logistics."
 
-"The logistics of a foursome?" I thought you were even more on board with the idea than I was earlier." Jake teased, stepping closer to bridge the gap between them.
+"The logistics of a foursome? I thought you were even more on board with the idea than I was earlier." Jake teased, stepping closer to bridge the gap between them.
 
 "I was." Zuko admitted, awkwardly coughing into his hand. "I just didn't expect the actual moment of arrival to make me feel like I'm facing the Fire Nation army for the first time." Zuko reached out, his fingers grazing Jake's waist, pulling him in toward that familiar warmth.
 
-"Well, Sokka and Suki are definitely both very formidable warriors, but I think we can handle them." Jake teased, leaning his forehead against Zuko's.
+"Well, Sokka and Suki are definitely both very formidable warriors, but I think we can handle them." Jake teased, leaning his forehead against Zuko's as the taller man tilted his head down.
 
 A sharp click echoed through the room. The heavy wooden doors creaked open as Suki stepped inside, the metallic jingle of her guard key still audible in her hand. Sokka followed close behind, a mischievous glint in his eyes and a wide, toothy grin plastered across his face. He looked far too energised for someone who had spent the majority of the day surrounded by reports and conspiracies.
 
@@ -20,7 +20,7 @@ A sharp click echoed through the room. The heavy wooden doors creaked open as Su
 
 "Rules? I assumed we had discussed everything before we left the office earlier." Zuko raised his brow, his formal instincts kicking in. Suki stepped forward, her boots clicking on the stone floors.
 
-"We discussed the *'who'* and the *'how'*, but not the *'absolutely not'*." She explained, spinning her kets on her finger as she spoke. "Here is the deal: neither you nor Jake get to have penetrative sex with me. No cock in the pussy, no exceptions." She announced while Sokka nodded vigorously beside her.
+"We discussed the *'who'* and the *'how'*, but not the *'absolutely not'*." She explained, spinning her keys on her finger as she spoke. "Here is the deal: neither you nor Jake get to have penetrative sex with me. No cock in the pussy, no exceptions." She announced while Sokka nodded vigorously beside her.
 
 "She's serious. Suki's terrified of the *'royal heir'* nonsense. One slip-up and suddenly she's spending the next nine months being pampered by royal midwives and the next eighteen years dealing with Fire Nation succession laws. She's a warrior, not a broodmare for the palace." He declared, crossing his arms over his chest. Zuko looked genuinely surprised, then nodded quickly, his expression one of immediate understanding.
 
@@ -38,7 +38,7 @@ A sharp click echoed through the room. The heavy wooden doors creaked open as Su
 
 The room became a blur of movement and discarded fabric. Zuko's fingers trembled slightly as he helped Suki out of her Kyoshi armour, the heavy plates clattering softly as they hit the floor. Suki, in turn, worked on Zuko's royal robes, her hands sliding over the muscles of his chest, feeling the heat of his skin. Sokka and Jake were less methodical, practically ripping the silk from each other's bodies in a flurry of laughter and breathless gasps.
 
-Soon, the four of them stood in the centre of the room, stripped bare. The contrast was striking: Zuko's huge and muscular, scarred strength; Jake's short, petite and slender frame; Sokka's rugged, athletic build; and Suki's compact, powerful muscles.
+Soon, the four of them stood in the centre of the room, stripped bare. The contrast was striking: Zuko's tall, muscular, scarred build; Jake's short, petite, fair-skinned and slender frame; Sokka's rugged, athletic build; and Suki's compact, powerful muscles.
 
 Suki stepped back, her eyes scanning the men. She walked toward a low, lacquered table near the bed, hoisting herself up to sit on the edge. She spread her legs slightly, the sight of her exposed pussy glistening in the dim light.
 
@@ -134,7 +134,7 @@ Once they were prepped, Suki began the psychological torture. She moved her hand
 
 "Not yet." Suki commanded. She and Sokka brought them both back to the precipice, their breathing synchronised in a series of ragged, desperate gasps, before pulling away entirely. The silence that followed was heavy, filled only by the sound of their pounding hearts and the drip of oil and pre-cum onto the stone floor.
 
-"You both look so wrecked." Sokka whispered, her voice cutting through the haze of their kissing. "I love watching them lose control." He smirked, trailing kisses down Jake's spine while he fingered him. "What would the court say if they saw their great Fire Lord and Chief Strategist like this?" He teased, licking his lips as he watched Jake and Zuko continue to devour each other while he and Suki worked them both to the brink.
+"You both look so wrecked." Sokka whispered, his voice cutting through the haze of their kissing. "I love watching them lose control." He smirked, trailing kisses down Jake's spine while he fingered him. "What would the court say if they saw their great Fire Lord and Chief Strategist like this?" He teased, licking his lips as he watched Jake and Zuko continue to devour each other while he and Suki worked them both to the brink.
 
 "Enough teasing." Suki breathed out, her voice thick with desire. She moved to the bed, lying back on the silk sheets and spreading her legs. She looked at Sokka and gave a sharp nod. Sokka gripped Jake by the waist and pushed him forward onto the bed. He positioned Jake so that his back was pressed firmly against Suki's chest.
 

@@ -1,3 +1,5 @@
+# Chapter 47: Fire Bound
+
 The sunset had bled its last light across Ember Island an hour ago, leaving the Royal Villa to darkness and the distant crash of waves. Jake shut the heavy door behind him with a soft click that felt like sealing off the world.
 
 "Finally." He leaned against the oak, watching Zuko unclasp his formal tunic. "That play was an abomination." Zuko laughed, the sound muffled as he pulled fabric over his head.
@@ -16,7 +18,35 @@ The sunset had bled its last light across Ember Island an hour ago, leaving the 
 
 The nest basket.
 
-Jake's smirk deepened. He walked over, lifted the lid, and drew out several lengths of soft, fireproof red rope. The material was smooth but strong, the colour deep enough to look almost black in the low light. He let the coils slide through his fingers, the soft rasp of fibre loud in the quiet room.
+It sat on its stand near the hearth. Inside, the egg glowed more clearly in the night than during the day. Not dramatically. Subtly, like embers banked for morning, pulsing with warmth they could feel from across the room.
+
+"Ideas..." Jake repeated, his voice cracking slightly. Zuko followed his stare.
+
+"The egg's not judging us."
+
+"It's *aware*. The Sun Warriors said-"
+
+"Jake." Zuko stepped closer, amusement threading through his exasperation. "It's an egg."
+
+"It'll hatch eventually." Jake found himself drifting toward the basket, hands hovering uselessly. "What if it- What if there's some kind of... imprinting? The Sun Warriors said it reacts to our voices." He grabbed the nearest blanket and draped it over the basket with ceremonial gravity. "There. Better." The blanket slipped sideways, revealing the egg's upper curve still faintly luminous.
+
+"Very effective. I'm certain the dragon-to-be has no idea what adults do." Zuko watched this performance with arms crossed, the corner of his mouth twitching.
+
+"It's the principle." Jake adjusted the blanket again, tucking it with unnecessary precision. "Respect for the child's innocence."
+
+"Respect." Zuko moved, catching Jake's wrist again, gentler now. "You said something about ideas for me. Before the blanket intervention." Heat climbed Jake's neck, though the tugging at his lips said it had little to do with embarrassment.
+
+"Did I?"
+
+"Mm." Zuko drew him backwards, step by step, toward the bed. "Something about keeping me quiet. I'm very curious." They reached the mattress. Zuko's calves touched first, and Jake leaned in smoothly, tipping the taller man off balance. The Fire Lord fell back onto scarlet silk, arms spreading automatically to catch himself, hair spreading like a secondary flame against the pillows.
+
+He looked...
+
+Jake let himself look. Let himself catalogue the want plain on Zuko's face, the parted lips, the way his chest rose faster now.
+
+"You said something about respect..." Zuko murmured. "But you're staring."
+
+"You're staring back." Jake smiled, the expression feeling sharp on his face. He turned toward the carved trunk that served as their storage, pulling out a bag Zuko hadn't noticed him packing. The ropes inside were fire-silk, naturally. Dyed crimson darker than Zuko's ceremonial robes, treated with compounds that resisted fire. Jake had tested them himself with his own lightning before purchase. He drew them out slowly, letting the coils whisper against the trunk's edge.
 
 "You planned this." Zuko had pushed up on his elbows, tracking the movement. The flush had spread from his face to his collarbones.
 
@@ -70,7 +100,7 @@ They collapsed together as much as the ropes allowed, chests heaving. For a long
 
 Eventually Zuko reached up and began untying the restraints with careful hands. Once Jake's wrists and ankles were free, the strategist immediately rolled them, pinning Zuko lightly beneath him with a breathless laugh.
 
-"My turn to return the favour," Jake murmured against his husband's mouth.
+"My turn to return the favour," Jake murmured against Zuko's mouth.
 
 But Zuko had other ideas.
 
