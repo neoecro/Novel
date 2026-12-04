@@ -130,7 +130,7 @@ Because Zuko had known. Not everything. Not all of it. But enough. Enough to rem
 
 All Jake could do was sigh reading that. Because... Really... What the hell was he supposed to say in response to that?
 
-*Zuko's occupied with meetings most of the morning, but he wants you at the main council chamber at noon.* *Official* *announcement**.* *Very dramatic.* *Probably several uncomfortable nobles.* *Try not to look terrified.*
+*Zuko's occupied with meetings most of the morning, but he wants you at the main council chamber at noon.* *Official announcement.* *Very dramatic.* *Probably several uncomfortable nobles.* *Try not to look terrified.*
 
 "...That's a terrible plan." Jake frowned immediately. Because, unfortunately, he intended to look terrified the entire time.
 

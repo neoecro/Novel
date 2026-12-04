@@ -420,7 +420,7 @@ For the first time since the summit began, nobody seemed eager to speak first. A
 
 "Personal?" Aang asked.
 
-"We're certain of it." Zuko nodded. "The methods they've used. The targets they've chosen. And what little we could gain from the conspirators we captured confirmed it. His jaw tightened slightly. "It isn't political alone." There was something else there. Something personal. Something emotional. And that made the organisation far more dangerous. Jake picked up the explanation before anyone could ask further.
+"We're certain of it." Zuko nodded. "The methods they've used. The targets they've chosen. And what little we could gain from the conspirators we captured confirmed it." His jaw tightened slightly. "It isn't political alone." There was something else there. Something personal. Something emotional. And that made the organisation far more dangerous. Jake picked up the explanation before anyone could ask further.
 
 "We've also confirmed that they've acquired documents belonging to the previous Chief Strategist." That immediately got Kuei's attention, as well as the Dai Li representative's.
 

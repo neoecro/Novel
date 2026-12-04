@@ -106,7 +106,7 @@ Silence settled over the training yard again. The kind of silence where both of 
 
 Then slowly, *very slowly*, his expression shifted. First confusion. Then thought. Then something clicked. Sudden realisation. Zuko blinked once. Then twice. His eyes narrowed slightly as memories from Jake's report after the shed incident drifted back into his head, piece by piece. Lightning redirected through his body. Panic. Improvisation. Then, his eyes widened slightly.
 
- Slowly, he turned his head toward Jake with an expression that somehow looked caught between realisation and complete disbelief. Because suddenly he remembered one specific detail. One stupid little detail he'd skimmed over at the time, more amused and impressed than surprised or sceptical. *The wall incident.* The part where Jake had *r**edirected his lightning down his leg.*
+ Slowly, he turned his head toward Jake with an expression that somehow looked caught between realisation and complete disbelief. Because suddenly he remembered one specific detail. One stupid little detail he'd skimmed over at the time, more amused and impressed than surprised or sceptical. *The wall incident.* The part where Jake had *redirected his lightning down his leg.*
 
 "Wait..." He started, pulling Jake from his thoughts as he turned to look at him with a raised brow. "...Technically... You've done something similar." Jake immediately looked over with complete suspicion. Because he'd learned to fear that expression over the last month. Zuko only got *that* look when he either had an idea or was about to say something deeply concerning.
 

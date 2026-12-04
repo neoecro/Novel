@@ -128,11 +128,11 @@ Suki stared at him for a moment before visibly deciding to unpack *that* problem
 
 "If I had it my way, I'd fire half the council and start over." He replied, putting a hand on his hip. "...Maybe all of them." He added slowly. "...Actually, definitely all of them." Jake let out another long sigh and rubbed one hand over his face. Honestly, at this point, it was becoming less of a habit and more of a lifestyle. Eventually, he lowered his hand and looked back toward everyone else.
 
-"Back to our newest conspiracy-obsessed lunatic." He started, crossing his arms over his chest again. "I think the name means something.*'**The Burning Eye'.*" He thought aloud, turning to face Zuko again. "Combined with them having some kind of personal business with you, I think it's supposed to mock what Ozai did."
+"Back to our newest conspiracy-obsessed lunatic." He started, crossing his arms over his chest again. "I think the name means something.*'The Burning Eye'.*" He thought aloud, turning to face Zuko again. "Combined with them having some kind of personal business with you, I think it's supposed to mock what Ozai did."
 
 Zuko went quiet. Not for long. Just long enough to think. Then finally, he folded his arms tighter and looked off to the side slightly.
 
-"Yeah. Probably." He replied, almost too casually. "Honestly though?" He frowned slightly, his grumpy expression returning once more. "The whole thing sounds more tacky than offensive." He muttered, raising a hand to trace the edge of his scar while his only eyebrow furrowed in annoyance. "Seriously... *T**he Burning Eye?* That's the best they came up with? It sounds like a bad theatre group." He scoffed, lowering his hand as he rolled his eyes. Ty Lee blinked. Suki stared. Jake stared even harder.
+"Yeah. Probably." He replied, almost too casually. "Honestly though?" He frowned slightly, his grumpy expression returning once more. "The whole thing sounds more tacky than offensive." He muttered, raising a hand to trace the edge of his scar while his only eyebrow furrowed in annoyance. "Seriously... *The Burning Eye?* That's the best they came up with? It sounds like a bad theatre group." He scoffed, lowering his hand as he rolled his eyes. Ty Lee blinked. Suki stared. Jake stared even harder.
 
 "...*That's* the thing bothering you?" Jake asked flatly. Because honestly? *Honestly?* There had been so many possible reactions, and somehow Zuko had chosen *name criticism.* Zuko immediately looked back at him and pointed.
 

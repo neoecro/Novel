@@ -88,7 +88,7 @@ Now they sat gathered inside one of Hakoda's meeting rooms while the chief liste
 
 "Sir?" The guard immediately straightened.
 
-"I want a squad sent to the collapse site. Search everything." Any evidence. Any survivors. Anything those attackers left behind." His expression hardened. "And be careful." The guard nodded immediately.
+"I want a squad sent to the collapse site. Search everything. Any evidence. Any survivors. Anything those attackers left behind." His expression hardened. "And be careful." The guard nodded immediately.
 
 "Yes, Chief." A moment later, he hurried from the room. The door closed behind him. Silence lingered briefly before Hakoda looked back toward the group of exhausted, bruised and dirt-covered youths. His expression softened slightly.
 

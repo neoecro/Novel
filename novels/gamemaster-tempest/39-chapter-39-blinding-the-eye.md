@@ -1,6 +1,6 @@
 # Chapter 39: Blinding the Eye
 
-Jake kept his eyes closed and his head hanging as Aang carried him through the hideout. Beside him, Zuko was enduring the exact same humiliation over Sokka's shoulder. Every instinct screamed at him to look around, to gather information, to see where they were being taken, but forcing himself to remain motionless was part of the act. Thankfully, his ears worked just fine. As they moved deeper through the tunnels, he could hear every reaction around them. Footsteps slowed. Conversations died mid-sentence. More than once, he heard people stop walking altogether. The shock rippling through the headquarters was almost tangible. Even with his eyes closed, he could feel dozens of stares following them as they passed. The Fire Lord and the Chief Strategist of the Fire Nation were apparently not things people expected to see being carried through the hideout like sacks of grain.
+Jake kept his eyes closed and his head hanging as Aang carried him effortlessly over one shoulder—his petite, light frame barely shifting the Airbender's stride. Beside him, Sokka was enduring the exact same humiliation while quietly straining beneath Zuko's broader, heavier weight. Every instinct screamed at him to look around, to gather information, to see where they were being taken, but forcing himself to remain motionless was part of the act. Thankfully, his ears worked just fine. As they moved deeper through the tunnels, he could hear every reaction around them. Footsteps slowed. Conversations died mid-sentence. More than once, he heard people stop walking altogether. The shock rippling through the headquarters was almost tangible. Even with his eyes closed, he could feel dozens of stares following them as they passed. The Fire Lord and the Chief Strategist of the Fire Nation were apparently not things people expected to see being carried through the hideout like sacks of grain.
 
 The comments started almost immediately.
 
@@ -17,6 +17,8 @@ The comments started almost immediately.
 "The scar."
 
 "And the other one's the strategist."
+
+"Thought he'd be taller," someone muttered in bewilderment.
 
 "How did they manage that?"
 
@@ -80,7 +82,7 @@ The silence that followed was almost painful. Takumi stared. Aang and Sokka rema
 
 "W-Who are you?" The confidence he'd shown earlier was nowhere to be found. "What is the meaning of this?" Sokka immediately stepped forward. Even hidden beneath the helmet, his irritation somehow felt genuine.
 
-"Watch your tone." His artificially deepened voice echoed through the chamber. Takumi visibly flinched. The reaction surprised even Aang. Before Takumi could recover, Sokka reached down and casually dropped Zuko onto the rug in front of the desk. The Fire Lord hit the floor with a muffled thump. Every muscle in his body immediately demanded that he react. Demanded that he glare. Demanded that he kick Sokka in the shin. Instead, he remained completely limp. Motionless. Unconscious. Or at least pretending to be. The only indication of his true feelings was the fact that Jake could practically feel the murderous intent radiating off him from several feet away. A moment later, Aang carefully lowered Jake beside him. The strategist landed considerably more gently. Small mercies. Neither man moved. Neither opened their eyes. Both remained bound and gagged on the floor while Takumi stared down at them. The noble looked genuinely overwhelmed now.
+"Watch your tone." His artificially deepened voice echoed through the chamber. Takumi visibly flinched. The reaction surprised even Aang. Before Takumi could recover, Sokka reached down and casually dropped Zuko onto the rug in front of the desk. The Fire Lord hit the floor with a muffled thump. Every muscle in his body immediately demanded that he react. Demanded that he glare. Demanded that he kick Sokka in the shin. Instead, he remained completely limp. Motionless. Unconscious. Or at least pretending to be. The only indication of his true feelings was the fact that Jake could practically feel the murderous intent radiating off him from several feet away. A moment later, Aang carefully lowered Jake's much lighter frame beside him. The strategist landed considerably more gently. Small mercies. Neither man moved. Neither opened their eyes. Both remained bound and gagged on the floor while Takumi stared down at them. The noble looked genuinely overwhelmed now.
 
 "W-What..." The word caught in Takumi's throat. He swallowed. Then tried again. "What happened?" His gaze snapped toward the guards. "How did you do this?" He pointed at Zuko. Then Jake. His hand was visibly shaking. "How are they here?" The questions started spilling out faster now. "Who sent you? Where did you find them? Why wasn't I informed?"
 
@@ -442,7 +444,7 @@ The strategist remained motionless amongst them, hands clasped tightly behind hi
 
 His entire body locked rigid.
 
-*'No.'* The word echoed through his mind with immediate, visceral horror. *'**No. No. No.'* His stomach twisted so violently he thought he might be sick. Those weren't his words. They weren't his belief. They were his uncle's; the cold lessons drilled into him years ago by a man who measured victory in territory gained instead of lives lost, who had always dismissed casualties as the unavoidable cost of success.
+*'No.'* The word echoed through his mind with immediate, visceral horror. *'No. No. No.'* His stomach twisted so violently he thought he might be sick. Those weren't his words. They weren't his belief. They were his uncle's; the cold lessons drilled into him years ago by a man who measured victory in territory gained instead of lives lost, who had always dismissed casualties as the unavoidable cost of success.
 
 *'A successful campaign with acceptable losses'* his uncle had once said with infuriating calm. The memory alone made bile rise in his throat. His breathing became shallow as panic crept into his chest.
 

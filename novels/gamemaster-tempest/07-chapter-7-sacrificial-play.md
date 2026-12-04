@@ -1320,7 +1320,7 @@ Not a normal look.
 
 Not an accidental look.
 
-A *'**we've already discussed something, and now we're communicating silently'* look.
+A *'we've already discussed something, and now we're communicating silently'* look.
 
 Absolutely not.
 

@@ -354,7 +354,7 @@ Every memory. Every step. Every moment had somehow led here.
 
 "Izumi..." He repeated thoughtfully. "...*'Fountain'.*" His eyes sparkled knowingly as he glanced sideways at his husband. "You wanna name our daughter after our first date?" The question immediately drew soft laughter from Kiyi. Ursa laughed into one hand. Noren chuckled warmly, shaking his head. Zuko's cheeks immediately flushed.
 
-"Maybe..." He looked away with exaggerated innocence. "It was... one of my happiest memories." Jake laughed quietly before gently leaning his forehead against Zuko's for a brief moment.
+"Maybe..." He looked away with exaggerated innocence. "It was... one of my happiest memories." Jake laughed quietly before tilting his face up to rest his forehead gently against Zuko's for a brief moment.
 
 "It's perfect." He looked back down. "Welcome to the world, Izumi." Zuko smiled through tears.
 
@@ -1000,7 +1000,7 @@ Nearby, the adults occupied the sitting area with cups of tea. Aang and Katara h
 
 "Same thing."
 
-The room dissolved into another round of laughter. Even little Kya and Tenzin, neither of whom had absolutely no idea why everyone else was laughing, happily joined in anyway before clapping along enthusiastically. Watching the children begin their match while surrounded by the same friends who had once watched two young boys argue over another Pai Sho board so many years ago, Zuko felt himself smiling.
+The room dissolved into another round of laughter. Even little Kya and Tenzin, neither of whom had any idea why everyone else was laughing, happily joined in anyway before clapping along enthusiastically. Watching the children begin their match while surrounded by the same friends who had once watched two young boys argue over another Pai Sho board so many years ago, Zuko felt himself smiling.
 
 Some things changed. Children grew. Families expanded. Years slipped quietly past.
 
@@ -1276,7 +1276,7 @@ Another peaceful silence followed. Then... Jake laughed once beneath his breath.
 
 "I kept wondering whether I'd accidentally turn Izumi into another version of me." He smiled toward the sleeping girl. "But then I'd watch you." He sniffed back a cry as the memories rushed through him. "Every time she scraped her knee... You held her. Every time she cried... You listened. Every time she succeeded... You celebrated. You never asked her to be perfect. You only asked her to be herself." His eyes filled. "And without even realising it... You taught me how to do the same." Tears quietly slipped down both of their faces. Jake smiled.
 
-"So..." He leaned his forehead gently against Zuko's. "Thank you." He snuggled against his husband. "For every ordinary morning. For every impossible day. For every laugh. For every argument. For every quiet cup of tea. For every time you reminded me to come to bed before midnight because I'd forgotten I was still working."
+"So..." He leaned up to rest his forehead gently against Zuko's. "Thank you." He snuggled against his husband. "For every ordinary morning. For every impossible day. For every laugh. For every argument. For every quiet cup of tea. For every time you reminded me to come to bed before midnight because I'd forgotten I was still working."
 
 "You still do that constantly." Zuko laughed.
 

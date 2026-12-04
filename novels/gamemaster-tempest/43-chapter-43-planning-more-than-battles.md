@@ -10,7 +10,9 @@ The tiny movement was enough to rouse him. Zuko's brow twitched before his eyes 
 
 "...You carried me to bed, didn't you?" He asked quietly. Zuko didn't even bother opening his eyes again. Still comfortably half asleep, he gave the faintest nod against Jake's shoulder. "I thought so." Jake let out an embarrassed little laugh, rubbing the back of his neck with the hand that wasn't trapped between them.
 
-"You were exhausted." Zuko mumbled, his words slightly muffled against the fabric of Jake's underrobes.
+"You were exhausted." Zuko mumbled, his words slightly muffled against the fabric of Jake's underrobes before a faint, sleepy smirk tugged at his lips. "And it wasn't exactly hard. You barely weigh anything."
+
+"...Don't start," Jake groaned softly, hiding his reddening face against Zuko's chest while the Fire Lord let out a quiet chuckle.
 
 "...Thank you." Jake's expression softened. Zuko simply hummed in response, clearly considering that the end of the conversation. Silence settled comfortably between them again until Jake's smile slowly faded into something quieter. "...And..." His fingers absentmindedly curled into the loose fabric at Zuko's back. "Thank you... for last night." This time, Zuko lifted his head just enough to look at him properly. The gratitude in Jake's eyes was unmistakable. Not just for carrying him to bed. For staying. For listening. For refusing to let him drown beneath guilt. For reminding him that he wasn't becoming his uncle.
 

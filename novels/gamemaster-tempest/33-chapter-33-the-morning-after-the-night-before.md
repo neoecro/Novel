@@ -120,15 +120,15 @@ Eventually, with all the enthusiasm of condemned prisoners marching toward their
 
 "You look like you lost a fight with a badger-mole." Zuko hissed at the mere sight of them. The strategist narrowed his eyes.
 
-"Well, the *'badger-mole'* in question didn't seem to have a problem doing it last night.
+"Well, the *'badger-mole'* in question didn't seem to have a problem doing it last night."
 
 "No idea what you're talking about." A grin appeared on Zuko's face.
 
-"Sure, you don't." While Jake was still grumbling, his gaze shifted downward and immediately found evidence that Zuko wasn't exactly unmarked either. There were several dark hickeys scattered along his neck, collarbone, chest and shoulders, far too noticeable for either of their liking. Zuko shot him an annoyed glare, and Jake looked away. More telling was the way the Fire Lord straightened slightly before wincing and placing a hand against his lower back.
+"Sure, you don't." While Jake was still grumbling, his gaze shifted downward and immediately found evidence that Zuko wasn't exactly unmarked either. There were several dark hickeys scattered along his neck, collarbone, chest and shoulders, far too noticeable for either of their liking. Zuko shot him an annoyed glare, and Jake looked away. More telling was the way the strategist straightened slightly before wincing and placing a hand against his lower back.
 
-"Agni... Did you have to be so rough?" He complied, earning a look of disbelief from Jake.
+"Agni... Did you have to be so rough?" He complained, earning a look of disbelief from Zuko.
 
-"I seem to remember *someone* begging for more." The Fire Lord looked deeply offended. Meanwhile, Jake was laughing too hard to continue the argument.
+"I seem to remember *someone* begging for more." The strategist looked deeply offended. Meanwhile, Zuko was laughing too hard to continue the argument.
 
 Eventually, both of them conceded defeat and began collecting the clothing they'd discarded throughout the room. Robes were draped over chairs, belts had somehow ended up near the balcony doors, and at least one boot had vanished beneath the bed. Neither questioned how any of it had happened. They simply started gathering everything together in weary silence. Zuko had just finished pulling on the outer layer of his robes when something caught his eye near the side of the bed. His expression immediately shifted.
 

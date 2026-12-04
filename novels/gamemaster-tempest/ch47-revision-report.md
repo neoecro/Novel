@@ -35,3 +35,9 @@ Do **not** patch the current compressed Round 1 (`P28–P53`). Rebuild from base
 - **Recommended Approach (Power-Bottom Riding Switch):** Keep `Orig P29–P66` intact—**Jake binds, gags, teases with lightning, and marks Zuko** (`Orig P35–P66`), so Zuko genuinely IS the one tied up and covered in hickeys—and in `Orig P67–P86`, instead of Jake penetrating tied-up Zuko, have Jake prep himself (or tease Zuko) and **straddle/ride bound Zuko** (`cowgirl` power-bottom!). Then when Jake unties Zuko (`Orig P87–P93`), Round 2 (`Orig P94–P140`: Zuko flipping petite Jake, `"when I was the one tied up"`, `"balance the scales"`, `"Now we're even"`) lands with 100% continuity and preserves nearly all ~7,379 words!
 - *(Alternative: Keep Round 1 as-is since this is a 2-round switch chapter where Zuko dominates Round 2, applying only size-difference tweaks—e.g. `Orig P52` tilting Zuko's head down/sideways instead of pulling hair back, and `Orig P71` adapting how shorter Jake positions taller Zuko's legs.)*
 - **Keep `Orig P1–P25` as already restored** (including `Orig P21`'s size-difference adjustment) and keep the Round 2 physics natural (`Orig P94`: Zuko easily flipping petite Jake; `Orig P125–P136`: Zuko's larger frame over bound Jake).
+
+---
+
+## Cross-Chapter Continuity Note (Chapter 48 Morning After)
+
+In **`48-chapter-48-iridescent-flame.md` (`L21–L27`)**, Zuko wakes up stretching his lower back and examining **wrist rope burns**, muttering *"I need to stop begging for you to be rougher..."* and reminding himself to wear wrist bracers, while Jake wakes up with a sore shoulder and **bite marks along his collarbone**. Keeping Round 1 as the **Power-Bottom Riding Switch** (Zuko wrist-bound & marked first) and Round 2 with Zuko pinning & biting Jake's collarbone keeps **Chapter 47 -> Chapter 48** 100% consistent.

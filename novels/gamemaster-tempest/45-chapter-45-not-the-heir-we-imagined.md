@@ -208,7 +208,7 @@ The Chamberlain pinched the bridge of his nose at that. Ty Lee laughed so hard s
 
 The laughter was still rippling through the room when the Chamberlain quietly cleared his throat. Somehow, the small sound cut through the teasing more effectively than any shout could have. He stood where he had been since the Sun Warriors left, hands folded neatly behind his back, eyes resting thoughtfully on the golden egg.
 
-"If I may..." He began, his voice careful but firm. "There is at least one immediate advantage to this development." Zuko lifted his face from his hands just enough to look at him warily. The Chamberlain's gaze shifted toward Jake. "Some of the ministers who believe you have... *'**infected'* His Majesty, as they keep saying, or stolen him from the daughters they hoped to place beside the throne, may finally be forced to reconsider the wisdom of their behaviour." The room's amusement faded into something colder. Jake's expression flattened, though there was no surprise in it, which somehow made it worse.
+"If I may..." He began, his voice careful but firm. "There is at least one immediate advantage to this development." Zuko lifted his face from his hands just enough to look at him warily. The Chamberlain's gaze shifted toward Jake. "Some of the ministers who believe you have... *'infected'* His Majesty, as they keep saying, or stolen him from the daughters they hoped to place beside the throne, may finally be forced to reconsider the wisdom of their behaviour." The room's amusement faded into something colder. Jake's expression flattened, though there was no surprise in it, which somehow made it worse.
 
 "...*That's* your takeaway?" He asked. The Chamberlain blinked.
 
@@ -242,13 +242,13 @@ The laughter was still rippling through the room when the Chamberlain quietly cl
 
 "He's not wrong." Katara slowly nodded. Suki considered it before looking toward Zuko.
 
-"You'd have seven very dangerous people around you both to help if anything happened.
+"You'd have seven very dangerous people around you both to help if anything happened."
 
 "And the Sun Warriors already confirmed it's almost ready to hatch. May as well enjoy what last bit of freedom you two have before fatherhood takes over."  Mai added quietly. Toph smirked from her place on the floor.
 
 "Plus..." She tilted her head toward the nest. "...your kid gets their first vacation." Zuko buried his face in his hands again.
 
-"Jake..." He said through his fingers. "...They keep calling it our child." "Jake looked at the egg for a long moment before letting out one slow, defeated sigh.
+"Jake..." He said through his fingers. "...They keep calling it our child." Jake looked at the egg for a long moment before letting out one slow, defeated sigh.
 
 "...I know." He paused. "...And somehow..." He glanced helplessly back at Zuko. "...It's getting harder to argue with them." Around the room, smiles slowly spread from face to face as the reality of the situation settled in. Somehow, against all odds, the holiday they'd all desperately needed... might just have gained one very unusual travelling companion.
 
@@ -344,7 +344,7 @@ The two of them sat there in comfortable silence for another moment, watching th
 
 "Send a couple dozen."
 
-"I'm beginning to think that might not be enough." He glanced toward the palace shelves where ancient scrolls and records lined the walls. "While I'm doing that..." He looked back at Jake. "Could you search the royal archives?" "Jake blinked.
+"I'm beginning to think that might not be enough." He glanced toward the palace shelves where ancient scrolls and records lined the walls. "While I'm doing that..." He looked back at Jake. "Could you search the royal archives?" Jake blinked.
 
 "For... dragon manuals?"
 

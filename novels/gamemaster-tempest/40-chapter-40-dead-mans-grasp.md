@@ -108,7 +108,7 @@ Eventually, one thing became clear: whatever explanation was about to follow... 
 
 Zuko waited until the chamber had settled completely before speaking.
 
-"First... He began, his voice carrying easily throughout the hall. "I would like to thank everyone for attending on such short notice. And I would like to apologise for the sudden summons. I am aware that many of you are wondering why you've been called here and why Lord Takumi is currently kneeling before the throne in restraints." The murmuring that had started the moment they'd entered threatened to return. Zuko raised a hand slightly and continued before it could. "The explanation is not a simple one; for the past several months, a select group of officials, military officers, and trusted allies have been conducting an investigation into a terrorist organisation known as the Burning Eye." The effect was immediate. The room exploded into whispers.
+"First..." He began, his voice carrying easily throughout the hall. "I would like to thank everyone for attending on such short notice. And I would like to apologise for the sudden summons. I am aware that many of you are wondering why you've been called here and why Lord Takumi is currently kneeling before the throne in restraints." The murmuring that had started the moment they'd entered threatened to return. Zuko raised a hand slightly and continued before it could. "The explanation is not a simple one; for the past several months, a select group of officials, military officers, and trusted allies have been conducting an investigation into a terrorist organisation known as the Burning Eye." The effect was immediate. The room exploded into whispers.
 
 "What?"
 

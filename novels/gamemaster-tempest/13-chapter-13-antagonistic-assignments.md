@@ -202,7 +202,7 @@ Unlike before, Zuko sat a little straighter as he said it, and despite himself, 
 
 Across from him, Jake went still. Because for a second, his brain physically failed to process what he'd just heard. Then, slowly, his eyes widened, and he stared back at Zuko in complete disbelief.
 
-"...*W**hat?*"
+"...*What?*"
 
 "It's called Republic City." Zuko said it completely casually, too. Like he hadn't just dropped another world-altering piece of information directly into Jake's lap without warning. Jake just stared at him. Blinked once. Twice. Then stared harder. Because there was suddenly a very strange mix of emotions fighting for dominance inside his head. Surprise. Confusion. Genuine intrigue. And somewhere beneath all of that, deep, deep concern. That felt like information that should have been handled *very* differently. Either this was important enough to be highly classified and spoken about in secret rooms with heavily armed guards standing outside, or it should have been publicly announced across every nation in existence. Not casually mentioned while hiding from the Grand Chamberlain in an office. Jake genuinely wasn't sure which option disturbed him more.
 
