@@ -20,7 +20,7 @@ Zuko's hands gripped Jake's shoulders with a strength that bordered on painful a
 
 Zuko didn't wait for another word; he lunged forward, capturing Jake's lips again in a kiss filled with overwhelming desire and long-suppressed hunger. It wasn't a gentle reunion. It was a collision. Their teeth clashed, a sharp snap of bone against bone that neither noticed, too consumed by the sudden, violent release of years of longing. Zuko's tongue pushed past Jake's lips, tasting of the spiced wine from the feast, claiming the space with an urgency that bordered on panic.
 
-Jake groaned into the kiss, his hands sliding up from Zuko's waist to grip the back of his neck, pulling him closer until there was no air left between them. The kiss deepened, having long since turned from a sweet acknowledgement of love into a starving demand. They were two drowning men finding the surface at the same time, clutching at each other with a grip that threatened to bruise.
+Jake groaned into the kiss, rising onto his tiptoes as his arms slid up from Zuko's waist to wrap around the back of his neck, pulling the taller man down and closer until there was no air left between them. The kiss deepened, having long since turned from a sweet acknowledgement of love into a starving demand. They were two drowning men finding the surface at the same time, clutching at each other with a grip that threatened to bruise.
 
 "Inside." Zuko gasped, breaking the kiss for a fraction of a second, his golden eyes blown wide, pupils dilated until the iris was a mere sliver of amber. "Now. Please. I can't... I can't be out here anymore."
 
@@ -46,7 +46,7 @@ He tugged at the gold-embroidered sash, his movements hurried and clumsy. The ur
 
 "I thought the Fire Lord was supposed to save himself for his wedding night." Jake teased, smirking against Zuko's lips.
 
-"Shut up." Zuko replied, pulling Jake even closer as he rammed his tongue back into his mouth to silence him. Jake chuckled against his lips, leaning further into the kiss.
+"Shut up." Zuko replied, bending down and pulling Jake even closer as he rammed his tongue back into his mouth to silence him. Jake chuckled against his lips, tilting his chin up and leaning further into the kiss.
 
 As Jake reached out to pull Zuko closer, his concentration flickered. He was shaking, his heart hammering against his ribs like a trapped bird, and in his agitation, a tiny, jagged spark of blue static leapt from his fingertips. The spark snapped sharply against the bare skin of Zuko's hip, right where the robe had fallen away.
 

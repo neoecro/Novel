@@ -6,6 +6,11 @@ Use this as an **audit checklist** before and after revising future chapters.
 
 ---
 
+## Workflow Division (For Future Chapters)
+
+- **Non-explicit fixes** (height/reach cues, standing kisses, scar/appearance continuity, sightlines, emotional dialogue, and wall/bed movement before/after explicit beats) can be applied directly during the audit pass.
+- **Explicit scene edits** (anatomical/penetration inversion, sensory phrasing during sex, climax, and explicit aftercare wording) should be listed in the chapter's revision report for the rewriting AI.
+
 ## 1. Core Principle: Edit-in-Place, Never Rewrite From Scratch
 
 - **Do not summarize or replace whole scenes.** When an AI regenerates an entire scene from scratch, chapter length drops sharply and original dialogue, humor, internal monologue, and emotional beats vanish.
