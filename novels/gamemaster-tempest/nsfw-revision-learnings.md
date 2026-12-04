@@ -73,6 +73,11 @@ Role-swapping often breaks 3D space when foreplay has one posture and penetratio
 
 ---
 
+- **Verify who `"you"` refers to in aftercare jokes:** When restoring explicit teasing lines (e.g., *"covered and filled with dry cum"*), make sure the bottom-specific part (`"filled"`) isn't aimed back at the top partner—reframe `"you"` to `"us"` or split who is covered vs. filled.
+- **Don't overlook early standing kisses:** When fixing height/leverage mid-scene, remember to check earlier standing kisses before the main NSFW beat (tiptoes, arms wrapped around neck, taller partner leaning down).
+
+---
+
 ## 7. Quick Audit Checklist for Future Chapters
 
 Run these checks on every revised chapter before finalizing:
