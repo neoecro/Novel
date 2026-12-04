@@ -62,6 +62,9 @@ Role-swapping often breaks 3D space when foreplay has one posture and penetratio
   - **Moving across a room:** Have Jake hook a hand into Zuko's collar/sash to tug an off-balance, overstimulated Zuko toward the bed, or have Zuko carry/walk Jake back onto the mattress while Jake pulls Zuko down with him.
   - **Weight & size contrast:** Highlight the contrast naturally during skin-to-skin or intense moments (e.g., Zuko's broader frame and heavier weight pressing Jake's slender frame into the sheets).
 
+  - **Standing Kissing & Physical Reach:** Because Jake is noticeably shorter and petite, show natural height adjustments rather than treating them as eye-level—e.g., Jake **rising onto his tiptoes**, **wrapping his arms around his partner's neck/shoulders**, or tugging at a collar/sash to pull his partner down, while Zuko tilts/bends his head down or braces his hands on Jake's waist/hips. Watch out for mismatched sightlines (a much taller character shouldn't *"look up"* at Jake while both are standing upright).
+  - **Role-Appropriate Touch Targets & Reactions:** Adjust where teasing touches/elemental sparks land and how the partner's body reacts so it matches their active role—e.g., targeting **thighs, biceps, forearms, chest/abs, or the front/bulge of trousers** with reactions like **hips jerking forward, muscles locking, breath hitching, or hands tightening**, rather than bottom-coded cues like arching the back or thin shrieks.
+
 ---
 
 ## 6. Preserve Original Humor & Aftercare Texture
@@ -81,3 +84,4 @@ Run these checks on every revised chapter before finalizing:
 5. **Size-Difference Realism:** Leverage, reach, pinning, and body descriptions fit petite/slender/fair Jake vs. taller/muscular Zuko without erasing Jake's personality.
 6. **Timeline & Lore:** First-time phrasing, relationship status, and Zuko's scar location match chapter canon.
 7. **Aftercare & Marks:** Clean-up actions and bite/scratch locations align with the revised choreography.
+8. **Height & Sensory Micro-Details:** Standing kisses/embraces reflect tiptoes/arm-around-neck reach, and touch targets + physical reactions fit each character's role.
