@@ -2,8 +2,9 @@
 
 **Target File:** `novels/gamemaster-tempest/47-chapter-47-fire-bound.md`  
 **Baseline Original Commit (`4c726ea`):** 140 paragraphs / ~7,379 words  
-**Current Broken Revision (`HEAD`):** 99 paragraphs / ~4,152 words (missing ~65 Round 1 paragraphs / ~3,200 words)  
-**Goal:** Rebuild Chapter 47 cleanly from **`4c726ea`** using the **Power-Bottom Riding Switch** in Round 1 (`Orig P67–P86`), preserving `Curr P1–P25`'s non-explicit polish and keeping all ~140 paragraphs intact so Round 1, Round 2, and **Chapter 48**'s morning-after details align 100%.
+**Verified Revision (`eef6efe` + spatial polish):** 137 paragraphs / ~7,043 words — **Verified Complete** (0 open items remaining)
+
+Chapter 47 was rebuilt cleanly from **`4c726ea`**, preserving `P1–P25`, switching Round 1 (`P67–P82`) to power-bottom riding with anatomical size contrast and teasing, fixing Round 2's frogtie roll transition (`P116`) and hand-size contrast (`P124`), removing all `"husband"` anachronisms, and matching Chapter 48 (`L21–L27`).
 
 ---
 

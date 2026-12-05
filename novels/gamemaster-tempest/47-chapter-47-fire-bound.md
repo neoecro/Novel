@@ -138,7 +138,7 @@ Jake stood and quickly shed the last of his undergarments. His own cock was full
 
 But the angle wasn't right for what he wanted. Jake slid down the bed, his movements predatory and slow. He reached the footboard where Zuko's ankles were still lashed tight. With a few deft movements of his fingers he loosened the knots, freeing Zuko's legs while leaving the wrists bound fast to the headboard. Zuko's legs fell open wider of their own accord, giving Jake all the room he needed.
 
-Jake retrieved the small vial of scented oil from the bedside table. He poured a generous amount into his palm, the fragrance of jasmine rising between them, and slicked his fingers thoroughly. Then, still straddling Zuko's thighs so the Fire Lord had a perfect view, Jake reached behind himself.
+Jake retrieved the small vial of scented oil from the bedside table. He poured a generous amount into his palm, the fragrance of jasmine rising between them, and slicked his fingers thoroughly. Then, climbing back up to straddle Zuko's thighs so the Fire Lord had a perfect view, Jake reached behind himself.
 
 He pressed one oiled finger into his own entrance, exhaling slowly as he worked himself open. A second finger joined the first. All the while he kept his eyes locked on Zuko's face, letting another teasing spark snap against the base of Zuko's cock whenever the Fire Lord's muffled sounds grew too desperate. Zuko watched, golden eyes blown wide, wrists straining against the ropes as Jake prepared himself with deliberate, unhurried care.
 
@@ -164,7 +164,7 @@ The sight and sensation of Zuko spilling inside him triggered Jake's own climax.
 
 For a long time, neither of them moved. The only sound was the dying hiss of the scorched curtains and their ragged, synchronised breathing. The room had cooled, the oppressive weight of the day replaced by a heavy, contented lethargy. Slowly, Jake sat up. He reached behind Zuko's head and untied the gag. As the cloth fell away, Zuko didn't speak immediately. He opened his mouth, tasting the linen and the salt, and let out a long, shuddering exhale.
 
-"I can feel everything..." Zuko whispered, his voice barely audible. Jake smiled, a soft, genuine expression. He began to untie the ropes, his fingers gentle now, carefully freeing Zuko's wrists.  The air hung thick and heavy, a suffocating blend of musk, salt, and the sharp, metallic tang of ozone. It lingered like a ghost, a remnant of the lightning that had just pulsed through the room.
+"I can feel everything..." Zuko whispered, his voice barely audible. Jake smiled, a soft, genuine expression. He began to untie the ropes, his fingers gentle now, carefully freeing Zuko's wrists. The air hung thick and heavy, a suffocating blend of musk, salt, and the sharp, metallic tang of ozone. It lingered like a ghost, a remnant of the lightning that had just pulsed through the room.
 
 Zuko lay sprawled across the silk sheets, his chest heaving in ragged, uneven bursts. His golden eyes were glazed, pupils blown wide, staring up at the ornate canopy of the bed. He looked ruined. His skin, usually a healthy gold, was flushed a deep, feverish crimson. Dark, blossoming bruises of purple and red mapped out the path of Jake's hunger across his neck and collarbone, matching the angry red circles around his wrists. Stark marks of ownership that contrasted sharply with the pale sheen of sweat coating his body.
 
