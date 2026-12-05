@@ -262,7 +262,7 @@ When he finally returned, Zuko was still sitting on the edge of the bed, watchin
 
 "You know..." The Fire Lord said. "Most people would've ignored that until morning."
 
-"Forgive me for wanting to take care of the man I love." Jake replied, rolling his eyes with a smug smile. "Unless, of course, you wanted to spend the night covered and filled with dry cum?" He asked mockingly, and Zuko groaned again as Jake climbed back onto the bed.
+"Forgive me for wanting to take care of the man I love." Jake replied, rolling his eyes with a smug smile. "Unless, of course, you wanted us to spend the night covered—and me still filled—with dry cum?" He asked mockingly, and Zuko groaned again as Jake climbed back onto the bed.
 
 "Shut up. Just... stay here. Don't move for at least three days." Zuko sighed, leaning back against the new, clean covers. Jake immediately settled beside him and, without hesitation, wrapped an arm around his waist before pulling him closer. Zuko let himself be tugged closer across the mattress with absolutely no resistance whatsoever.
 
