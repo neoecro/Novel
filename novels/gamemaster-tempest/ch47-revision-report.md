@@ -1,44 +1,49 @@
-# Chapter 47 Revision Report
+# Chapter 47 Revision Report — One-Shot Rebuild Brief
 
 **Target File:** `novels/gamemaster-tempest/47-chapter-47-fire-bound.md`  
-**Baseline Original Commit (`4c726ea`):** 140 paragraphs / 7,379 words  
-**Current Revision (`HEAD`):** 99 paragraphs / 4152 words (**nearly half of the original chapter is missing**)
+**Baseline Original Commit (`4c726ea`):** 140 paragraphs / ~7,379 words  
+**Current Broken Revision (`HEAD`):** 99 paragraphs / ~4,152 words (missing ~65 Round 1 paragraphs / ~3,200 words)  
+**Goal:** Rebuild Chapter 47 cleanly from **`4c726ea`** using the **Power-Bottom Riding Switch** in Round 1 (`Orig P67–P86`), preserving `Curr P1–P25`'s non-explicit polish and keeping all ~140 paragraphs intact so Round 1, Round 2, and **Chapter 48**'s morning-after details align 100%.
 
 ---
 
-## Already Fixed Directly
-- Restored the missing chapter title (`# Chapter 47: Fire Bound`).
-- Restored **`Orig P10–P25`** (the 15-paragraph dragon-egg blanket comedy and Zuko falling back onto the bed, with `Orig P21` size-difference physics polished), fixing the bizarre edit where Jake appeared to pull bondage ropes out of the dragon egg's nest basket (`Curr P10`).
-- Fixed the non-explicit `"husband"` anachronism in **P52** (formerly `P37`).
+## Critical Problems in Current `HEAD` (`Curr P30–P53`)
+1. **Massive Deletion:** `Orig P29–P94` (66 paragraphs) was replaced by a compressed 24-paragraph summary (`Curr P30–P53`), losing ~3,200 words of dialogue, teasing, and pacing.
+2. **Broken Round 1 -> Round 2 Continuity:** Round 2 (`Orig P95–P140` / `Curr P54–P99`) assumes Zuko was the one tied up and marked in Round 1 (`"when I was the one tied up"`, `"asked me what I wanted earlier"`, `"balance the scales"`, `"mirroring the ones Zuko bore"`, `"Now we're even"`).
+3. **Relationship Anachronism:** `Curr P40` calls Zuko `"his husband"`—they are **NOT married yet** in Chapter 47 (engagement is Ch52; wedding is Ch53).
+4. **Spatial Bugs:** `Curr P40/P43` mixes riding posture while tied flat on his back; Round 2 (`Orig P120–P127`) also switches from face-down frogtie (`Orig P98`) to collarbone biting & frontal stroking without narrating a roll onto his back.
 
 ---
 
-## Critical Problems Requiring Rebuild from Baseline (`4c726ea`)
+## Exact One-Shot Rebuild Instructions (From Baseline `4c726ea`)
 
-Do **not** patch the current compressed Round 1 (`P28–P53`). Rebuild from baseline **`4c726ea:novels/gamemaster-tempest/47-chapter-47-fire-bound.md`** (preserving all ~140 paragraphs, dialogue, and pacing) while fixing these critical issues:
+### 1. Opening (`Orig P1–P25`)
+- **Keep `Curr P1–P25` verbatim** (it already restores the full dragon-egg blanket comedy plus `P21`'s size-difference balance tip).
+- From `Orig P26` onward, rebuild directly from **`4c726ea:novels/gamemaster-tempest/47-chapter-47-fire-bound.md`** (restoring the full `Orig P29` line ending *"flick from Zuko's chest to the waistband to his growing bulge"*).
 
-1. **Massive Deletion (`Orig P29–P94` -> `Curr P28–P53`):**
-   - 66 paragraphs (~3,560 words) of Round 1 were deleted and replaced with a generic 25-paragraph summary.
-2. **Broken Round 1 -> Round 2 Plot Continuity:**
-   - Because Round 2 (`Orig P95–P140`) was kept almost verbatim while Round 1 was flipped so Jake got tied up and topped, Round 2 now contradicts Round 1:
-     - **P62 (`Orig P103`):** Zuko says **"when I was the one tied up"**—false in the current draft because *Jake* was tied up in Round 1.
-     - **P63 (`Orig P104`):** **"I remember how you asked me what I wanted earlier"**—cut from Round 1.
-     - **P64 (`Orig P105`):** **"balance the scales"**—makes no sense if Jake already bottomed while tied up in Round 1.
-     - **P84 (`Orig P125`):** **"mirroring the ones Zuko bore... 'Now we're even.'"**—Jake never marked Zuko in Round 1.
-     - **P97 (`Orig P138`):** **"before he returned the favour"**—broken.
-3. **Anachronism (`Curr P40` / formerly `P25`):**
-   - Calls Zuko **"his husband"**—they are **not married yet** in Chapter 47 (their wedding night is Chapter 54). Replace with `"Zuko"` / `"his lover"` / `"the Fire Lord"`.
-4. **Spatial Bug (`Curr P40`):**
-   - Has Jake *"rocking down onto the digits"* while tied spread-eagle on his back beneath Zuko (`Curr P43`).
+### 2. Round 1 Setup & Teasing (`Orig P29–P66`) — Keep Intact
+- Keep `Orig P29–P66` intact: Jake ties Zuko spread-eagle (**both wrists to headboard posts and ankles to foot posts**), teases his thighs, stomach, and chest with lightning sparks, gags him with white linen (`Orig P50–P51`), bites/marks Zuko's neck & collarbone (`Orig P52`), and edges Zuko's cock with vibrating lightning (`Orig P55–P66`).
+- **One small height adjustment at `Orig P52`:** When Jake leans down straddling Zuko's chest to bite his neck/collarbone, have Jake grip Zuko's dark hair and tilt the taller man's jaw/head sideways or up to expose his throat cleanly (instead of yanking straight back).
 
-### How to Revise Round 1 (`Orig P29–P94`) Cleanly from `4c726ea`
-- **Recommended Approach (Power-Bottom Riding Switch):** Keep `Orig P29–P66` intact—**Jake binds, gags, teases with lightning, and marks Zuko** (`Orig P35–P66`), so Zuko genuinely IS the one tied up and covered in hickeys—and in `Orig P67–P86`, instead of Jake penetrating tied-up Zuko, have Jake prep himself (or tease Zuko) and **straddle/ride bound Zuko** (`cowgirl` power-bottom!). Then when Jake unties Zuko (`Orig P87–P93`), Round 2 (`Orig P94–P140`: Zuko flipping petite Jake, `"when I was the one tied up"`, `"balance the scales"`, `"Now we're even"`) lands with 100% continuity and preserves nearly all ~7,379 words!
-- *(Alternative: Keep Round 1 as-is since this is a 2-round switch chapter where Zuko dominates Round 2, applying only size-difference tweaks—e.g. `Orig P52` tilting Zuko's head down/sideways instead of pulling hair back, and `Orig P71` adapting how shorter Jake positions taller Zuko's legs.)*
-- *(Round 2 Spatial Check — `Orig P120 / Curr P79` & `Orig P126 / Curr P85`):* In Round 2, Jake is frogtied **face-down** (`Orig P98 / Curr P57`) through the spanking (`Orig P119 / Curr P78`), then Zuko marks Jake's throat/collarbone (`Orig P120–P123 / Curr P79–P82`) and strokes Jake's cock as he arches upward and spills across his stomach (`Orig P127–P135 / Curr P86–P94`). Explicitly narrate Zuko rolling frogtied Jake onto his back (or side, then back) around `Orig P120` or `Orig P126` so the anatomy and throat/collarbone access align cleanly.
-- **Keep `Orig P1–P25` as already restored** (including `Orig P21`'s size-difference adjustment), adapt `Orig P81` if straddling bound Zuko (tilting/gripping rather than yanking straight back), and keep the Round 2 physics natural (`Orig P94`: Zuko easily flipping petite Jake; `Orig P125–P136`: Zuko's larger frame over bound Jake).
+### 3. Round 1 Penetration Switch (`Orig P67–P86`) — Power-Bottom Riding
+- **Invert `Orig P67–P86` so Jake bottoms while staying dominant/guiding:**
+  - **Prep (`Orig P67–P75`):** Instead of Jake fingering bound Zuko and hoisting Zuko's heavy legs over his shoulders (`Orig P70–P71`), have Jake shed his undergarments (`Orig P69`), fetch the scented oil (`Orig P72`), and **prep himself** right in front of/straddling bound Zuko while continuing to tease Zuko with sparks along his inner thighs, hips, and chest (keep `Orig P75`'s affectionate kisses along Zuko's thigh/hip if desired). Keep Zuko's **wrists bound tightly** (and either keep his ankles bound wide so petite Jake fits comfortably between his spread thighs, OR untie only the ankles in `Orig P70` and update `Orig P89` from `"wrists and ankles"` to `"wrists"` so it stays consistent).
+  - **Riding (`Orig P76–P86`):** Jake straddles bound Zuko's hips, aligns Zuko's cock with his oiled entrance, and sinks down onto it inch by inch (`cowgirl` power-bottom!). Preserve Zuko's fire flaring (`Orig P79`), Jake setting a relentless pace (`Orig P80`), holding Zuko's hair/face to meet his eyes (`Orig P81`), biting Zuko's shoulder (`Orig P82`), and sending a steady humming charge between them (`Orig P83`). Zuko cums deep inside Jake (`Orig P84–P85`), pushing Jake to peak immediately after across Zuko's chest/stomach (`Orig P86`).
+- **Round 1 Aftermath (`Orig P87–P94`) — Keep Verbatim:** Jake unties Zuko's gag and wrist ropes (`Orig P87–P88`), Zuko lies sprawled with neck/collarbone bruises and red rope rings around his wrists (`Orig P89`), Jake taunts him (`Orig P92`), and Zuko flips smaller Jake face-first into the mattress (`Orig P94`).
+
+### 4. Round 2 (`Orig P95–P140`) — Keep Intact + Fix 1 Spatial Transition
+- Keeping Round 1 above makes **`Orig P103` (`"when I was the one tied up"`), `Orig P104`, `Orig P105` (`"balance the scales"`), `Orig P125` (`"mirroring the ones Zuko bore"`), `Orig P126` (`"Now we're even"`), and `Orig P138` (`"before he returned the favour"`)** 100% consistent.
+- **Required Spatial Fix at `Orig P120` (and/or `Orig P126`):** Jake is frogtied **face-down** (`Orig P98`) through the spanking (`Orig P119`). Explicitly narrate Zuko rolling frogtied Jake onto his back (or side, then back) right around `Orig P120`—before Zuko marks Jake's throat and **collarbone** (`Orig P120–P123`) and strokes Jake's cock to spill across his stomach (`Orig P126–P135`).
 
 ---
 
-## Cross-Chapter Continuity Note (Chapter 48 Morning After)
+## Cross-Chapter Continuity (Chapter 48 Morning After)
+- **`48-chapter-48-iridescent-flame.md` (`L21–L27`)**: Zuko wakes up with **wrist rope burns** saying *"I need to stop begging for you to be rougher..."* and plans to wear bracers, while Jake wakes up with a sore shoulder and **bite marks along his collarbone**. Keeping Zuko wrist-bound in Round 1 and Jake bitten along his collarbone in Round 2 keeps **Chapter 47 -> Chapter 48** 100% consistent.
 
-In **`48-chapter-48-iridescent-flame.md` (`L21–L27`)**, Zuko wakes up stretching his lower back and examining **wrist rope burns**, muttering *"I need to stop begging for you to be rougher..."* and reminding himself to wear wrist bracers, while Jake wakes up with a sore shoulder and **bite marks along his collarbone**. Keeping Round 1 as the **Power-Bottom Riding Switch** (Zuko wrist-bound & marked first) and Round 2 with Zuko pinning & biting Jake's collarbone keeps **Chapter 47 -> Chapter 48** 100% consistent.
+---
+
+## Verification Checklist After Editing
+- Total length is **~140 paragraphs / ~7,200–7,400 words** (full `4c726ea` pacing restored, no summary compression).
+- **Zero** uses of `"husband"` (they are boyfriends here).
+- **Zero** mechanical-swap leftovers (`"filled"` aimed at Zuko, bottoming confusion, or missing roll transitions).
+- Wrist rope burns on Zuko (Round 1) + collarbone bite marks on Jake (Round 2) match Chapter 48.
