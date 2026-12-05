@@ -108,7 +108,7 @@ Naked in the spring, Jake felt the intensity of his own exposure, not merely phy
 
 "Because you're very focused on everything else." Zuko's mouth found the shell of his ear, tongue tracing the curve of it with deliberate slowness. "I spent so many years learning to be here since I took the throne. Actually here, not rehearsing arguments, not anticipating attacks." He shook his head as he thought of it all before leaning in closer to lick Jake's ear. "Let me teach you."
 
-The lesson involved Zuko's hands moving everywhere; thumbs pressing into the muscles of Jake's lower back, fingers tracing the ridges of his ribs, palms flat against his stomach to feel the movement of his breathing. Each touch carried intention that Jake couldn't optimise or predict, the pattern refusing to resolve into system or strategy. When Zuko's hand finally moved lower, closing around his hardening cock beneath the water, Jake made a sound that surprised them both, a broken thing that carried too much need for the simplicity of the touch.
+The lesson involved Zuko's hands moving everywhere; thumbs pressing into the muscles of Jake's lower back, fingers tracing the ridges of his ribs, palms flat against his stomach to feel the movement of his breathing. Each touch carried intention that Jake couldn't optimise or predict, the pattern refusing to resolve into system or strategy. When Zuko's larger, calloused hand finally moved lower, easily enclosing his smaller, hardening cock beneath the water, Jake made a sound that surprised them both, a broken thing that carried too much need for the simplicity of the touch.
 
 "There's my strategist." Zuko's smirk widened as his voice carried satisfaction, the particular tone he used when a plan succeeded. "Not thinking now." He teased while Jake tilted his head back against Zuko's chest.
 
@@ -126,7 +126,7 @@ The kiss deepened. Zuko's tongue pressed for entry, and Jake granted it, letting
 
 Zuko understood. Jake saw it in the softening around his eye, the way his scar pulled less as his expression opened. The Fire Lord's hands left him, and Jake felt the loss like cold water, but only for a moment, only long enough for Zuko to turn him, to back him against the pool's edge where carved stone provided purchase for his hands, for Zuko to lift him slightly so that he sat on the submerged ledge with the water at his waist and the air cool against his chest.
 
-"Watch." Zuko commanded, and Jake watched as the Fire Lord positioned himself between Jake's spread knees, as he took himself in hand and showed what the water had hidden; his own cock, thick and rock hard with anticipation and desire, the head flushed and sensitive-looking where Zuko's thumb passed over it in the same rhythm he'd used on Jake.
+"Watch." Zuko commanded, and Jake watched as the Fire Lord positioned himself between Jake's spread knees, as he took himself in hand and showed what the water had hidden; his own cock—noticeably thicker, longer, and heavier than Jake's—rock hard with anticipation and desire, the head flushed and sensitive-looking where Zuko's thumb passed over it in the same rhythm he'd used on Jake. The size difference made Jake's breath catch.
 
 "You want this inside you." It wasn't a question; yet Jake nodded anyway, the confirmation necessary for his own clarity, the explicit agreement that would let him stop monitoring, stop preparing responses to hypothetical challenges. The consent to utterly undo him right here in the private royal spring.
 
@@ -178,7 +178,7 @@ Zuko thrust again, establishing a rhythm that Jake couldn't control, could only 
 
 "Only t-thi- AH!" The agreement came out broken, punctuated by Zuko's thrusts, by the pressure building in Jake's core with each impact against his prostate. "Zuko! I-I'm going to-"
 
-"Not yet." Zuko's hand left his hip, found Jake's cock where it hung heavy beneath him, and the touch was shocking, the contrast of cool air and hot palm, of Zuko's grip and the water's silkiness. "Wait for me. I want to feel you come around me. Want to feel you squeeze when you let go."
+"Not yet." Zuko's hand left his hip, found Jake's smaller, flushed cock where it leaked beneath him, and the touch was shocking, the contrast of cool air and hot palm, of Zuko's grip and the water's silkiness. "Wait for me. I want to feel you come around me. Want to feel you squeeze when you let go."
 
 The control required was immense. Jake focused on the torchlight, on the steam, on the specific points of contact; Zuko's hand on his cock, Zuko's cock in his ass, Zuko's chest pressed to his back when the Fire Lord leaned forward to change the angle, to drive deeper. He held the edge of orgasm with the same discipline he applied to lightning, feeling it build in his lower spine, in his balls, in the base of his cock where Zuko's thumb pressed just hard enough to maintain pressure without release. Jake's fingers scraped against smooth rock, seeking purchase as his body rocked forward with each thrust. Water splashed around his knees, the sound obscenely loud in the quiet night. His hair stuck to his sweat-damp neck.
 
@@ -190,7 +190,7 @@ The control required was immense. Jake focused on the torchlight, on the steam, 
 
 "Zuko! Please-"
 
-"Please what?" The Fire Lord slowly raised his hand, finally wrapping his fingers around Jake's length and stroking in time with his movements. "Use your words. You're always so good with them." A high-pitched whine was all Jake could manage. His hips stuttered, caught between pushing back onto Zuko's cock and thrusting forward into his fist. Water sloshed violently around them, steam rising higher as the Fire Lord's body heat spiked with his arousal. "There we go." Zuko leaned forward, chest pressing against Jake's back, lips brushing the shell of his ear. "Just feel. Stop thinking for once in your life." The strategist's entire body went rigid, then shuddered violently.
+"Please what?" The Fire Lord slowly raised his hand, finally wrapping his larger fingers around Jake's smaller length—easily enclosing it—and stroking in time with his movements. "Use your words. You're always so good with them." A high-pitched whine was all Jake could manage. His hips stuttered, caught between pushing back onto Zuko's cock and thrusting forward into his fist. Water sloshed violently around them, steam rising higher as the Fire Lord's body heat spiked with his arousal. "There we go." Zuko leaned forward, chest pressing against Jake's back, lips brushing the shell of his ear. "Just feel. Stop thinking for once in your life." The strategist's entire body went rigid, then shuddered violently.
 
 "Zuko!" The name came out as a warning, as a request, as the only word he had left. His mouth opened in a silent scream as he spilt over Zuko's fingers, into the heated water, his inner walls clenching rhythmically around Zuko's cock.
 
