@@ -18,6 +18,7 @@ Use this as an **audit checklist** before and after revising future chapters.
   1. The physical role switch (Jake bottoming, partner topping).
   2. Logical/emotional reactions caused by that switch.
   3. Physical size-difference realism.
+- **Role switch does NOT automatically require a position switch:** If the original had Jake physically on top of his partner (with Zuko beneath him), keep Jake physically on top **riding** Zuko beneath him whenever the dialogue, narration, and 3D physics work cleanly—only adjust positions deliberately when the original physical blocking, dialogue, or size-difference physics wouldn't make sense otherwise.
 - **Never orphan a punchline.** If a callback line stays (e.g., *"Just a little spark to keep you awake"*), make sure the setup question/action before it (`"What... what is that?"`) was not deleted.
 
 ---
