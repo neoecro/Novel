@@ -8,7 +8,7 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 
 | Chapter | Title | Jake's Current Role | Status |
 | :--- | :--- | :--- | :--- |
-| Chapter 32 | Static Against Skin, Fire Against Flesh | Bottom / Guiding | **Near Complete** (1 line left in P133; see `ch32-revision-report.md`) |
+| Chapter 32 | Static Against Skin, Fire Against Flesh | Bottom / Guiding | **Verified Complete** (`cc97eb1` resolved P133; 0 open items) |
 | Chapter 36 | Something Else to Focus On | Bottom / Submissive | **Needs Continuity Pass** (non-explicit fixes done; Ch32 refs need update — see `ch36-revision-report.md`) |
 | Chapter 44 | And Four's a Party | Bottom (primary) | **Verified Complete** (non-explicit typos & description polish applied) |
 | Chapter 47 | Fire Bound | Switch / Needs Rebuild | **Needs Rebuild from `4c726ea`** (~48% cut + Round 2 continuity errors; see `ch47-revision-report.md`) |
@@ -18,7 +18,7 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 
 ## Reference Docs
 - `nsfw-revision-learnings.md` — Checklist & pitfalls learned across revisions.
-- `ch32-revision-report.md` — Remaining 1-line explicit fix (P133).
+- `ch32-revision-report.md` — Final verification archive for Chapter 32 (Verified Complete).
 - `ch36-revision-report.md` — Cross-chapter continuity lines referencing Chapter 32.
 - `ch47-revision-report.md` — Instructions to rebuild Round 1 from `4c726ea` and resolve Round 2 contradictions + anachronism.
 - `ch54-revision-report.md` — Instructions to rebuild from `4c726ea` and restore missing wedding-night scenes.
