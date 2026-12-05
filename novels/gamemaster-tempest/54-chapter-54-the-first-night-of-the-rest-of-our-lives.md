@@ -16,7 +16,7 @@ The heavy mahogany doors of the royal bedchamber remained shut, sealing out the 
 
 "I want to worship you." Jake whispered, his voice thick with devotion. "Every single inch. I want to know exactly how you taste when you're mine." Jake moved even closer, his eyes roaming over Zuko with an intensity that made the Fire Lord shiver.
 
-"Then start, Jake. Please." Zuko let out a shaky breath, a small puff of smoke escaping his lips. Jake leaned forward, pressing his lips to the base of Zuko's throat. He tasted salt and heat. He moved upward, kissing the line of Zuko's jaw, then the edge of the scar, treating the damaged skin with a reverence that brought tears to Zuko's eyes. Jake worked his way down, his tongue tracing the dip of Zuko's collarbone, swirling around the hollow of his throat. "Mmm, right there..." Zuko breathed, his voice a low vibration that Jake could feel against his own lips. Jake didn't just kiss; he inhaled Zuko, the scent of smoke and cinnamon filling his lungs. He began to nip at the sensitive skin of Zuko's neck, creating small, blooming marks of ownership. With every bite, a sharp crack of static electricity leapt from Jake's cheek to Zuko's skin, a tiny jolt that made Zuko's shoulders hitch.
+"Then start, Jake. Please." Zuko let out a shaky breath, a small puff of smoke escaping his lips. Jake rose onto his tiptoes, cupping the side of Zuko's face to tilt the taller man down slightly as he pressed his lips to the base of Zuko's throat. He tasted salt and heat. He moved upward, kissing the line of Zuko's jaw, then the edge of the scar, treating the damaged skin with a reverence that brought tears to Zuko's eyes. Jake worked his way down, his tongue tracing the dip of Zuko's collarbone, swirling around the hollow of his throat. "Mmm, right there..." Zuko breathed, his voice a low vibration that Jake could feel against his own lips. Jake didn't just kiss; he inhaled Zuko, the scent of smoke and cinnamon filling his lungs. He began to nip at the sensitive skin of Zuko's neck, creating small, blooming marks of ownership. With every bite, a sharp crack of static electricity leapt from Jake's cheek to Zuko's skin, a tiny jolt that made Zuko's shoulders hitch.
 
 "Ah! You're... you're shocking me..." Zuko gasped, though he leaned further into the touch, his head lolling back.
 
@@ -62,7 +62,7 @@ Jake increased the pace, using his hand to stroke the base of the shaft while hi
 
 "You... you absolute sadist." He panted, though his hips were still twitching, begging for the return of Jake's mouth. "Get back here. Now."
 
-Jake didn't return to the cock. Instead, he stood back up as he placed his palms against Zuko's chest and gave a firm, sudden shove. Zuko, weakened by pleasure and shock, fell back onto the massive bed with a heavy thump, the silk sheets billowing around him like a crimson sea. Before Zuko could recover or protest, Jake climbed over him, straddling his hips. The weight of Jake's body pinning him down caused Zuko to let out a long, shuddering sigh, his legs instinctively curling around Jake's waist to pull him closer.
+Jake didn't return to the cock. Instead, he stood back up, placed his palms against Zuko's chest, and guided the already weak-kneed, trembling Fire Lord backward onto the massive bed with a heavy thump, the silk sheets billowing around him like a crimson sea. Before Zuko could recover or protest, Jake climbed over him, straddling his hips. The warm press of Jake's slender body pinning him down caused Zuko to let out a long, shuddering sigh, his legs instinctively curling around Jake's waist to pull him closer.
 
 The static electricity in the room was now a living thing, a shimmering dome of blue energy that made the air hum with a low, vibrating thrum. Every time Jake shifted, small sparks jumped between their skin, clicking like a thousand tiny needles. Jake leaned down, his face inches from Zuko's. He didn't go for the lips; instead, he turned his attention to the scar over Zuko's left eye. With a tenderness that bordered on religious, Jake traced the edge of the burn with his thumb. He felt the difference in texture, the slightly thickened, glossy skin compared to the softness of the rest of Zuko's face.
 
@@ -168,13 +168,13 @@ They lay there in the cooling room, the Fire Lord and his Consort, two halves of
 
 "For the rest of our lives..." He breathed, the words sounding like a sacred vow. "I get to wake up next to you. I get to come home to you. Forever."
 
-"Forever." Jake echoed. He felt a tiny, residual spark of electricity dance across his fingertips, a gentle hum of affection that made Zuko shiver. "I'm not going anywhere, Zuko. Through every political crisis, every council meeting, every storm... I'm right here." Zuko closed his eyes, a look of profound peace settling over his features. He nuzzled closer, his nose brushing against Jake's collarbone.
+"Forever." Jake echoed. He felt a tiny, residual spark of electricity dance across his fingertips, a gentle hum of affection that made Zuko shiver. "I'm not going anywhere, Zuko. Through every political crisis, every council meeting, every storm... I'm right here." Zuko closed his eyes, a look of profound peace settling over his features. He nuzzled closer from behind, his nose brushing against the warm curve of Jake's shoulder and neck.
 
 "I love you so much. More than I know how to say."
 
 "I know." Jake whispered, his own eyes fluttering shut. "I can feel it."
 
-They lay there in the cooling dimness of the royal bedchamber, the scent of ozone and cinnamon lingering around them like a blanket. The adrenaline had finally faded, replaced by a heavy, warm exhaustion that pulled at their limbs. The tension of the day, the ceremony, the crowds, the expectations. had been burned away, leaving behind only the raw, honest truth of their bond.
+They lay there in the cooling dimness of the royal bedchamber, the scent of ozone and cinnamon lingering around them like a blanket. The adrenaline had finally faded, replaced by a heavy, warm exhaustion that pulled at their limbs. The tension of the day—the ceremony, the crowds, the expectations—had been burned away, leaving behind only the raw, honest truth of their bond.
 
 Slowly, their conversation drifted into soft, incoherent murmurs, the *"I love yous"* becoming shorter and breathier as sleep began to claim them. Zuko's breathing became deep and steady, his broader body curled protectively around Jake's smaller frame. Zuko rested his chin atop Jake's dark hair, his heart full and his mind finally quiet.
 
