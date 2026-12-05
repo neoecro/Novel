@@ -3,7 +3,7 @@
 **Target File:** `novels/gamemaster-tempest/36-chapter-36-something-else-to-focus-on.md`  
 **Baseline Original Commit:** `4c726ea` (152 paragraphs / ~6,615 words)  
 **Current Revision:** 152 paragraphs / 6680 words (`840e3fb`)  
-**Status:** **Verified Complete** (0 open items remaining)
+**Status:** **Member-Size Polish Queued** (Core switch/continuity verified `840e3fb`; minor anatomical-size contrast polish queued below)
 
 ---
 
@@ -21,6 +21,9 @@
 
 ---
 
-## Remaining Open Items
+## Remaining Open Item — Member-Size Contrast Polish (In-Place Edit Only)
 
-- **None.** All role, spatial, height-difference, formatting, and Chapter 32 continuity items in Chapter 36 are verified complete.
+Preserve all 152 paragraphs and existing dialogue/continuity from `HEAD`; make **only** targeted surgical refinements to reflect Jake's smaller/cuter proportions vs. Zuko's larger/thicker member:
+- **`P56`, `P58`, `P97`:** Emphasize Zuko's larger, calloused hand easily enclosing Jake's smaller, cuter, flushed length beneath/above the water.
+- **`P65` (and optional brief comparison/tease around `P65–P66`):** When Zuko takes himself in hand between Jake's knees, contrast Zuko's noticeably larger, thicker, heavier cock with Jake's smaller frame/proportions (optionally adding a brief, breathless comparison or teasing remark from Jake or Zuko that fits the scene's tender/intense tone without changing paragraph count or plot).
+- **`P91`:** Replace `"where it hung heavy beneath him"` (which reads slightly oversized for Jake) with phrasing suited to Jake's smaller, flushed, leaking cock (and Zuko's big palm easily cupping/wrapping around it).

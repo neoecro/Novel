@@ -2,14 +2,14 @@
 
 This tracker catalogs all explicit/NSFW scenes across the novel so they can be reviewed and updated separately.
 
-**Target Role Priority:** Prioritize **Jake** in a **bottom** role (dominant/guiding bottom acceptable; occasional top/switch moments may be retained if narratively important).
+**Target Role & Size Priority:** Prioritize **Jake** in a **bottom** role (dominant/guiding bottom acceptable; occasional top/switch moments may be retained if narratively important), and maintain consistent body & anatomical proportions (**Zuko** taller, muscular, larger/thicker/heavier member vs. **Jake** shorter, petite, slender, smaller/cuter member, with natural teasing/comparison allowed).
 
 ## Summary Overview
 
 | Chapter | Title | Jake's Current Role | Status |
 | :--- | :--- | :--- | :--- |
 | Chapter 32 | Static Against Skin, Fire Against Flesh | Bottom / Guiding | **Verified Complete** (`cc97eb1` resolved P133; 0 open items) |
-| Chapter 36 | Something Else to Focus On | Bottom / Submissive | **Verified Complete** (`840e3fb` resolved P67–P69, P75–P77, P85; 0 open items) |
+| Chapter 36 | Something Else to Focus On | Bottom / Submissive | **Member-Size Polish Queued** (Core switch verified `840e3fb`; polish `P56`, `P58`, `P65`, `P91`, `P97` for size contrast; see `ch36-revision-report.md`) |
 | Chapter 44 | And Four's a Party | Bottom (primary) | **Verified Complete** (non-explicit typos & description polish applied) |
 | Chapter 47 | Fire Bound | Switch / Needs Rebuild | **Needs Rebuild from `4c726ea`** (~48% cut + Round 2 continuity errors; see `ch47-revision-report.md`) |
 | Chapter 54 | The First Night of the Rest of Our Lives | Bottom / Guiding | **Needs Rebuild from `4c726ea`** (~67% cut; see `ch54-revision-report.md`) |
