@@ -250,7 +250,7 @@ For a while, they simply sat there beneath the flowering tree, feet dangling in 
 
 "It's strange." Zuko let out a thoughtful hum.
 
-"What is?" Jake glanced down at him. The Fire Lord smiled faintly. "It's been three days." He didn't need to specify what he meant. Three days since the banquet. Three days since the confession. Three days since everything had changed. Or perhaps hadn't. Jake considered it for a moment before nodding slowly.
+"What is?" Jake glanced up at him. The Fire Lord smiled faintly. "It's been three days." He didn't need to specify what he meant. Three days since the banquet. Three days since the confession. Three days since everything had changed. Or perhaps hadn't. Jake considered it for a moment before nodding slowly.
 
 "I know what you mean." He stared out across the garden. "I thought things would feel different." A small laugh escaped him. "A lot different."
 
@@ -384,4 +384,4 @@ As Jake watched the sunlight glimmer across the surface of the fountain, he foun
 
 And as Jake sat there with Zuko leaning against him and the afternoon slowly slipping away around them, he couldn't imagine wanting anything more. For all the chaos that surrounded their lives, for all the dangers and responsibilities still waiting for them, this felt perfect.
 
-And as he looked down at the Fire Lord resting comfortably beside him, Jake found himself certain of one thing: no matter how many dates followed, he'd always remember their first one.
+And as he tilted his head to look at the Fire Lord resting comfortably beside him, Jake found himself certain of one thing: no matter how many dates followed, he'd always remember their first one.

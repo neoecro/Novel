@@ -346,7 +346,7 @@ His uncle had been effective. Brilliant even. But Jake knew very well that many 
 
 The two of them locked eyes for the briefest second. Just a moment. Just long enough. Understanding flashed immediately between them. And for a second, for the smallest second, Jake saw it. Saw the exact moment Zuko understood. Not confusion, not surprise, but recognition. Immediate and absolute. No hesitation. No questioning.
 
-Just *'**So, this is your plan'**.*
+Just *'So, this is your plan'.*
 
 And somehow, that struck Jake harder than expected. Because eight years ago, Zuko would've immediately looked suspicious. Would've blurted something. Would've made a face. Now he simply understood. Understood him without question. Zuko's expression didn't change. Not even slightly. But Jake still saw Zuko realise instantly that this wasn't praise. It was bait.
 

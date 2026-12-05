@@ -78,7 +78,7 @@ As Zuko began to fall forward, struggling to stay up due to the overwhelming sti
 
 They stripped each other of their trousers and undergarments with a frantic energy, clothes being discarded in a haphazard trail across the floor. When they were finally completely skin-to-skin, the contrast was striking. Zuko was tall, broad-shouldered and built with muscle, his skin golden and radiating a natural, simmering heat beneath the amber glow of the surrounding candles. Jake, by comparison, was short, petite and slender, his fair skin almost luminous against Zuko's darker gold. Jake felt the warmth emanating from the larger man, a constant, comforting glow that seemed to pull him in.
 
-Zuko lay back on the sheets, his chest rising and falling rapidly. He looked vulnerable, stripped of his titles and his armour, his golden eyes searching Jake's face with a mixture of love and raw desire.
+With a quiet laugh against Zuko's mouth, Jake shifted smoothly, urging the pliant, breathless Fire Lord over onto his back across the pillows before climbing over him. Zuko lay back on the sheets, his chest rising and falling rapidly. He looked vulnerable, stripped of his titles and his armour, his golden eyes searching Jake's face with a mixture of love and raw desire.
 
 "I've wanted this for so long." Zuko whispered, his voice trembling. "Even before I found you again. I used to dream about..."
 
@@ -264,7 +264,7 @@ When he finally returned, Zuko was still sitting on the edge of the bed, watchin
 
 "Forgive me for wanting to take care of the man I love." Jake replied, rolling his eyes with a smug smile. "Unless, of course, you wanted to spend the night covered and filled with dry cum?" He asked mockingly, and Zuko groaned again as Jake climbed back onto the bed.
 
-"Shut up. Just... stay here. Don't move for at least three days." Zuko sighed, leaning back against the new, clean covers. Jake immediately settled beside him and, without hesitation, wrapped an arm around his waist before pulling him closer. Zuko let himself be dragged across the mattress with absolutely no resistance whatsoever.
+"Shut up. Just... stay here. Don't move for at least three days." Zuko sighed, leaning back against the new, clean covers. Jake immediately settled beside him and, without hesitation, wrapped an arm around his waist before pulling him closer. Zuko let himself be tugged closer across the mattress with absolutely no resistance whatsoever.
 
 "I think I can manage that." Jake replied, closing his eyes and laying his head on Zuko's chest as he listened to the steady, rhythmic beat of Zuko's heart. For the first time that night, there were no confessions left to make. No investigations to discuss. No nobles to complain about. No terrorists to hunt.
 

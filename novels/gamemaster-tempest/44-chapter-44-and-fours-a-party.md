@@ -120,7 +120,7 @@ Zuko let out a muffled, high-pitched scream into Jake's mouth.
 
 "Mmmph!" His body stiffened in shock. Suki didn't stop. She pushed a second finger in, stretching him open with a firm, rotating motion. The sensation of being opened while simultaneously tasting Jake sent Zuko into a sensory spiral.
 
-"There we go." Suki whispered, her voice drumming against his ear. "Now you'll be just as wide and welcoming as your boyfriend. Do you feel that, Zuko? Do you feel how loose you are? You're just as desperate for this as he is." Zuko could only moan, a series of broken, whimpering sounds
+"There we go." Suki whispered, her voice drumming against his ear. "Now you'll be just as wide and welcoming as your boyfriend. Do you feel that, Zuko? Do you feel how loose you are? You're just as desperate for this as he is." Zuko could only moan, a series of broken, whimpering sounds.
 
 "Ah... Nngh... please..." He whimpered as he clung to Jake, the double sensation of the kiss and the fingering driving him to the brink of madness.
 

@@ -220,7 +220,7 @@ They stayed like that, joined and breathing, while the steam continued its etern
 
 "Or Sokka could find us, and we'd have to deal with that insufferable level of teasing."
 
-"It'd be worth it." Zuko argued, though there was no real bite in it. Jake turned in Zuko's arms, facing him finally, seeing the exhaustion in his eyes that matched Jake's own, the cost of maintaining authority through endless demands. With a tired sigh, Jake raised a hand to cup Zuko's scarred cheek.
+"It'd be worth it." Zuko argued, though there was no real bite in it. Jake turned in Zuko's arms, facing him finally, seeing the exhaustion in his eyes that matched Jake's own, the cost of maintaining authority through endless demands. With a tired sigh, Jake tilted his face up slightly and raised a hand to cup Zuko's scarred cheek.
 
 "The trade agreement-"
 
@@ -244,13 +244,13 @@ They settled with Zuko's back against the chair, Jake curled against his chest, 
 
 "Good. We match."
 
-Jake closed his eyes, trusting Zuko to maintain awareness of their surroundings, to protect the vulnerability of rest. He felt the warmth of the water, the firmness of the stone, the steady rise and fall of Zuko's chest beneath his cheek. He felt, for the first time in hours, completely present in his own body, unburdened by projection or prediction.
+Jake closed his eyes, trusting Zuko to maintain awareness of their surroundings, to protect the vulnerability of rest. He felt the lingering warmth of the mineral water on his cooling skin, the solid frame of Zuko's body beneath him, and the steady rise and fall of Zuko's chest under his cheek. He felt, for the first time in hours, completely present in his own body, unburdened by projection or prediction.
 
 "Zuko."
 
 "Hmm?"
 
-"Thank you. For..." He gestured vaguely, a movement that disturbed the water between them. "For knowing what I needed. For not letting me refuse it."
+"Thank you. For..." He gestured vaguely, his fingers brushing lightly against Zuko's chest. "For knowing what I needed. For not letting me refuse it."
 
 "I learned from the best." Zuko's arm tightened around him. "You taught me, over and over. How to stop. How to be here instead of there." His voice softened further, approaching sleep's edge. "Only fair I return the lesson."
 
@@ -276,7 +276,7 @@ When morning came, it came with bright light beating down from the open skies, w
 
 "I'll tell you."
 
-They lay in the warming water as the sun climbed higher, as the steam thinned and the world began to demand attention. Eventually they would rise, would dress, would face Ming-Li and the council and the infinite complications of governance. Eventually Jake would calculate again, would optimise, would build structures in his mind that allowed the Fire Nation to function.
+They lingered together beside the warming spring as the sun climbed higher, as the steam thinned and the world began to demand attention. Eventually they would rise, would dress, would face Ming-Li and the council and the infinite complications of governance. Eventually Jake would calculate again, would optimise, would build structures in his mind that allowed the Fire Nation to function.
 
 But not yet. For this hour, this morning, he remained here; body present, mind quiet, held in the arms of the boy who had become his lover, his partner, his home.
 
