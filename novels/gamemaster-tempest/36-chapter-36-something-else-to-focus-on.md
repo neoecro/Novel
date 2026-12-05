@@ -130,11 +130,11 @@ Zuko understood. Jake saw it in the softening around his eye, the way his scar p
 
 "You want this inside you." It wasn't a question; yet Jake nodded anyway, the confirmation necessary for his own clarity, the explicit agreement that would let him stop monitoring, stop preparing responses to hypothetical challenges. The consent to utterly undo him right here in the private royal spring.
 
-"Have you wanted to... since last time?"
+"Have you wanted this... since last time? To take control completely?"
 
-"Yes." Zuko replied, his free hand finding Jake's face, thumb pressing to his lips to stop the words. "I've wanted to do this since you made me see stars that night. I want to give you every last bit of what you gave me. Tell me you want it-"
+"Yes." Zuko replied, his free hand finding Jake's face, thumb pressing to his lips to stop the words. "I've wanted to do this since that night—since you guided me through it and made me see stars. I want to take every last bit of that control from you. Tell me you want it-"
 
-"I want it." There wasn't a second of hesitation in his response. If anything, the words came easier with Zuko's thumb still against his mouth, the physical contact grounding the confession. "I want you inside me. I thought about it when I... when I did it to you. Thought about your weight, your heat, the way you'd-"
+"I want it." There wasn't a second of hesitation in his response. If anything, the words came easier with Zuko's thumb still against his mouth, the physical contact grounding the confession. "I want you inside me. I thought about it that night—when I was the one setting the pace. Thought about your weight, your heat, the way you'd take me if I let go of control completely-"
 
 Zuko cut him off as he kissed him again, harder this time, the hand on his own cock moving faster as if the words had accelerated something in him. Jake felt the tension in Zuko's body where it pressed against his inner thighs, the control he maintained, the effort of restraint.
 
@@ -146,11 +146,11 @@ Jake turned, positioned himself as directed, felt the vulnerability of the postu
 
 The words alone sent heat through Jake's body, made him tighten instinctively, made him want. He watched the steam rise before him, the way it caught light and became visible, became golden, became the only thing in his vision as Zuko's hand left his back and found his entrance.
 
-The first touch was pressure, testing, Zuko's finger circling with patience that Jake hadn't expected from the tension in his voice. Then intrusion; one finger sliding in with the assistance of water and whatever preparation Zuko had made, the breach feeling larger than it was, more significant, a threshold crossed.
+The first touch was pressure, testing, Zuko's finger circling with patience that Jake hadn't expected from the tension in his voice. Then intrusion; one finger sliding in with the assistance of water and whatever preparation Zuko had made, the breach feeling larger than it was, more significant—a threshold of total surrender crossed.
 
-"You're tight." Zuko's voice came from behind, slightly breathless, the control cracking. "But not as much as I expected. Have you been-"
+"You're tight." Zuko's voice came from behind, slightly breathless, the control cracking. "Wait. You're already ready. Have you been—"
 
-"Yes." Jake pressed back against the finger, seeking more, seeking the fullness that would crowd out thought. "Part of me had an idea you wanted this. I wanted to be ready. Wanted to be able to take you without... without needing you to stop, to wait-"
+"Yes." Jake pressed back against the finger, seeking more, seeking the fullness that would crowd out thought. "Part of me had an idea you wanted this. I wanted to be ready. Wanted to be able to take you without... without needing you to slow down or take it easy like our first time—"
 
 Zuko added a second finger, the stretch sudden enough that Jake gasped, his hands tightening on the stone ledge. The burn was real, present, demanding his full attention in a way that made him grateful. This was what Zuko had promised: a sensation that occupied all available space, that left no room for strategy.
 
@@ -166,7 +166,7 @@ The fingers withdrew, and Jake felt the loss like pain, like emptiness, but only
 
 Jake breathed out. Zuko pushed forward, the head of his cock breaching the ring of muscle with resistance that yielded gradually, so gradually that Jake felt every millimetre of progress, every adjustment his body made to accommodate. The burn intensified, became central, became his entire consciousness as Zuko continued to press forward, not rushing despite the tension Jake could feel in his grip, the way his fingers dug into Jake's hips with force that would leave marks. Jake felt his eyes squeeze shut as he tried to steady his breathing with rapid breaths, attempting to steady himself and get used to the feeling.
 
-"More..." Jake heard himself say, and Zuko gave him more, sliding deeper until Jake felt the press of Zuko's hips against his ass, the complete penetration that he'd imagined so often and that reality was now overwriting, replacing fantasy with the specific reality of Zuko's thickness, his angle, the way he filled Jake completely and then shifted slightly, adjusting, seeking.
+"More..." Jake heard himself say, and Zuko gave him more, sliding deeper until Jake felt the press of Zuko's hips against his ass, the overwhelming fullness he'd craved without the careful pacing of their first night—no guidance, no control, only the raw reality of Zuko's thickness, his angle, the way he claimed Jake completely and then shifted slightly, adjusting, seeking.
 
 "Here?" Zuko pulled back, thrust forward, and the angle sent shock through Jake's system, pleasure sharp enough to cut off breath.
 
