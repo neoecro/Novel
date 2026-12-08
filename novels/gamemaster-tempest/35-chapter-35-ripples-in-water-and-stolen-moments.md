@@ -108,7 +108,29 @@ The audience chamber robes they wore every day were practical, formal, and deepl
 
 "Taking off the robes?"
 
-"Surviving the meeting." Jake corrected, earning a laugh from Zuko before the Fire Lord disappeared into the adjoining room in search of supplies while Jake located a serving tray large enough to carry everything.
+"Surviving the meeting." Jake corrected, earning a laugh from Zuko.
+
+The laugh faded into something warmer. Zuko stepped closer, crowding Jake's shorter frame back against the locked door with easy, deliberate height. Jake tilted his chin up, rising onto his toes as Zuko bent down to meet him. Their mouths met in a kiss that started playful and quickly turned hungry—a stolen pocket of quiet after hours of council formality.
+
+"Finally," Jake murmured against his lips, fingers sliding into the front of Zuko's under-tunic. "I thought they'd never stop talking."
+
+"Mm." Zuko's broader hands settled at Jake's waist, then lower, mapping the slender line of his hips through the thin fabric. "You were very patient." A soft crackle of static leapt from Jake's fingertips to Zuko's collarbone, drawing a sharp inhale. Zuko answered by pressing closer, the solid heat of his body pinning Jake gently to the wood.
+
+Jake's smaller, already-flushed cock strained against his undergarments. Zuko noticed—of course he noticed—and a low, amused sound rumbled in his chest as his larger palm slipped beneath the waistband and easily enclosed him. The contrast made Jake's breath stutter: Zuko's calloused hand wrapping fully around his slender length with room to spare, thumb sweeping over the sensitive head in slow, deliberate strokes.
+
+"Unfair," Jake managed, even as his hips pushed into the touch. He returned the favour without hesitation, tugging Zuko's under-tunic aside and wrapping his fingers around the Fire Lord's noticeably thicker, heavier cock. The size difference was impossible to ignore up close. Jake gave an experimental stroke and felt Zuko's forehead drop to his shoulder.
+
+They stayed like that—kissing, breathing hard, hands working each other in the narrow space between door and body. When Jake sank to his knees, Zuko's hand threaded carefully through dark hair, guiding without force. Jake took him as deep as he comfortably could, tongue working along the underside while one hand stroked what his mouth couldn't reach. Zuko's other hand stayed busy too, leaning down enough to keep stroking Jake's smaller cock in time, the angle awkward and intimate and perfect.
+
+It didn't last long. The relief of privacy, the leftover adrenaline from sneaking past half the palace, and the simple fact of finally touching each other pushed them both over the edge in short order. Zuko came with a stifled groan, hips stuttering; Jake followed moments later across Zuko's fingers and the inside of his own under-tunic, a soft, broken sound muffled against Zuko's thigh.
+
+For a few heartbeats they simply stayed there, catching their breath. Then Jake started laughing—quiet, helpless, forehead still pressed to Zuko's hip.
+
+"We are ridiculous," he said.
+
+"Completely," Zuko agreed, hauling him gently back to his feet and stealing one more kiss. They cleaned up with a discarded cloth from the cabinet, straightened their light under-tunics, and tried to look like two people who had definitely not just stolen a breathless interlude against the door of the Fire Lord's chambers.
+
+Then the Fire Lord disappeared into the adjoining room in search of supplies while Jake located a serving tray large enough to carry everything.
 
 A few minutes later, Zuko returned carrying several small containers, a teapot, and enough snacks to feed far more than two people. Jake raised an eyebrow.
 

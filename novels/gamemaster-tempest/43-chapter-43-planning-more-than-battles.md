@@ -34,6 +34,32 @@ Zuko shook his head with a fond chuckle before lifting a hand to cup Jake's chee
 
 The words came effortlessly now. No hesitation. No fear. No uncertainty. Just truth. Jake's smile was so bright it almost hurt to look at, and before either of them could think about the reports waiting in the hidden compartment, the council, Long Feng, or the countless responsibilities that would inevitably drag them back into reality, they simply stayed there beneath the morning sunlight, holding each other as though the rest of the world could wait just a little while longer.
 
+Zuko's thumb kept tracing slow arcs along Jake's cheek. Neither of them moved to get up. The morning light spilled across the tangled sheets in warm gold, catching on the fair skin of Jake's shoulder where the loose underrobe had slipped.
+
+"Stay a little longer," Jake murmured, already knowing the answer.
+
+"I wasn't planning on going anywhere." Zuko shifted closer, bending to press a kiss to the corner of Jake's mouth, then lower—along his jaw, the side of his neck, the delicate line of his collarbone. Jake tilted his head back with a soft sound, fingers sliding into Zuko's dark hair.
+
+Zuko eased the underrobe open with unhurried care, baring Jake's slender chest to the sunlight. He took his time: open-mouthed kisses down the centre of Jake's sternum, a lingering press of lips over his heart, the scrape of teeth at a hipbone. Jake's smaller cock was already half-hard against his stomach by the time Zuko reached for the small vial of oil on the bedside table.
+
+"Is this all right?" Zuko asked quietly.
+
+"More than all right." Jake's voice was soft but certain. "I want you."
+
+Zuko warmed the oil between his palms, then settled between Jake's parted thighs. He prepared him slowly—one finger, then two—watching every shift of expression on Jake's face, every careful breath. When Jake's hips began to rock down to meet him, Zuko withdrew, slicked his own thicker, heavier cock, and guided himself to Jake's entrance.
+
+The first push was gentle and deep. Jake's breath caught; his hands found Zuko's shoulders and held on. Zuko sank in inch by inch until their hips were flush, the size of him filling Jake completely, and then he simply stayed there, forehead resting against Jake's, letting them both adjust to the closeness.
+
+"I've got you," Zuko whispered.
+
+"I know."
+
+They moved together lazily in the morning light. No urgency—just the slow roll of Zuko's hips, the warmth of his broader frame covering Jake's petite one, the quiet sounds of skin and breath. Zuko's larger hand slipped between them and wrapped easily around Jake's smaller, flushed cock, stroking in time with each unhurried thrust. Static flickered faintly at Jake's fingertips where they pressed against Zuko's back; a thin curl of steam rose from Zuko's skin in answer.
+
+When Jake came it was with a soft, broken sound, spilling over Zuko's fingers. The tight flutter of his body pulled Zuko over the edge moments later. Zuko buried his face in the curve of Jake's neck and spent himself deep inside him, hips stuttering through the last waves of it.
+
+They stayed joined for a long while afterward, trading slow kisses and quieter words, until the sunlight had shifted further across the floor and the day could no longer be entirely ignored.
+
 **~\*~**
 
 By late morning, the peaceful quiet of Zuko's chambers had long since given way to work once more. Jake's office had transformed into something between an archive and a battlefield. Every available surface was buried beneath stacks of documents rescued from Takumi's estate. The older papers, his uncle's original journals, battle plans, intelligence reports and coded correspondence, had been separated from Takumi's own notes and revisions, creating two untidy mountains across the room.
@@ -390,7 +416,7 @@ The comfortable silence lingered for another minute as nobody seemed particularl
 
 "Traitor." Zuko snapped, though there was no heat in it. Sokka waved dismissively.
 
- "Look, we all know Zuko's hot." Before anyone could stop him, he reached over and slowly ran a hand along Zuko's bicep with exaggerated admiration. "I mean..." He nodded approvingly. "I get it." Jake raised a single eyebrow as he watched the display unfold while Zuko swatted Sokka's hand away with an expression that suggested he'd rather face another council meeting.
+"Look, we all know Zuko's hot." Before anyone could stop him, he reached over and slowly ran a hand along Zuko's bicep with exaggerated admiration. "I mean..." He nodded approvingly. "I get it." Jake raised a single eyebrow as he watched the display unfold while Zuko swatted Sokka's hand away with an expression that suggested he'd rather face another council meeting.
 
 "Stop touching me."
 
