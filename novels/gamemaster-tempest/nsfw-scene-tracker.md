@@ -12,7 +12,11 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 | Chapter 36 | Something Else to Focus On | Bottom / Submissive | **Verified Complete** (`840e3fb` + `eef6efe` member-size contrast polish; 0 open items) |
 | Chapter 44 | And Four's a Party | Bottom (double-teamed) | **Verified Complete** (Pure-top Zuko & double-team on Jake applied in `62dceb5`; 0 open items) |
 | Chapter 47 | Fire Bound | Switch (Power-Bottom R1 / Frogtied Bottom R2) | **Verified Complete** (Rebuilt cleanly from `4c726ea` in `eef6efe`; 0 open items) |
+| Chapter 35 | Ripples in Water and Stolen Moments | Non-penetrative / Mutual (Added) | **Verified Complete** (`fce983b` + P62 spatial polish; 0 open items) |
+| Chapter 43 | Planning More Than Battles | Bottom / Tender (Added) | **Verified Complete** (`fce983b` + P25 directional polish; 0 open items) |
 | Chapter 54 | The First Night of the Rest of Our Lives | Bottom / Riding | **Verified Complete** (Rebuilt from `4c726ea` in `a026500`, polished in `a6a7650` & `62dceb5`; 0 open items) |
+| Chapter 55 | The Last Airbender | Bottom (Double-teamed by Zuko & Aang) | **Insertion Queued** (See `new-nsfw-scenes-plan.md` Scene 3) |
+| Chapter 56 | Fountain of Love | Bottom / Tender | **Insertion Queued** (See `new-nsfw-scenes-plan.md` Scene 4) |
 
 ---
 

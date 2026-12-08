@@ -44,6 +44,9 @@ This brief defines exact insertion anchors, continuity rules, tone, and role req
 - **Setup, Consent & Tone (Essential):**
   - **Katara's Explicit Knowledge & Blessing:** Include a brief, warm, grounded opening beat where **Katara** explicitly knows and happily gives her blessing beforehand (she and Aang are completely secure; Katara already knows about Jake and Zuko's playful openness from years past, teases Aang lovingly to stop overthinking and let Zuko and Jake spoil/ground him for a night, and gives Aang an affectionate kiss before turning in).
   - **Zuko & Jake Inviting Aang:** Start with quiet, heartfelt conversation among Aang, Zuko, and Jake over tea/wine—Zuko recognizing the heavy Avatar burden Aang still carries despite his joy, offering genuine closeness and release out of deep lifelong trust. Keep the emotional tone **warm, unhurried, deeply trusting, and sensual** (NOT Sokka-style comedy; do **NOT** include Sokka!).
+  - **Why Zuko Asks Only Aang (and NOT Sokka & Suki):** Address this explicitly in 2–3 natural lines during the conversation so readers don't wonder why Sokka and Suki aren't included like in Ch 44:
+    1. **Family boundary:** Sokka is Katara's older brother (and already established in Ch 43 that mixing his sister's partner/relationship with his bedroom fun is off-limits)—none of them want Sokka anywhere near a bedroom scene involving Aang.
+    2. **Different tone & Aang's comfort:** Ch 44 with Sokka and Suki was loud, playful, and competitive; tonight is specifically about Zuko inviting his closest friend out of deep trust so Aang can finally let go without jokes or an audience (and Sokka/Suki have already turned in elsewhere for the night).
 - **Choreography (Strict Pure-Top Zuko & Pure-Top Aang; Double-Teaming Jake):**
   - **Roles:** Both **Zuko** and **Aang** are **strictly tops** (neither is ever penetrated). **Jake** bottoms, double-teamed cleanly by both.
   - **Progression:**

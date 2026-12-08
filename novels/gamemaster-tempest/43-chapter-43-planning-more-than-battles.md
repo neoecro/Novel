@@ -46,7 +46,7 @@ Zuko eased the underrobe open with unhurried care, baring Jake's slender chest t
 
 "More than all right." Jake's voice was soft but certain. "I want you."
 
-Zuko warmed the oil between his palms, then settled between Jake's parted thighs. He prepared him slowly—one finger, then two—watching every shift of expression on Jake's face, every careful breath. When Jake's hips began to rock down to meet him, Zuko withdrew, slicked his own thicker, heavier cock, and guided himself to Jake's entrance.
+Zuko warmed the oil between his palms, then settled between Jake's parted thighs. He prepared him slowly—one finger, then two—watching every shift of expression on Jake's face, every careful breath. When Jake's hips began to rock up to meet him, Zuko withdrew, slicked his own thicker, heavier cock, and guided himself to Jake's entrance.
 
 The first push was gentle and deep. Jake's breath caught; his hands found Zuko's shoulders and held on. Zuko sank in inch by inch until their hips were flush, the size of him filling Jake completely, and then he simply stayed there, forehead resting against Jake's, letting them both adjust to the closeness.
 
