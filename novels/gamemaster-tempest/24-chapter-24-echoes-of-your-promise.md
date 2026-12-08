@@ -428,7 +428,7 @@ To this.
 
 To Zuko sitting in front of him, looking like he'd spent two weeks carrying a weight he couldn't understand.
 
-*'It's your fault. It's your fault. It's your fault.* *It's your fault. It's youR FAULT! IT'S YOUR FAULT! IT'S YOUR FAULT! IT'S. YOUR. FAULT."*
+*'It's your fault. It's your fault. It's your fault. It's your fault. It's YOUR FAULT! IT'S YOUR FAULT! IT'S YOUR FAULT! IT'S. YOUR. FAULT.'*
 
 The overwhelming guilt finally crushed whatever was left of his defences. And that was the moment the first apology escaped him. A shaky breath forced its way past his lips. The sound seemed unnaturally loud in the silence. Then another. The strategist lowered his gaze briefly. Opened his mouth. Closed it. Tried again.
 

@@ -208,7 +208,7 @@ Kiyi, who had apparently decided that Jake was now the most interesting person a
 
 "What do you actually do all day?" Jake smiled slightly at her curiosity and leaned back in his chair.
 
-"I'm Zuko's Chief Strategist. Which means the most important part of my job is beating him at Pai Sho." An irritated expression crossed Zuko's face while he grumbled something unintelligible into his food. before turning to Jake
+"I'm Zuko's Chief Strategist. Which means the most important part of my job is beating him at Pai Sho." An irritated expression crossed Zuko's face while he grumbled something unintelligible into his food before turning to Jake.
 
 "*That's* your explanation?"
 
