@@ -10,7 +10,7 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 | :--- | :--- | :--- | :--- |
 | Chapter 32 | Static Against Skin, Fire Against Flesh | Bottom / Guiding | **Verified Complete** (`cc97eb1` resolved P133; 0 open items) |
 | Chapter 36 | Something Else to Focus On | Bottom / Submissive | **Verified Complete** (`840e3fb` + `eef6efe` member-size contrast polish; 0 open items) |
-| Chapter 44 | And Four's a Party | Bottom (primary) | **Verified Complete** (non-explicit typos & description polish applied) |
+| Chapter 44 | And Four's a Party | Bottom (double-teamed) | **Pure-Top Zuko & Double-Team Edit Queued** (Remove Zuko bottoming in `P59–P63`, `P80–P88`; double-team Jake instead; see `ch44-revision-report.md`) |
 | Chapter 47 | Fire Bound | Switch (Power-Bottom R1 / Frogtied Bottom R2) | **Verified Complete** (Rebuilt cleanly from `4c726ea` in `eef6efe`; 0 open items) |
 | Chapter 54 | The First Night of the Rest of Our Lives | Bottom / Riding | **2 Surgical Fixes Remaining** (91p restored in `a026500` + non-explicit polish; fix `P48–P49` & `P60–P62` per `ch54-revision-report.md`) |
 
