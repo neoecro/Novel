@@ -22,3 +22,5 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 - `ch36-revision-report.md` — Final verification archive for Chapter 36 (Verified Complete).
 - `ch47-revision-report.md` — Instructions to rebuild Round 1 from `4c726ea` and resolve Round 2 contradictions + anachronism.
 - `ch54-revision-report.md` — Instructions to rebuild from `4c726ea` and restore missing wedding-night scenes.
+
+- `new-nsfw-scenes-plan.md` — Expansion plan & exact anchors for adding 4 new selective NSFW scenes (`Ch 35`, `Ch 43`, `Ch 55`, `Ch 56`).
