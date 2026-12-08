@@ -92,9 +92,9 @@ Jake looked down at Zuko's desperate expression, a small, knowing smile playing 
 
 "Wait..." Zuko gasped, his hips jerking upward, trying to find Jake again. "Why are you... just do it. Please."
 
-"Patience, my dear Fire Lord." Jake whispered, his voice a low, dangerous hum. "We have the rest of our lives for rushing. Tonight, I want to savour every single second of you." Jake guided Zuko's legs upward, draping them over his own shoulders. The position left Zuko completely open, his vulnerability laid bare in the amber light of the dancing candles. Jake leaned forward, his eyes roaming over the tight, puckered entrance of Zuko's hole. He pressed his oiled palm against the heat of Zuko's buttocks, the skin sliding under his touch with a wet shlick.
+"Patience, my dear Fire Lord." Jake whispered, his voice a low, dangerous hum. "We have the rest of our lives for rushing. Tonight, I want to savour every single second of you." Jake settled back astride Zuko's thighs, the amber light of the dancing candles gilding both of them. He leaned forward and slid his already-oiled palms teasingly down Zuko's chest, over the heat of his hips and upper thighs, the skin sliding under his touch with a wet shlick.
 
-"Nnngh... Jake... please..." Zuko let out a strangled sound, his head thrashing against the pillows. Jake didn't rush. He reached for the oil on the low table, poured a generous amount into his palm, and slicked his fingers thoroughly. Then, still straddling Zuko's thighs so his husband had a perfect view, Jake reached behind himself.
+"Nnngh... Jake... please..." Zuko let out a strangled sound, his head thrashing against the pillows. Jake didn't rush. Still straddling Zuko's thighs so his husband had a perfect view, Jake reached behind himself with his already-oiled fingers.
 
 "Not yet." Jake murmured. He pressed one oiled finger into his own entrance, exhaling slowly as he worked himself open. A second finger joined the first. All the while he kept his eyes locked on Zuko's face, letting a teasing spark snap against the Fire Lord's chest whenever Zuko's sounds grew too desperate.
 
@@ -112,11 +112,11 @@ Jake looked down at Zuko's desperate expression, a small, knowing smile playing 
 
 Jake didn't make him wait any longer. He positioned himself over Zuko's hips, aligned the blunt head of his husband's larger cock with his prepared entrance, and sank down in one smooth, determined motion. The stretch was intense, the sheer size filling him completely. He took a deep breath as their hips met flush, the sensation of being so thoroughly claimed drawing a broken sound from both of them.
 
-"Oh gods... you're... you're..." Zuko whimpered, his voice a ragged whisper as Jake's tight heat enveloped him. "Yes! There! Right there! Please! More!" Jake didn't answer with words. He clamped his hands firmly onto Zuko's chest for balance and began to move, rising and sinking in a steady, commanding rhythm.
+"Oh gods... you're... you're..." Zuko whimpered, his voice a ragged whisper as Jake's tight heat enveloped him. "Yes! There! Right there! Please! More!" Jake didn't answer with words. He clamped his hands firmly onto Zuko's chest for balance and began to move, rising and sinking in a steady, commanding rhythm. Between them, Jake's smaller, flushed cock bobbed against Zuko's broader abdomen with every downward roll, a vivid reminder of the contrast in their proportions.
 
 "Nnnngh! Yes! Right there!" Zuko cried out, his head thrashing from side to side. But Jake wasn't just focused on the friction. Even as he rode Zuko, he continued his worship. He shifted his upper body, leaning down to trail spark-laced kisses across Zuko's chest and the Agni Kai scars on his abdomen.
 
-"You're so beautiful." Jake groaned, his voice guttural. He trailed a path of wet, hot kisses further down, moving toward Zuko's hipbones and the sensitive skin of his inner thighs—all naturally within reach from where he sat astride him. He nipped at the skin, a sharp snap of blue electricity jumping from his lips to Zuko's flesh.
+"You're so beautiful." Jake groaned, his voice guttural. He trailed a path of wet, hot kisses further down, moving across Zuko's hipbones. He nipped at the skin, a sharp snap of blue electricity jumping from his lips to Zuko's flesh.
 
 "Ah! Jake!" Zuko screamed, his back arching violently. A massive plume of steam erupted from his skin, swirling around them in a thick, humid cloud. The candles in the room weren't just dancing now; they were roaring, the flames stretching toward the ceiling in synchronised pulses.
 
