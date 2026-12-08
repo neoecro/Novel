@@ -1828,6 +1828,47 @@ The world still had countless stories left to tell, but for the first time in a 
 
 **~\*~**
 
+That night, back at the Royal Palace, the celebration had finally quieted. Most of their friends had turned in after a long day of wonder and wine. In a side corridor outside the guest wing, Katara caught Aang's wrist before he could overthink his way out of the invitation Jake and Zuko had quietly extended.
+
+"Hey." She rose onto her toes and kissed him, soft and sure. "Stop inventing reasons to say no. Zuko and Jake have been good to you for half our lives. They trust you. I trust them. And I already know how open they can be when it matters." A small, knowing smile. "Go. Let them take care of you for a night. I've got the kids and the quiet. You deserve to put the Avatar down for a few hours."
+
+Aang's ears went pink, but he nodded, squeezing her hands. "You're sure?"
+
+"I'm sure. And if Sokka asks in the morning, tell him you were meditating. He does not need details involving you in anyone's bed—especially not when I'm also in the picture. Family boundaries exist for a reason." She kissed him once more. "Have fun. Come back to me in the morning."
+
+Aang found Zuko and Jake in the private sitting room adjoining the royal chambers, a low table set with tea that had gone mostly untouched. The Fire Lord looked tired in the way only old friends recognised—joy layered over the permanent weight of a crown. Jake sat close at his side, smaller frame curled comfortably against Zuko's larger one.
+
+"You came," Zuko said simply.
+
+"Katara... encouraged me." Aang managed a smile. "She also made it very clear this stays between us. Sokka's her brother. None of us want that particular overlap."
+
+"Agreed," Jake said, warm and practical. "Tonight isn't Ch 44 energy anyway. No audience. No competition. Just us."
+
+Zuko poured a fresh cup and pushed it toward Aang. "You've been carrying the whole world again. Even today—especially today. I know what that weight does. Jake and I... we wanted to offer something quieter. Closeness. Release. Only if you want it."
+
+Aang looked between them—the scarred face of the man who had once been his enemy and become his brother, and the dark-haired strategist who had somehow become family too. The trust was old and solid. "I want it," he said quietly.
+
+They moved to the bedchamber without hurry. Candles, warm oil, the door locked. Clothes came off in stages between soft conversation and slower kisses. Jake ended up between them by mutual gravity—petite and fair against Zuko's broader golden frame and Aang's lean, tattooed one. Zuko's larger hand stroked Jake's smaller, flushed cock while Aang mapped the lines of Jake's chest with careful fingers, airbending a soft current that made goosebumps rise.
+
+When they were ready, Zuko took his time preparing Jake with oiled fingers, checking in with quiet questions until Jake was open, slick, and openly asking for more. Aang knelt near the head of the bed. Jake settled on his hands and knees between them: Zuko behind, guiding his thick, heavy cock into Jake's stretched entrance with patient pressure until he was fully seated; Aang in front, offering himself so Jake could take him into his mouth. The double sensation pulled a muffled sound from Jake—static flickering weakly along his arms as Zuko began to move and Aang matched the rhythm with careful thrusts.
+
+They kept the pace unhurried at first, checking in, adjusting angles. Jake's smaller body took them both, overwhelmed in the best way, Zuko's heat filling him while Aang's steady presence occupied his mouth. Steam rose faintly from Zuko's shoulders; a soft breeze stirred the canopy from Aang's controlled breathing.
+
+After a stretch of that, Jake pulled off Aang with a gasp. "Both of you—same time. I want it. Please."
+
+Zuko went still, hand stroking Jake's side. "You're sure? We go slow."
+
+"I'm sure."
+
+They rearranged carefully in clear space: Zuko lying back against the pillows, Jake straddling him and sinking down onto his thick cock until he was fully seated, then leaning forward onto Zuko's chest. Aang knelt behind, adding more oil, pressing close. With Jake breathing through it and both men moving in millimetre increments, Aang eased in alongside Zuko. The stretch was intense; Jake's fingers dug into Zuko's shoulders, static crackling, but he nodded through it until both were fully inside him.
+
+They moved together in shallow, synchronised rolls—Zuko's broader frame solid beneath Jake, Aang braced behind, both careful of the smaller body between them. Zuko's large palm wrapped around Jake's slender cock and stroked in time. When the climax came it was quiet and devastating: Zuko first, spilling deep with a broken sound against Jake's mouth; Aang following with a shudder; Jake last, coming across Zuko's stomach in pale streaks while both men held him through it.
+
+Afterward they cleaned up with warm cloths and settled in a loose tangle—Jake small between them, Aang's tattoos dim in the candlelight, Zuko's scarred face softer than it had any right to be. No one rushed to speak. The palace was quiet. For a little while, the Avatar, the Fire Lord, and the strategist simply breathed in the same rhythm, grounded and spent and safe.
+
+
+**~\*~**
+
 Jake stood quietly in the royal bedchamber, the afternoon sun spilling through the open balcony doors and painting long golden streaks across the polished floor. The room was peaceful, disturbed only by the distant cries of Druk somewhere outside over the palace rooftops and the faint sounds of the capital carrying in on the warm breeze.
 
 Resting atop one of the shelves beside the window was a simple black-and-white photograph in an elegant wooden frame. It had become one of his favourite possessions in the palace. Smiling softly, he reached down and lifted it carefully into his hands, his thumb absent-mindedly brushing over the edge of the frame. Looking at the familiar faces staring back at him, he found himself drifting through the memories the last few months had given him.

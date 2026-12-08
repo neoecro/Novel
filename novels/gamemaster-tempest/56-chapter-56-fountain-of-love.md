@@ -178,6 +178,35 @@ And for the first time since Kiyi had knocked on their door that afternoon, the 
 
 It felt like something they would face side by side.
 
+They did not speak for a while after that. The palace was silent around them—Katara and Kiyi asleep elsewhere, the corridors empty, the only light a single low candle on the far table. Jake shifted first, turning fully into Zuko's arms beneath the blankets, forehead resting against his husband's collarbone.
+
+"Stay close," he whispered.
+
+"I'm not going anywhere."
+
+Hands moved slowly. Zuko eased Jake's nightclothes up and off, then his own, until warm skin met warm skin under the covers. His broader palms mapped Jake's slender back, the dip of his waist, the curve of his hip—grounding, unhurried. Jake tilted his face up for a kiss that stayed soft even as it deepened. When Zuko reached for the small vial of oil kept in the bedside drawer, Jake nodded against his mouth.
+
+"Please."
+
+Zuko prepared him with the same care he always did on nights like this—one oiled finger, then two, patient and attentive until Jake was relaxed and open and quietly asking for more. Then Zuko settled between his husband's parted thighs, guided his thicker, heavier cock to Jake's entrance, and pressed in slowly. Jake's breath caught; his legs came up around Zuko's waist. They stayed face to face, Zuko's scarred cheek resting against Jake's fair one as he sank deeper until there was no space left between them.
+
+"I've got you," Zuko murmured.
+
+"Together," Jake answered.
+
+They moved in the dark with almost no sound—slow rolls of Zuko's hips, Jake's smaller hands spanning the muscle of his back, the quiet catch of breath when the angle was right. Zuko's large hand slipped between them and wrapped easily around Jake's smaller, flushed cock, stroking in the same unhurried rhythm. There was no performance in it. Only closeness. Only the need to feel certain of each other after a day that had rewritten their future.
+
+Jake came first with a soft, broken sound muffled against Zuko's shoulder. The tight flutter of his body pulled Zuko over the edge moments later; he buried himself deep and spent inside his husband, forehead pressed to Jake's, both of them shaking through it in silence.
+
+Afterward Zuko cleaned them carefully with a cloth from the washstand, then drew Jake back against his chest under the blankets. Jake's dark hair tickled Zuko's chin. Their fingers stayed laced.
+
+"Sleep," Zuko said quietly.
+
+"You first."
+
+Neither won the argument. They drifted off side by side, the candle burning itself out sometime before dawn.
+
+
 **~\*~**
 
 Summer had settled warmly over the Fire Nation.
