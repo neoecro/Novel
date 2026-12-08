@@ -1,8 +1,9 @@
 # Chapter 44 Revision Report
 
 **Target File:** `novels/gamemaster-tempest/44-chapter-44-and-fours-a-party.md`  
-**Current Revision (`HEAD`):** 145 paragraphs / ~6,803 words (baseline length intact)  
-**Goal:** Ensure **Zuko stays purely a top** (no getting topped by Sokka, and remove dialogue framing Suki's fingering as prep for Zuko being penetrated), adjust `P80–P88` so **Zuko and Sokka double-team Jake** cleanly instead, and align anatomical member-size contrast (**Jake** smaller/cuter vs. **Zuko** larger/thicker/heavier). Keep all 145 paragraphs (~6,800 words) and remaining beats (`P1–P58`, `P89–P145`) intact without summarizing or compressing.
+**Verified Revision (`62dceb5` + minor polish):** 145 paragraphs / ~6,830 words — **Verified Complete** (0 open items remaining)
+
+**Summary:** Ensure **Zuko stays purely a top** (no getting topped by Sokka, and remove dialogue framing Suki's fingering as prep for Zuko being penetrated), adjust `P80–P88` so **Zuko and Sokka double-team Jake** cleanly instead, and align anatomical member-size contrast (**Jake** smaller/cuter vs. **Zuko** larger/thicker/heavier). Keep all 145 paragraphs (~6,800 words) and remaining beats (`P1–P58`, `P89–P145`) intact without summarizing or compressing.
 
 ---
 

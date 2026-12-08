@@ -2,8 +2,7 @@
 
 **Target File:** `novels/gamemaster-tempest/54-chapter-54-the-first-night-of-the-rest-of-our-lives.md`  
 **Baseline Original Commit (`4c726ea`):** 91 paragraphs / 5,532 words  
-**Current Revision (`a026500` + non-explicit polish):** 91 paragraphs / ~5,060 words  
-**Status:** **2 Surgical Explicit Fixes Remaining** (Rebuild restored all 91 paragraphs & emotional beats cleanly; `P10`, `P33`, `P86`, `P89` fixed directly; only `P48–P49` and `P60–P62` remain below)
+**Verified Revision (`62dceb5`):** 91 paragraphs / ~5,030 words — **Verified Complete** (0 open items remaining; `P48–P49` and `P60–P62` resolved cleanly in `62dceb5`)
 
 ---
 
