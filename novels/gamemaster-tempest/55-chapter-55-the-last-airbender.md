@@ -1830,7 +1830,7 @@ The world still had countless stories left to tell, but for the first time in a 
 
 That night, back at the Royal Palace, the celebration had finally quieted. Most of their friends had turned in after a long day of wonder and wine. In a side corridor outside the guest wing, Katara caught Aang's wrist before he could overthink his way out of the invitation Jake and Zuko had quietly extended.
 
-"Hey." She rose onto her toes and kissed him, soft and sure. "Stop inventing reasons to say no. Zuko and Jake have been good to you for half our lives. They trust you. I trust them. And I already know how open they can be when it matters." A small, knowing smile. "Go. Let them take care of you for a night. I've got the kids and the quiet. You deserve to put the Avatar down for a few hours."
+"Hey." She rose onto her toes and kissed him, soft and sure. "Stop inventing reasons to say no. Zuko and Jake have been good to you for half our lives. They trust you. I trust them. And I already know how open they can be when it matters." A small, knowing smile. "Go. Let them take care of you for a night. I've got a warm bath and a quiet bed all to myself. You deserve to put the Avatar down for a few hours."
 
 Aang's ears went pink, but he nodded, squeezing her hands. "You're sure?"
 
@@ -1842,7 +1842,7 @@ Aang found Zuko and Jake in the private sitting room adjoining the royal chamber
 
 "Katara... encouraged me." Aang managed a smile. "She also made it very clear this stays between us. Sokka's her brother. None of us want that particular overlap."
 
-"Agreed," Jake said, warm and practical. "Tonight isn't Ch 44 energy anyway. No audience. No competition. Just us."
+"Agreed," Jake said, warm and practical. "Tonight isn't a loud four-way game anyway. No audience. No competition. Just us."
 
 Zuko poured a fresh cup and pushed it toward Aang. "You've been carrying the whole world again. Even today—especially today. I know what that weight does. Jake and I... we wanted to offer something quieter. Closeness. Release. Only if you want it."
 

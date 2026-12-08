@@ -15,8 +15,8 @@ This tracker catalogs all explicit/NSFW scenes across the novel so they can be r
 | Chapter 35 | Ripples in Water and Stolen Moments | Non-penetrative / Mutual (Added) | **Verified Complete** (`fce983b` + P62 spatial polish; 0 open items) |
 | Chapter 43 | Planning More Than Battles | Bottom / Tender (Added) | **Verified Complete** (`fce983b` + P25 directional polish; 0 open items) |
 | Chapter 54 | The First Night of the Rest of Our Lives | Bottom / Riding | **Verified Complete** (Rebuilt from `4c726ea` in `a026500`, polished in `a6a7650` & `62dceb5`; 0 open items) |
-| Chapter 55 | The Last Airbender | Bottom (Double-teamed by Zuko & Aang) | **Insertion Queued** (See `new-nsfw-scenes-plan.md` Scene 3) |
-| Chapter 56 | Fountain of Love | Bottom / Tender | **Insertion Queued** (See `new-nsfw-scenes-plan.md` Scene 4) |
+| Chapter 55 | The Last Airbender | Bottom (Double-teamed by pure-top Zuko & Aang) | **Verified Complete** (`2a217cb` + P917/P923 continuity polish; 0 open items) |
+| Chapter 56 | Fountain of Love | Bottom / Tender | **Verified Complete** (`2a217cb`; 0 open items) |
 
 ---
 

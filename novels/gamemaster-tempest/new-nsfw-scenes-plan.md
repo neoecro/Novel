@@ -1,5 +1,7 @@
 # New NSFW Scenes Expansion Plan
 
+**Status:** **All 4 Scenes Verified Complete** (`fce983b`, `af520a3`, `2a217cb` + Ch55 P917/P923 polish; 0 open items).
+
 This brief defines exact insertion anchors, continuity rules, tone, and role requirements for adding **4 new selective NSFW scenes** on `jake-harper-revision`.
 
 **Universal Rules (Apply to ALL 4 Scenes):**
